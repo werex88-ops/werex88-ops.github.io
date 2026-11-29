@@ -1,5 +1,36 @@
 # Registro de cambios
 
+## 2026-11-29 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #56 (`claude/mejora-2026-11-28`), que encadena la #55, #54 y #53; esta solicitud depende de ellas hasta que se fusionen.
+
+### Referencias de competencia
+- Barberías de Valdivia (Fresha y AgendaPro): solo agregadores de reservas; muestran servicio, duración y precio. Ya lo tenemos. No encontré sitios propios para comparar.
+- Heladerías, fotografía y talleres: sin referencias nuevas hoy. No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- Insignia «Mejorada hoy» pasa a Tricahue, Cuarto Claro, Maqui y Newen. Pesa 63 KB (límite 90 KB). No hubo rediseño hoy: queda pendiente para la próxima jornada.
+
+### Demos tocadas (4)
+- `barberia/` (Tricahue): foto nueva de sillón de barbero en la galería (ahora 3 fotos) y 2 preguntas nuevas (cejas y cera, pelo recién lavado).
+- `heladeria/` (Maqui): foto nueva de vitrina en la galería (ahora 3) y 2 preguntas nuevas (opciones sin azúcar, medios de pago y abono).
+- `fotografia/` (Cuarto Claro): 2 preguntas nuevas (plazo de entrega, maquillaje y peinado).
+- `taller/` (Newen): 2 preguntas nuevas (presupuesto por escrito, grúa si el auto no parte).
+- Fotos registradas en `demos/CREDITOS.md`. No regeneré capturas `demos/img/*.jpg`.
+
+### Validación
+Probé currículum, portafolio y las 4 demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, desplazamiento horizontal ni problemas de `<main>` o aviso de datos ficticios. No revisé las 25 páginas ni vi capturas hoy. Demos bajo 49 KB.
+
+### Sugerencias para René
+- Revisa que las 2 fotos nuevas carguen: el identificador salió de la página de resultados de Unsplash y no pude ver la imagen. Si fallan, se ocultan solas.
+- La búsqueda de fotos de fotografía y taller falló hoy (permiso de lectura de Unsplash); quedan sin foto nueva.
+- Plazos de entrega, abonos y valores de grúa son ejemplos ficticios.
+- Pendiente: rediseño del portafolio (carrusel y filtros) y mejoras al currículum; hoy fue una jornada corta.
+- Currículum: sigue pendiente agregar teléfono o LinkedIn y logros medibles.
+
 ## 2026-11-28 (mejora diaria)
 
 Parte desde la rama de la solicitud abierta #55 (`claude/mejora-2026-11-27`), que a su vez parte de la #54 y la #53; esta solicitud depende de ellas hasta que se fusionen.
