@@ -263,3 +263,8 @@ Se muestran como imagen de fondo de la portada y en una franja de galería; si u
 - `barberia` galería (sillón de barbero de cuero negro frente a pared de ladrillo) — https://images.unsplash.com/photo-1585747860715-2ba37e788b70 — Nathon Oski · https://unsplash.com/photos/EW_rqoSdDes
 - `heladeria` galería (vitrina con distintos tipos de helado) — https://images.unsplash.com/photo-1648971413826-8377e3c65039 — hai_gea · https://unsplash.com/photos/dcd4jdc8IYA
 - Reservadas, no usadas hoy: https://images.unsplash.com/photo-1781455793310-8427c96454c7 (barbería vacía, Barney Goodman), https://images.unsplash.com/photo-1621605815971-fbc98d665033 (herramientas de peluquería, Andrea Donato), https://images.unsplash.com/photo-1780821731312-e1dc97e052e6 (cono de dos bolas, tommao wang)
+
+## Jornada 30-11-2026 (enlazadas directo; licencia Unsplash gratuita, identificadores copiados de la página de cada foto; la imagen en sí no pudo verse desde el entorno)
+- `panaderia` antes de la carta (pan de masa madre recién horneado sobre mesa de madera) — https://images.unsplash.com/photo-1586765501508-cffc1fe200c8 — Tommaso Urli · https://unsplash.com/photos/bread-on-brown-wooden-table-hzScL4ufC6k
+- `madera` antes del proceso (herramientas de mano en un rack de taller) — https://images.unsplash.com/photo-1426927308491-6380b6a9936f — Barn Images · https://unsplash.com/photos/assorted-handheld-tools-in-tool-rack-t5YUoHW6zRo
+- `gimnasio` instalaciones (gimnasio vacío con power rack, barras y pesas; verificado solo por el título del listado) — https://images.unsplash.com/photo-1784798228092-659924b1a15b — Mirko Meister · https://unsplash.com/photos/empty-gym-with-power-rack-barbells-and-weights-j4T5z94b8ns

@@ -1,5 +1,34 @@
 # Registro de cambios
 
+## 2026-11-30 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #57 (`claude/mejora-2026-11-29`), que encadena la #56, #55, #54 y #53; esta solicitud depende de ellas hasta que se fusionen.
+
+### Referencias de competencia
+- Sushi, gimnasios y panaderías de Valdivia y el sur: la búsqueda solo devolvió agregadores (Wanderlog, Uber Eats, Wellhub, ClassPass) y notas de Santiago, sin sitios propios para comparar. Idea aplicada: lo que más preguntan estos negocios (alérgenos, estacionamiento, congelar el plan o el pan). No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- El carrusel, los filtros por rubro y las tarjetas con efectos ya existían; hoy solo moví la insignia «Mejorada hoy» a Kaiyō, Mañío, Horno Pellín y Forja. Pesa 63 KB (límite 90 KB).
+
+### Demos tocadas (4; las de más tiempo sin cambios)
+- `sushi/` (Kaiyō): sección «¿Algo que evitar?» con filtro de alérgenos (gluten, mariscos, sésamo, huevo, pescado crudo, soya) que lista los platos a consultar; 2 preguntas nuevas (delivery, opciones sin alcohol).
+- `madera/` (Mañío): foto de herramientas de taller antes del proceso; 2 preguntas nuevas (despacho fuera de la región, rajaduras).
+- `panaderia/` (Horno Pellín): foto de pan de masa madre antes de la carta; 3 preguntas nuevas (sin gluten, congelar, hora límite de encargo).
+- `gimnasio/` (Forja): foto de la sala de fuerza en instalaciones; 2 preguntas nuevas (estacionamiento, congelar el plan).
+- Fotos registradas en `demos/CREDITOS.md`. No regeneré capturas `demos/img/*.jpg`.
+
+### Validación
+Currículum, portafolio y las 4 demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, desplazamiento horizontal ni problemas de `<main>` o aviso de datos ficticios. Probé el filtro de alérgenos y vi su captura. No revisé las 25 páginas. Demos bajo 47 KB.
+
+### Sugerencias para René
+- Revisa que las 3 fotos carguen: los identificadores salieron de las páginas de Unsplash, pero no pude ver las imágenes (la del gimnasio se verificó solo por su título). Si fallan, se ocultan solas.
+- Datos de alérgenos, estacionamiento y congelamiento son ejemplos ficticios; con un cliente real hay que confirmarlos con la cocina o la administración.
+- Pendiente: mejoras al currículum y más fotos de contexto en demos que aún usan ilustraciones.
+- Currículum: sigue pendiente agregar teléfono o LinkedIn y logros medibles.
+
 ## 2026-11-29 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #56 (`claude/mejora-2026-11-28`), que encadena la #55, #54 y #53; esta solicitud depende de ellas hasta que se fusionen.
