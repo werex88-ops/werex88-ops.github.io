@@ -4,152 +4,235 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b1a2e">
 <title>Amigo Secreto · Familia Cerpa Andrade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --rojo:#b3242b; --rojo-osc:#7d1418; --verde:#1f5c3d; --crema:#fff8ee;
-    --oro:#d9a441; --texto:#2a1d16; --suave:#6b5a4e;
+    --noche:#0b1a2e; --noche2:#132a47; --rojo:#d7263d; --rojo2:#a3172b;
+    --oro:#f4c95d; --verde:#2e8b57; --crema:#fffaf2; --texto:#1f1a17; --suave:#6e6259;
   }
   *{box-sizing:border-box}
-  html,body{margin:0}
+  html,body{margin:0;height:100%}
   body{
-    min-height:100vh; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-    color:var(--texto); background:var(--verde);
-    background-image:
-      radial-gradient(circle at 12% 18%, rgba(255,255,255,.10) 0 2px, transparent 3px),
-      radial-gradient(circle at 72% 8%, rgba(255,255,255,.10) 0 2px, transparent 3px),
-      radial-gradient(circle at 40% 62%, rgba(255,255,255,.08) 0 2px, transparent 3px),
-      radial-gradient(circle at 88% 70%, rgba(255,255,255,.10) 0 2px, transparent 3px);
-    background-size:180px 180px;
-    display:flex; align-items:center; justify-content:center; padding:24px 16px;
+    min-height:100vh; font-family:Nunito,system-ui,sans-serif; color:var(--texto);
+    background:radial-gradient(ellipse at 50% 0%, var(--noche2) 0%, var(--noche) 65%);
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    padding:70px 16px 40px; overflow-x:hidden;
   }
-  .tarjeta{
-    width:100%; max-width:420px; background:var(--crema); border-radius:20px;
-    box-shadow:0 18px 50px rgba(0,0,0,.35); overflow:hidden;
-  }
-  .cabecera{
-    background:var(--rojo); color:#fff; text-align:center; padding:28px 20px 22px;
-    border-bottom:6px solid var(--oro);
-  }
-  .cabecera .icono{font-size:44px; line-height:1}
-  .cabecera h1{margin:10px 0 4px; font-size:26px; letter-spacing:.3px}
-  .cabecera p{margin:0; opacity:.9; font-size:15px}
-  .cuerpo{padding:24px 22px 26px}
-  label{display:block; font-weight:600; font-size:14px; margin:0 0 6px}
-  select,input{
-    width:100%; font-size:18px; padding:12px 14px; border:2px solid #e3d6c6;
-    border-radius:12px; background:#fff; color:var(--texto); margin-bottom:16px;
-  }
-  select:focus,input:focus{outline:none; border-color:var(--rojo)}
-  input{letter-spacing:6px; text-align:center}
-  button{
-    width:100%; font-size:18px; font-weight:700; padding:14px; border:0; border-radius:12px;
-    background:var(--rojo); color:#fff; cursor:pointer;
-  }
-  button:hover{background:var(--rojo-osc)}
-  button:disabled{opacity:.6; cursor:wait}
-  .error{color:var(--rojo); font-size:15px; text-align:center; margin:14px 0 0; min-height:1em}
-  .resultado{text-align:center; display:none}
-  .resultado .saludo{color:var(--suave); margin:0 0 6px}
-  .resultado .nombre{
-    font-size:40px; font-weight:800; color:var(--rojo); margin:8px 0 14px;
-    animation:aparecer .6s ease-out;
-  }
-  .resultado .nota{font-size:14px; color:var(--suave); margin:0 0 20px}
-  .secundario{background:transparent; color:var(--rojo); border:2px solid var(--rojo); font-size:16px; padding:11px}
-  .secundario:hover{background:#fbeceb}
-  .pie{font-size:12.5px; color:var(--suave); text-align:center; margin-top:18px; line-height:1.45}
-  @keyframes aparecer{from{transform:scale(.6); opacity:0} to{transform:scale(1); opacity:1}}
-  @media (prefers-reduced-motion:reduce){.resultado .nombre{animation:none}}
+  /* Guirnalda de luces */
+  .luces{position:fixed; top:0; left:0; right:0; height:46px; display:flex; justify-content:space-around;
+    pointer-events:none; z-index:3}
+  .luces::before{content:""; position:absolute; top:-30px; left:-5%; right:-5%; height:50px;
+    border-bottom:2px solid #2b3a2e; border-radius:0 0 50% 50%}
+  .luz{width:12px; height:18px; border-radius:50%; margin-top:16px; position:relative;
+    animation:titilar 1.6s infinite alternate}
+  .luz::before{content:""; position:absolute; top:-5px; left:3px; width:6px; height:6px; background:#2b3a2e; border-radius:2px}
+  .luz:nth-child(4n+1){background:#ff4d5e; box-shadow:0 0 14px #ff4d5e}
+  .luz:nth-child(4n+2){background:var(--oro); box-shadow:0 0 14px var(--oro); animation-delay:.4s}
+  .luz:nth-child(4n+3){background:#4de38a; box-shadow:0 0 14px #4de38a; animation-delay:.8s}
+  .luz:nth-child(4n+4){background:#5ec8ff; box-shadow:0 0 14px #5ec8ff; animation-delay:1.2s}
+  .luz:nth-child(odd){margin-top:22px}
+  @keyframes titilar{from{opacity:1} to{opacity:.35; box-shadow:none}}
+
+  canvas#nieve{position:fixed; inset:0; pointer-events:none; z-index:1}
+  canvas#confeti{position:fixed; inset:0; pointer-events:none; z-index:5}
+
+  .titulo{position:relative; z-index:2; text-align:center; color:#fff; margin-bottom:22px}
+  .titulo h1{font-family:"Mountains of Christmas",cursive; font-size:clamp(44px,12vw,64px); margin:0; line-height:1;
+    color:var(--oro); text-shadow:0 0 18px rgba(244,201,93,.45), 0 3px 0 #8a6a1f}
+  .titulo p{margin:8px 0 0; font-weight:600; letter-spacing:2px; text-transform:uppercase; font-size:13px; opacity:.85}
+
+  .tarjeta{position:relative; z-index:2; width:100%; max-width:400px; background:var(--crema); border-radius:22px;
+    padding:26px 22px 22px; box-shadow:0 20px 60px rgba(0,0,0,.5), 0 0 0 4px rgba(244,201,93,.35)}
+  label{display:block; font-weight:800; font-size:14px; margin:0 0 6px; position:relative}
+  select,input{width:100%; font:inherit; font-size:18px; padding:12px 14px; border:2px solid #eadfce;
+    border-radius:14px; background:#fff; color:var(--texto); margin-bottom:16px; position:relative}
+  select:focus,input:focus{outline:none; border-color:var(--rojo); box-shadow:0 0 0 4px rgba(215,38,61,.15)}
+  input{text-align:center; letter-spacing:2px; text-transform:lowercase}
+  .btn{width:100%; font:inherit; font-size:18px; font-weight:800; padding:14px; border:0; border-radius:14px;
+    background:linear-gradient(180deg,var(--rojo),var(--rojo2)); color:#fff; cursor:pointer; position:relative;
+    box-shadow:0 6px 0 #6d0f1c; transition:transform .08s, box-shadow .08s}
+  .btn:active{transform:translateY(4px); box-shadow:0 2px 0 #6d0f1c}
+  .btn:disabled{opacity:.65; cursor:wait}
+  .btn.sec{background:transparent; color:var(--rojo); box-shadow:none; border:2px solid var(--rojo); font-size:16px; padding:11px}
+  .error{color:var(--rojo); font-weight:600; font-size:15px; text-align:center; margin:14px 0 0; min-height:1.2em; position:relative}
+  .pie{font-size:12.5px; color:var(--suave); text-align:center; margin:16px 0 0; line-height:1.45; position:relative}
+
+  /* Regalo animado */
+  .escena{display:none; text-align:center; position:relative}
+  .regalo{width:150px; height:150px; margin:6px auto 10px; position:relative; cursor:pointer}
+  .regalo .caja{position:absolute; bottom:0; left:12px; width:126px; height:96px; background:var(--rojo);
+    border-radius:8px; box-shadow:inset 0 -10px 0 rgba(0,0,0,.12)}
+  .regalo .caja::before{content:""; position:absolute; left:50%; margin-left:-10px; width:20px; top:0; bottom:0; background:var(--oro)}
+  .regalo .tapa{position:absolute; top:28px; left:4px; width:142px; height:30px; background:var(--rojo2); border-radius:8px;
+    transition:transform .7s cubic-bezier(.3,1.6,.5,1), opacity .7s; transform-origin:20% 100%}
+  .regalo .tapa::before{content:""; position:absolute; left:50%; margin-left:-10px; width:20px; top:0; bottom:0; background:var(--oro)}
+  .regalo .lazo{position:absolute; top:-6px; left:50%; width:70px; margin-left:-35px; height:36px}
+  .regalo .lazo::before,.regalo .lazo::after{content:""; position:absolute; top:4px; width:32px; height:28px;
+    border:7px solid var(--oro); border-radius:50% 50% 10% 50%}
+  .regalo .lazo::before{left:0; transform:rotate(-25deg)} .regalo .lazo::after{right:0; transform:scaleX(-1) rotate(-25deg)}
+  .regalo.listo{animation:sacudir 1.2s ease-in-out infinite}
+  .regalo.abierto{animation:none}
+  .regalo.abierto .tapa{transform:translate(30px,-70px) rotate(35deg); opacity:0}
+  @keyframes sacudir{0%,60%,100%{transform:rotate(0)} 70%{transform:rotate(-6deg)} 80%{transform:rotate(6deg)} 90%{transform:rotate(-3deg)}}
+  .toca{font-weight:600; color:var(--suave); margin:0 0 6px}
+  .revelado{display:none}
+  .revelado .tu{margin:0; color:var(--suave); font-weight:600}
+  .revelado .nombre{font-family:"Mountains of Christmas",cursive; font-size:58px; color:var(--rojo); margin:2px 0 4px; line-height:1.05;
+    animation:pop .7s cubic-bezier(.3,1.6,.5,1)}
+  .revelado .nota{font-size:15px; color:var(--suave); margin:0 0 18px}
+  @keyframes pop{from{transform:scale(.3); opacity:0} to{transform:scale(1); opacity:1}}
+  @media (prefers-reduced-motion:reduce){.luz,.regalo.listo,.revelado .nombre{animation:none}}
 </style>
 </head>
 <body>
+<div class="luces" aria-hidden="true" id="luces"></div>
+<canvas id="nieve" aria-hidden="true"></canvas>
+<canvas id="confeti" aria-hidden="true"></canvas>
+
+<header class="titulo">
+  <h1>Amigo Secreto</h1>
+  <p>Familia Cerpa Andrade · Navidad 2026</p>
+</header>
+
 <main class="tarjeta">
-  <div class="cabecera">
-    <div class="icono" aria-hidden="true">🎁</div>
-    <h1>Amigo Secreto</h1>
-    <p>Familia Cerpa Andrade · Navidad 2026</p>
-  </div>
+  <form id="formulario">
+    <label for="nombre">¿Quién eres?</label>
+    <select id="nombre" required>
+      <option value="" selected disabled>Elige tu nombre</option>
+    </select>
 
-  <div class="cuerpo">
-    <form id="formulario">
-      <label for="nombre">¿Quién eres?</label>
-      <select id="nombre" required>
-        <option value="" selected disabled>Elige tu nombre</option>
-      </select>
+    <label for="clave">Tu clave secreta</label>
+    <input id="clave" type="password" autocomplete="off" autocapitalize="none" spellcheck="false"
+           placeholder="ej: palabra-1234" required>
 
-      <label for="clave">Tu clave secreta (4 dígitos)</label>
-      <input id="clave" type="password" inputmode="numeric" autocomplete="off"
-             pattern="[0-9]{4}" maxlength="4" placeholder="••••" required>
+    <button class="btn" id="boton" type="submit">🎁 Descubrir mi amigo secreto</button>
+    <p class="error" id="error" role="alert"></p>
+  </form>
 
-      <button id="boton" type="submit">Ver mi amigo secreto</button>
-      <p class="error" id="error" role="alert"></p>
-    </form>
-
-    <div class="resultado" id="resultado">
-      <p class="saludo" id="saludo"></p>
-      <p>Tu amigo secreto es:</p>
-      <p class="nombre" id="amigo"></p>
-      <p class="nota">🤫 ¡Que no se entere nadie!</p>
-      <button class="secundario" id="ocultar" type="button">Ocultar</button>
+  <section class="escena" id="escena">
+    <p class="toca" id="toca">¡Toca el regalo para abrirlo!</p>
+    <div class="regalo listo" id="regalo" role="button" tabindex="0" aria-label="Abrir regalo">
+      <div class="caja"></div>
+      <div class="tapa"><div class="lazo"></div></div>
     </div>
+    <div class="revelado" id="revelado">
+      <p class="tu" id="saludo"></p>
+      <p class="nombre" id="amigo"></p>
+      <p class="nota">🤫 Guarda el secreto hasta el intercambio</p>
+      <button class="btn sec" id="ocultar" type="button">Ocultar y salir</button>
+    </div>
+  </section>
 
-    <p class="pie">Cada persona solo puede ver su propio resultado con su clave.
-      Si olvidaste tu clave, pídesela a René por WhatsApp.</p>
-  </div>
+  <p class="pie">Cada persona solo puede ver su propio resultado con su clave.<br>
+    ¿Olvidaste tu clave? Pídesela a René por WhatsApp.</p>
 </main>
 
 <script>
-// Resultados cifrados (AES-GCM, clave derivada con PBKDF2 desde la clave personal).
+// Resultados cifrados (AES-GCM; llave derivada con PBKDF2 desde la clave personal).
 // Sin la clave de cada persona, su resultado no se puede leer.
-const DATOS = {"it":300000,"p":{"Papá":{"s":"nkYIM1MirE8Iz5HoWueA5g==","iv":"e6Na8SBwtnH3wxBH","c":"WDPodZMnzFA5BANu5INfWGuFiIEb"},"Mamá":{"s":"DxhRmE8Vd4Hv/X5sp56VGQ==","iv":"gzoKo8vHF2vJIG/Z","c":"53dHn/YjJnWOtGXYGjHEuUAqk5GAsMFZ"},"Gisselle":{"s":"Yg7jv11h9zMGzrhe0MzP/A==","iv":"6IMyGM9VdblRA49k","c":"gShUEq2SwL+nKhtVqlKXc3/fVIdzQA4="},"Máximo":{"s":"yohEZpxFqqwPMYbaU6zLRw==","iv":"UupN0ABeJ4RMaZzr","c":"3Oiyn4vwh8ZBZ6An1k0t53NB88zn"},"Sofi":{"s":"FrXZw6IMScAm3hxcIky+5A==","iv":"rTnN0vujimYL1P48","c":"8/1bu4Q41cAu9X4ROLnvsLuUcKEX"},"René":{"s":"3XoNNqkim5oopHkizBorcw==","iv":"WEDBuWRisbIhFaiu","c":"7XqPMBImq+gsj3sb9BZGNtxeRM8="}}};
+const DATOS = {"it":300000,"p":{"Papá":{"s":"Q4I99Y67l2JCczgk2t0Axg==","iv":"kdNRD6R5bYd444Ey","c":"EFddDECQyLeyDdZhqnQnyFKMwis="},"Mamá":{"s":"PaVAqb9RjCnxb76SaQKthQ==","iv":"goSi2j3d3ugzAGpp","c":"D09Q52oLxecsBIjUyYk/Isb2UJMA"},"Gisselle":{"s":"8WCCdKSV30s0jO8T0Z9X9Q==","iv":"ZTOMJROhT5Ib9lVT","c":"+MUj56TMooL2+H5KgAI/sozeyKzRgyA="},"Máximo":{"s":"9L0ChkQyKj/XJ2Wdq/UD7A==","iv":"ozUBVup3PF1NQgoR","c":"ZXazdaAO/U9CI2BF1OxN5ragNUCv"},"Sofi":{"s":"ciRpIV58F0BW0bmjxdCLkA==","iv":"AC+HfjiWUVp3QWzm","c":"yGi2QJT5B2jpTqhozs5+Fi6hqUYj"},"René":{"s":"ZBnqik4OouqTWll4lrjI3g==","iv":"FCgIjb+aj3Kg0qMJ","c":"mVpWnVg4b9ZrVJGTj8JqdowWET8pNq1h"}}};
 
 const $ = id => document.getElementById(id);
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const reduceMov = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-for (const nombre of Object.keys(DATOS.p)) {
-  const op = document.createElement("option");
-  op.value = nombre; op.textContent = nombre;
-  $("nombre").appendChild(op);
-}
+// Luces
+for (let i = 0; i < Math.ceil(innerWidth / 34); i++) { const d = document.createElement("span"); d.className = "luz"; $("luces").appendChild(d); }
+
+// Nombres
+for (const n of Object.keys(DATOS.p)) { const o = document.createElement("option"); o.value = n; o.textContent = n; $("nombre").appendChild(o); }
+
+// Límite de intentos por dispositivo (disuasivo)
+const MAX = 3, ESPERA = 60;
+function leerBloqueo(n){ try { return JSON.parse(localStorage.getItem("as-int-" + n)) || {f:0,h:0}; } catch { return {f:0,h:0}; } }
+function guardarBloqueo(n,v){ try { localStorage.setItem("as-int-" + n, JSON.stringify(v)); } catch {} }
 
 async function descifrar(nombre, clave) {
-  const reg = DATOS.p[nombre];
-  const material = await crypto.subtle.importKey(
-    "raw", new TextEncoder().encode(clave), "PBKDF2", false, ["deriveKey"]);
-  const llave = await crypto.subtle.deriveKey(
-    {name:"PBKDF2", salt:b64(reg.s), iterations:DATOS.it, hash:"SHA-256"},
-    material, {name:"AES-GCM", length:256}, false, ["decrypt"]);
-  const plano = await crypto.subtle.decrypt(
-    {name:"AES-GCM", iv:b64(reg.iv)}, llave, b64(reg.c));
-  return new TextDecoder().decode(plano);
+  const r = DATOS.p[nombre];
+  const mat = await crypto.subtle.importKey("raw", new TextEncoder().encode(clave), "PBKDF2", false, ["deriveKey"]);
+  const llave = await crypto.subtle.deriveKey({name:"PBKDF2", salt:b64(r.s), iterations:DATOS.it, hash:"SHA-256"},
+    mat, {name:"AES-GCM", length:256}, false, ["decrypt"]);
+  return new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM", iv:b64(r.iv)}, llave, b64(r.c)));
 }
 
 $("formulario").addEventListener("submit", async e => {
   e.preventDefault();
-  const nombre = $("nombre").value, clave = $("clave").value.trim();
+  const nombre = $("nombre").value;
+  const clave = $("clave").value.trim().toLowerCase().replace(/\s+/g, "");
   $("error").textContent = "";
   if (!nombre) { $("error").textContent = "Elige tu nombre."; return; }
-  if (!/^\d{4}$/.test(clave)) { $("error").textContent = "La clave tiene 4 dígitos."; return; }
+  const b = leerBloqueo(nombre), ahora = Date.now();
+  if (b.h > ahora) { $("error").textContent = "Demasiados intentos. Espera " + Math.ceil((b.h - ahora)/1000) + " segundos."; return; }
   $("boton").disabled = true; $("boton").textContent = "Revisando…";
   try {
     const amigo = await descifrar(nombre, clave);
-    $("saludo").textContent = "¡Hola, " + nombre + "!";
+    guardarBloqueo(nombre, {f:0,h:0});
+    $("saludo").textContent = "¡" + nombre + ", te tocó regalarle a…";
     $("amigo").textContent = amigo;
     $("formulario").style.display = "none";
-    $("resultado").style.display = "block";
+    $("escena").style.display = "block";
   } catch {
-    $("error").textContent = "Esa clave no corresponde a " + nombre + ". Revisa y prueba de nuevo.";
+    b.f++; if (b.f >= MAX) { b.h = ahora + ESPERA*1000; b.f = 0; }
+    guardarBloqueo(nombre, b);
+    $("error").textContent = b.h > ahora ? "Demasiados intentos. Espera " + ESPERA + " segundos."
+      : "Esa clave no corresponde a " + nombre + ". Te quedan " + (MAX - b.f) + " intentos.";
   } finally {
-    $("boton").disabled = false; $("boton").textContent = "Ver mi amigo secreto";
+    $("boton").disabled = false; $("boton").textContent = "🎁 Descubrir mi amigo secreto";
   }
 });
 
+function abrir(){
+  const r = $("regalo"); if (r.classList.contains("abierto")) return;
+  r.classList.add("abierto"); $("toca").style.display = "none";
+  setTimeout(() => { $("revelado").style.display = "block"; confeti(); }, reduceMov ? 0 : 550);
+}
+$("regalo").addEventListener("click", abrir);
+$("regalo").addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); abrir(); } });
+
 $("ocultar").addEventListener("click", () => {
   $("amigo").textContent = ""; $("clave").value = "";
-  $("resultado").style.display = "none";
-  $("formulario").style.display = "block";
+  $("revelado").style.display = "none"; $("toca").style.display = "block";
+  $("regalo").classList.remove("abierto");
+  $("escena").style.display = "none"; $("formulario").style.display = "block";
 });
+
+// Nieve
+(() => {
+  if (reduceMov) return;
+  const c = $("nieve"), x = c.getContext("2d"); let W, H, copos = [];
+  const tam = () => { W = c.width = innerWidth; H = c.height = innerHeight; };
+  tam(); addEventListener("resize", tam);
+  for (let i = 0; i < 90; i++) copos.push({x:Math.random()*W, y:Math.random()*H, r:Math.random()*2.6+.8, v:Math.random()*.7+.3, d:Math.random()*6});
+  (function paso(){
+    x.clearRect(0,0,W,H); x.fillStyle = "rgba(255,255,255,.85)";
+    for (const p of copos) { p.y += p.v; p.d += .01; p.x += Math.sin(p.d)*.4;
+      if (p.y > H) { p.y = -5; p.x = Math.random()*W; }
+      x.beginPath(); x.arc(p.x, p.y, p.r, 0, 6.283); x.fill(); }
+    requestAnimationFrame(paso);
+  })();
+})();
+
+// Confeti
+function confeti(){
+  if (reduceMov) return;
+  const c = $("confeti"), x = c.getContext("2d"); c.width = innerWidth; c.height = innerHeight;
+  const col = ["#d7263d","#f4c95d","#2e8b57","#5ec8ff","#ffffff"], ps = [];
+  const cx = innerWidth/2, cy = innerHeight*.45;
+  for (let i = 0; i < 160; i++) { const a = Math.random()*6.283, s = Math.random()*9+3;
+    ps.push({x:cx, y:cy, vx:Math.cos(a)*s, vy:Math.sin(a)*s-6, w:Math.random()*8+4, h:Math.random()*5+3,
+      r:Math.random()*6, vr:Math.random()*.3-.15, c:col[i%col.length]}); }
+  let t = 0;
+  (function paso(){
+    x.clearRect(0,0,c.width,c.height);
+    for (const p of ps) { p.vy += .25; p.vx *= .99; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+      x.save(); x.translate(p.x,p.y); x.rotate(p.r); x.fillStyle = p.c; x.fillRect(-p.w/2,-p.h/2,p.w,p.h); x.restore(); }
+    if (++t < 200) requestAnimationFrame(paso); else x.clearRect(0,0,c.width,c.height);
+  })();
+}
 </script>
 </body>
 </html>
