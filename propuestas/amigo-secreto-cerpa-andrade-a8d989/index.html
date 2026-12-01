@@ -128,13 +128,13 @@
   </section>
 
   <p class="pie">Cada persona solo puede ver su propio resultado con su clave.<br>
-    ¿Olvidaste tu clave? Pídesela a René por WhatsApp.</p>
+    ¿Olvidaste tu clave? Pídesela a Bastián por WhatsApp.</p>
 </main>
 
 <script>
 // Resultados cifrados (AES-GCM; llave derivada con PBKDF2 desde la clave personal).
 // Sin la clave de cada persona, su resultado no se puede leer.
-const DATOS = {"it":300000,"p":{"Papá":{"s":"Q4I99Y67l2JCczgk2t0Axg==","iv":"kdNRD6R5bYd444Ey","c":"EFddDECQyLeyDdZhqnQnyFKMwis="},"Mamá":{"s":"PaVAqb9RjCnxb76SaQKthQ==","iv":"goSi2j3d3ugzAGpp","c":"D09Q52oLxecsBIjUyYk/Isb2UJMA"},"Gisselle":{"s":"8WCCdKSV30s0jO8T0Z9X9Q==","iv":"ZTOMJROhT5Ib9lVT","c":"+MUj56TMooL2+H5KgAI/sozeyKzRgyA="},"Máximo":{"s":"9L0ChkQyKj/XJ2Wdq/UD7A==","iv":"ozUBVup3PF1NQgoR","c":"ZXazdaAO/U9CI2BF1OxN5ragNUCv"},"Sofi":{"s":"ciRpIV58F0BW0bmjxdCLkA==","iv":"AC+HfjiWUVp3QWzm","c":"yGi2QJT5B2jpTqhozs5+Fi6hqUYj"},"René":{"s":"ZBnqik4OouqTWll4lrjI3g==","iv":"FCgIjb+aj3Kg0qMJ","c":"mVpWnVg4b9ZrVJGTj8JqdowWET8pNq1h"}}};
+const DATOS = {"it":300000,"p":{"Papá":{"s":"GbYNIOgwj+Ysr2DPUYj8SQ==","iv":"IKsRu9Q0rE44QJYt","c":"DljIdAHjXcKFKXAXnLQidxYGGig="},"Mamá":{"s":"xp1oB5CcEnZYL9L2hWMmag==","iv":"xM4EVilLmXuoGL4z","c":"BaalwoN7SFp7wKB5OSaA/Ssw3MBv"},"Gisselle":{"s":"bbcBYsoAjtiBVAdrWFsVPA==","iv":"3ClsAC7PvN6ynCQ3","c":"LbRNPFz3jIBhEBbIN8chtQvv4OkBJz8="},"Máximo":{"s":"AVKTLT6+WPZ7EQKJgjgehw==","iv":"soP507rPXpjD52+B","c":"XTo0LbxLRWZkR93GKsfTR0jSaIr06doQ"},"Sofi":{"s":"+EsyM/GFH4ef36HJB7AvsA==","iv":"WieNzFT6XwOVcvOK","c":"7cwYbwnsohmWojfHtVOrSX0BUwjq"},"Bastián":{"s":"SBjoTaDQZ18jAUiZFJQJHw==","iv":"8Ny8Y0TU/ML5K08b","c":"7lO3JZKIEQQ/Vo/ZcsS1+tsdeGdpTwnE"}}};
 
 const $ = id => document.getElementById(id);
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
