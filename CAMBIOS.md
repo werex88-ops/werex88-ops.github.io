@@ -1,5 +1,33 @@
 # Registro de cambios
 
+## 2026-12-01 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #58 (`claude/mejora-2026-11-30`), que encadena la #57, #56, #55, #54 y #53; esta solicitud depende de ellas hasta que se fusionen.
+
+### Referencias de competencia
+- Hoy solo busqué fotos en Unsplash (termas, ferretería, cafetería, velas); no revisé sitios de competencia. Las ideas de hoy salen de preguntas que reciben estos negocios (reservar, stock, cambios). No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Vapor Sur, Lleuque, Grano & Calma y Luz de Cera. Pesa 63 KB (límite 90 KB). Sin rediseño hoy.
+
+### Demos tocadas (4; las de más tiempo sin cambios)
+- `termas/` (Vapor Sur): 3 preguntas nuevas (reservar, ir en invierno, bata y toalla).
+- `ferreteria/` (Lleuque): foto de estantes en la galería (ahora 3) y 2 preguntas nuevas (stock y pedidos, traer la pieza vieja).
+- `cafeteria/` (Grano & Calma): banda con foto de máquina de espresso antes del pastel del día; 2 preguntas nuevas (reservas, estacionamiento).
+- `velas/` (Luz de Cera): 2 preguntas nuevas (cambios, reciclar vasos). Sin foto nueva: no pude confirmar que la candidata fuera de velas.
+- Fotos en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Validación
+Portafolio y las 4 demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, desplazamiento horizontal ni problemas de `<main>` o aviso de datos ficticios. No vi capturas ni revisé las 25 páginas. Demos bajo 56 KB.
+
+### Sugerencias para René
+- Revisa que las 2 fotos nuevas carguen (no pude verlas); si fallan, se ocultan solas.
+- Plazos de pedido, cupos y políticas de cambio son ejemplos ficticios.
+- Pendiente: rediseño del portafolio, mejoras al currículum (teléfono o LinkedIn, logros medibles) y fotos en las demos que aún usan ilustraciones.
+
 ## 2026-11-30 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #57 (`claude/mejora-2026-11-29`), que encadena la #56, #55, #54 y #53; esta solicitud depende de ellas hasta que se fusionen.
