@@ -240,3 +240,36 @@ Se muestran como imagen de fondo de la portada y en una franja de galería; si u
 
 ## Añadidas el 24-11-2026 (enlazada directo; licencia Unsplash gratuita, identificador copiado de la página de la foto)
 - `cafeteria` sección "Pide y retira" (taza de café humeante sobre mesa de madera, luz de ventana) — https://images.unsplash.com/photo-1771736385651-c071580a9d78 — Charmil Gandhi · https://unsplash.com/photos/steaming-cup-of-coffee-on-a-wooden-table-MK60jE_6zXU
+
+## Jornada 25-11-2026
+- `gimnasio` sección "Qué pasa cuando llegas" (barra olímpica en un rack, luz de sol) — https://images.unsplash.com/photo-1558611848-73f7eb4001a1 — Jelmer Assink · https://unsplash.com/photos/barbell-on-rack-gzeTjGu3b_k
+- `panaderia` franja de galería (manos amasando sobre mesa de madera) — https://images.unsplash.com/photo-1649675602217-416a4fafcecb — DDP · https://unsplash.com/photos/a-person-kneading-dough-on-top-of-a-wooden-table-5CRzqqWzEKQ
+- `sushi` sección "Cómo se come" (chef preparando sushi) — https://images.unsplash.com/photo-1455279032140-49a4bf46f343 — Epicurrence · https://unsplash.com/photos/person-making-sushi-ITxG2yay1ak
+- `velas/duracion` (enlazada, sin copia local) — https://images.unsplash.com/photo-1560932992-a93e9ca8a0c9 (vela votiva sobre una mesa, foto de Nico)
+- `plantas/sos` (enlazada, sin copia local) — https://images.unsplash.com/photo-1680268608638-f8e1fc25e2cb (plantas en un alféizar junto a una vela, foto de Alan Alves)
+
+## Añadidas el 27-11-2026 (enlazadas directo; licencia Unsplash gratuita, identificadores copiados de la página de cada foto; lugar de toma no indicado)
+- `kayak` sección "¿Salimos con este viento?" (canoa sobre un lago de aguas calmas) — https://images.unsplash.com/photo-1786626900700-87b5d049eef0 — Daniel Gomez · https://unsplash.com/photos/canoe-on-calm-mountain-lake-EB8QZStPYMU
+- `mascotas` sección "¿Puede comer lo que sobró en la mesa?" (juguetes de peluche sobre una repisa) — https://images.unsplash.com/photo-1751110750385-03a586815aec — Zoshua Colah · https://unsplash.com/photos/three-plush-dog-toys-are-huddled-together--Y3LX2505hg
+- `centro-cultural` sección "Cotiza tu actividad" (cortina roja de escenario) — https://images.unsplash.com/photo-1578337834535-357ad7dccdfd — team voyas · https://unsplash.com/photos/red-pleated-stage-curtain-bvHWrljtz8U
+- Reservada, no usada hoy: https://images.unsplash.com/photo-1695918431205-b70d3d43b332 (persona en canoa en un lago calmo; Adam Davis)
+
+### Fotos agregadas el 28-11-2026
+- `navidad` sección "¿Cuántas luces necesita tu árbol?" (corona con lazo rojo en puerta de madera) — https://images.unsplash.com/photo-1701010600582-017eb8d1a635 — Jez Timms · https://unsplash.com/photos/a-wreath-on-a-wooden-door-with-a-red-bow-CnVuF1RZbgo
+- `cerveceria` sección "Tabla de degustación" (dos vasos de cerveza sobre una mesa) — https://images.unsplash.com/photo-1661352491495-6e2937b8d1ee — Blake Wisz · https://unsplash.com/photos/two-glasses-of-beer-on-a-table-mZrdWe0En1E
+- `hostal` sección "Cómo llegar" (dormitorio con camarotes y ventilador) — https://images.unsplash.com/photo-1679921843803-fa92ceffc3a5 — Mustafa akın · https://unsplash.com/photos/a-room-with-bunk-beds-and-a-ceiling-fan-onU2XsxqlgA
+
+## Jornada 29-11-2026 (enlazadas directo; licencia Unsplash gratuita, identificadores copiados de la página de resultados de Unsplash; la imagen en sí no pudo verse desde el entorno)
+- `barberia` galería (sillón de barbero de cuero negro frente a pared de ladrillo) — https://images.unsplash.com/photo-1585747860715-2ba37e788b70 — Nathon Oski · https://unsplash.com/photos/EW_rqoSdDes
+- `heladeria` galería (vitrina con distintos tipos de helado) — https://images.unsplash.com/photo-1648971413826-8377e3c65039 — hai_gea · https://unsplash.com/photos/dcd4jdc8IYA
+- Reservadas, no usadas hoy: https://images.unsplash.com/photo-1781455793310-8427c96454c7 (barbería vacía, Barney Goodman), https://images.unsplash.com/photo-1621605815971-fbc98d665033 (herramientas de peluquería, Andrea Donato), https://images.unsplash.com/photo-1780821731312-e1dc97e052e6 (cono de dos bolas, tommao wang)
+
+## Jornada 30-11-2026 (enlazadas directo; licencia Unsplash gratuita, identificadores copiados de la página de cada foto; la imagen en sí no pudo verse desde el entorno)
+- `panaderia` antes de la carta (pan de masa madre recién horneado sobre mesa de madera) — https://images.unsplash.com/photo-1586765501508-cffc1fe200c8 — Tommaso Urli · https://unsplash.com/photos/bread-on-brown-wooden-table-hzScL4ufC6k
+- `madera` antes del proceso (herramientas de mano en un rack de taller) — https://images.unsplash.com/photo-1426927308491-6380b6a9936f — Barn Images · https://unsplash.com/photos/assorted-handheld-tools-in-tool-rack-t5YUoHW6zRo
+- `gimnasio` instalaciones (gimnasio vacío con power rack, barras y pesas; verificado solo por el título del listado) — https://images.unsplash.com/photo-1784798228092-659924b1a15b — Mirko Meister · https://unsplash.com/photos/empty-gym-with-power-rack-barbells-and-weights-j4T5z94b8ns
+
+## Jornada 01-12-2026 (enlazadas directo; licencia Unsplash gratuita, identificadores copiados de la página de cada foto; la imagen en sí no pudo verse desde el entorno)
+- `ferreteria` galería (estantes de un local lleno de productos) — https://images.unsplash.com/photo-1631856956771-bd96b2bd71f6 — Oxana Melis · https://unsplash.com/photos/a-store-filled-with-lots-of-shelves-filled-with-items-kLwgUwv_m_g
+- `cafeteria` banda antes del pastel del día (máquina de espresso sobre mesón de madera) — https://images.unsplash.com/photo-1461963040894-7ee721035376 — Crew · https://unsplash.com/photos/commercial-espresso-machine-on-wooden-countertop-O50HtSlCzag
+- Reservadas, no usadas hoy: https://images.unsplash.com/photo-1579533555864-545dcdff5a43 (espresso sobre mesa de madera, Louis Hansel), https://images.unsplash.com/photo-1643625668608-6e135f415c2a (vertiendo líquido en un bol azul, Fulvio Ciccolo; no se confirmó que sea de velas)

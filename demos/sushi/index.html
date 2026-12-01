@@ -191,6 +191,17 @@
   .sugerencia span{color:var(--oro);font-family:'Cormorant Garamond',serif;font-size:26px}
   .sugerencia small{display:block;color:var(--gris);font-size:13px;margin-top:6px}
   @media(max-width:860px){.pide{padding:80px 0}.pide-g{grid-template-columns:1fr;gap:36px}}
+
+  .come{padding:110px 0 30px}
+  .come-g{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+  .come figure{aspect-ratio:4/3;background:linear-gradient(150deg,#1b1a17,#2a1d17);overflow:hidden;margin:0}
+  .come figure img{width:100%;height:100%;object-fit:cover;display:block}
+  .come ol{list-style:none;counter-reset:c;padding:0;margin-top:28px}
+  .come li{counter-increment:c;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:16px 0;border-top:1px solid var(--linea)}
+  .come li::before{content:counter(c);font-family:'Shippori Mincho','Cormorant Garamond',serif;font-size:28px;color:var(--bermellon);line-height:1}
+  .come b{display:block;font-weight:500;margin-bottom:3px;color:var(--papel)}
+  .come small{color:var(--gris);font-size:15px;line-height:1.55}
+  @media(max-width:860px){.come{padding:80px 0 20px}.come-g{grid-template-columns:1fr;gap:30px}}
 </style>
 </head>
 <body>
@@ -203,6 +214,7 @@
       <li><a href="#filosofia">Filosofía</a></li>
       <li><a href="#menu">Menú</a></li>
       <li><a href="#pide">¿Cuánto pido?</a></li>
+      <li><a href="#como-se-come">Cómo se come</a></li>
       <li><a href="#chef">Itamae</a></li>
       <li><a href="#reserva">Contacto</a></li>
     </ul>
@@ -331,10 +343,35 @@
   </div>
 </section>
 
+<section class="come" id="alergenos" style="padding-bottom:0">
+  <div class="contenedor">
+    <div class="eyebrow">Para comer tranquilo</div>
+    <div class="titulo"><h2>¿Algo que <em>evitar?</em></h2></div>
+    <p style="max-width:560px;margin:18px 0 24px">Marca lo que no puedes comer y te mostramos qué platos de la carta conviene saltarse. Aun así, avísale al itamae al pedir: la cocina es una sola.</p>
+    <div id="al-b" role="group" aria-label="Alérgenos" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px"></div>
+    <p id="al-r" aria-live="polite" style="max-width:700px;border-left:2px solid var(--oro);padding-left:16px;min-height:3.4em"></p>
+  </div>
+</section>
+<section class="come" id="como-se-come">
+  <div class="contenedor come-g">
+    <figure class="rv"><img src="https://images.unsplash.com/photo-1455279032140-49a4bf46f343?w=1400&q=70&auto=format&fit=crop" alt="Chef armando sushi con arroz y alga nori" loading="lazy" onerror="this.parentNode.remove()"></figure>
+    <div class="rv">
+      <div class="eyebrow">Si es tu primera vez</div>
+      <div class="titulo"><h2>Cómo se <em>come.</em></h2></div>
+      <ol>
+        <li><div><b>Con las manos, si quieres</b><small>El nigiri se puede tomar con los dedos. Los palitos son para el sashimi y para los rolls grandes.</small></div></li>
+        <li><div><b>La soya, solo por el pescado</b><small>Moja la parte del pescado, no el arroz, que se empapa y se desarma. Con poca soya se nota más el sabor.</small></div></li>
+        <li><div><b>El wasabi ya viene puesto</b><small>El chef lo pone entre el arroz y el pescado. Si quieres más, pídelo aparte; no hace falta revolverlo con la soya.</small></div></li>
+        <li><div><b>El jengibre es para limpiar el paladar</b><small>Un poco entre una pieza y otra, nunca encima del sushi.</small></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
 <section class="faq-sec" id="preguntas">
   <div class="contenedor faq-g">
     <div class="rv"><div class="eyebrow">Antes de venir</div><div class="titulo"><h2>Lo que más <em>nos preguntan.</em></h2></div></div>
-    <div class="faq rv"><details><summary>¿Hay que reservar?</summary><p>Para la barra omakase sí, con 48 horas de anticipación porque son solo 12 asientos. Las mesas se pueden reservar o llegar directo, pero viernes y sábado conviene escribir con un par de días.</p></details><details><summary>No como pescado crudo, ¿tengo qué comer?</summary><p>Sí. La carta caliente tiene ramen tonkotsu, gyozas de cerdo y tempura mixta. Si avisas al reservar, el itamae arma un roll de verduras.</p></details><details><summary>Tengo alergia a la soya, al sésamo o a los mariscos</summary><p>Avísanos al reservar y lo dejamos anotado. En la barra podemos cambiar la salsa y separar la tabla, pero la cocina maneja soya, gluten, sésamo y mariscos, así que no podemos garantizar cero trazas.</p></details><details><summary>¿Tienen delivery?</summary><p>No. El arroz y el pescado pierden mucho en el camino. Sí puedes hacer un pedido por teléfono y retirarlo en el local en unos 20 minutos.</p></details><details><summary>¿Se puede ir con niños?</summary><p>Sí, en las mesas. No tenemos menú infantil, pero las gyozas y la tempura suelen gustarles. El omakase en barra es mejor desde los 12 años.</p></details><details><summary>¿Cómo se paga y cómo es la propina?</summary><p>Con tarjeta, transferencia o efectivo. Se sugiere un 10 % de propina, que aparece en la cuenta y puedes pedir que la quiten.</p></details><details><summary>¿Cuánto dura el omakase?</summary><p>Unas dos horas y media. Empieza puntual: si llegas 20 minutos tarde, el itamae retoma desde el tiempo en que va el resto de la barra.</p></details><details><summary>¿Hay estacionamiento?</summary><p>No tenemos propio, pero la costanera tiene estacionamiento en la calle y se llena después de las 20:00. Entre semana es fácil.</p></details></div>
+    <div class="faq rv"><details><summary>¿Hay que reservar?</summary><p>Para la barra omakase sí, con 48 horas de anticipación porque son solo 12 asientos. Las mesas se pueden reservar o llegar directo, pero viernes y sábado conviene escribir con un par de días.</p></details><details><summary>No como pescado crudo, ¿tengo qué comer?</summary><p>Sí. La carta caliente tiene ramen tonkotsu, gyozas de cerdo y tempura mixta. Si avisas al reservar, el itamae arma un roll de verduras.</p></details><details><summary>Tengo alergia a la soya, al sésamo o a los mariscos</summary><p>Avísanos al reservar y lo dejamos anotado. En la barra podemos cambiar la salsa y separar la tabla, pero la cocina maneja soya, gluten, sésamo y mariscos, así que no podemos garantizar cero trazas.</p></details><details><summary>¿Tienen delivery?</summary><p>No. El arroz y el pescado pierden mucho en el camino. Sí puedes hacer un pedido por teléfono y retirarlo en el local en unos 20 minutos.</p></details><details><summary>¿Se puede ir con niños?</summary><p>Sí, en las mesas. No tenemos menú infantil, pero las gyozas y la tempura suelen gustarles. El omakase en barra es mejor desde los 12 años.</p></details><details><summary>¿Cómo se paga y cómo es la propina?</summary><p>Con tarjeta, transferencia o efectivo. Se sugiere un 10 % de propina, que aparece en la cuenta y puedes pedir que la quiten.</p></details><details><summary>¿Cuánto dura el omakase?</summary><p>Unas dos horas y media. Empieza puntual: si llegas 20 minutos tarde, el itamae retoma desde el tiempo en que va el resto de la barra.</p></details><details><summary>¿Hay estacionamiento?</summary><p>No tenemos propio, pero la costanera tiene estacionamiento en la calle y se llena después de las 20:00. Entre semana es fácil.</p></details><details><summary>¿Hacen delivery?</summary><p>No. El sushi pierde mucho viajando, así que preferimos que lo comas aquí o lo retires: para llevar, avisa con 30 minutos y lo armamos al momento.</p></details><details><summary>¿Tienen opciones sin alcohol?</summary><p>Sí: tés japoneses fríos, ramune y un maridaje sin alcohol de cuatro vasos ($14.000).</p></details></div>
   </div>
 </section>
 
@@ -405,6 +442,23 @@
       document.getElementById('s-p').textContent='Referencial: $'+total.toLocaleString('es-CL');
       document.getElementById('s-d').textContent=t[0]+' · '+t[2]+' Para '+n+(n===1?' persona':' personas')+', sin bebidas.';}
     document.querySelectorAll('.pide input').forEach(i=>i.addEventListener('change',calc));calc();
+  })();
+
+  (function(){
+    var A={'Gluten':['Kaiyō Roll','Dragón negro','Ramen tonkotsu','Gyozas de cerdo','Tempura mixta','Gindara misoyaki','y la soya normal (pide soya sin trigo)'],
+      'Mariscos':['Kaiyō Roll (camarón)','Tempura mixta (camarón)','Spicy tuna (tobiko)'],
+      'Sésamo':['Dragón negro','Acevichado','Gyozas de cerdo'],
+      'Huevo':['Ramen tonkotsu (huevo ajitama)','Dragón negro (mayonesa)','Kaiyō Roll (salsa de la casa)'],
+      'Pescado crudo':['Nigiri y sashimi','Rolls de autor','Omakase'],'Soya':['Casi todo: pide sin soya y te la sirven aparte']};
+    var b=document.getElementById('al-b'),r=document.getElementById('al-r'),on={};
+    function pinta(){var k=Object.keys(on).filter(function(x){return on[x]});
+      if(!k.length){r.textContent='Elige una o más opciones para ver qué platos revisar.';return}
+      var l=[];k.forEach(function(x){A[x].forEach(function(y){if(l.indexOf(y)<0)l.push(y)})});
+      r.textContent='Mejor saltarse o consultar: '+l.join(', ')+'. Los demás platos de la carta no llevan '+k.join(' ni ').toLowerCase()+' como ingrediente declarado.'}
+    Object.keys(A).forEach(function(x){var c=document.createElement('button');c.type='button';c.textContent=x;c.setAttribute('aria-pressed','false');
+      c.style.cssText='background:transparent;border:1px solid var(--linea);color:var(--papel);padding:10px 18px;border-radius:999px;cursor:pointer;font:inherit;font-size:14px';
+      c.onclick=function(){on[x]=!on[x];c.setAttribute('aria-pressed',on[x]);c.style.background=on[x]?'var(--oro)':'transparent';c.style.color=on[x]?'#111':'var(--papel)';pinta()};b.appendChild(c)});
+    pinta();
   })();
 </script>
 
