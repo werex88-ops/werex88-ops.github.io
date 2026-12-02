@@ -151,6 +151,14 @@ const MAX = 3, ESPERA = 60;
 function leerBloqueo(n){ try { return JSON.parse(localStorage.getItem("as-int-" + n)) || {f:0,h:0}; } catch { return {f:0,h:0}; } }
 function guardarBloqueo(n,v){ try { localStorage.setItem("as-int-" + n, JSON.stringify(v)); } catch {} }
 
+// Acepta la clave aunque se escriba con mayúsculas, espacios, guion largo o sin guion:
+// "Duende 3876", "duende–3876" y "duende3876" se convierten en "duende-3876".
+function normalizar(t){
+  const s = t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/g, "");
+  const m = s.match(/^([a-z]+)(\d{4})$/);
+  return m ? m[1] + "-" + m[2] : s;
+}
+
 async function descifrar(nombre, clave) {
   const r = DATOS.p[nombre];
   const mat = await crypto.subtle.importKey("raw", new TextEncoder().encode(clave), "PBKDF2", false, ["deriveKey"]);
@@ -162,9 +170,11 @@ async function descifrar(nombre, clave) {
 $("formulario").addEventListener("submit", async e => {
   e.preventDefault();
   const nombre = $("nombre").value;
-  const clave = $("clave").value.trim().toLowerCase().replace(/\s+/g, "");
+  const clave = normalizar($("clave").value);
   $("error").textContent = "";
   if (!nombre) { $("error").textContent = "Elige tu nombre."; return; }
+  if (!window.crypto || !crypto.subtle) {
+    $("error").textContent = "Este navegador no es compatible. Copia el link y ábrelo en Chrome o Safari."; return; }
   const b = leerBloqueo(nombre), ahora = Date.now();
   if (b.h > ahora) { $("error").textContent = "Demasiados intentos. Espera " + Math.ceil((b.h - ahora)/1000) + " segundos."; return; }
   $("boton").disabled = true; $("boton").textContent = "Revisando…";
