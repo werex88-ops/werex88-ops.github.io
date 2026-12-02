@@ -1,5 +1,34 @@
 # Registro de cambios
 
+## 2026-12-02 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #63 (`claude/amigo-secreto-tolerante`); su único cambio es la página de amigo secreto en `propuestas/`. Esta solicitud depende de ella hasta que se fusione.
+
+### Referencias de competencia
+- Veterinarias de Valdivia y cabañas de Pucón/Futrono: la búsqueda solo devolvió agregadores (AgendaPro, Booking, Airbnb, Mercantil), sin sitios propios que comparar. Idea aplicada: lo que preguntan los clientes antes de ir (ayuno, quedarse en la sala, cartas del SII, devoluciones). No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Weñi, Yoga, Contable y Plantas. Sin rediseño hoy.
+
+### Demos tocadas (4)
+- `veterinaria/` (Weñi): banda con foto de la camilla de consulta antes de las preguntas; 2 preguntas nuevas (ayuno, quedarse en la sala).
+- `yoga/`: 2 preguntas nuevas (lluvia o corte de luz, clase de prueba con una amiga).
+- `contable/`: 2 preguntas nuevas (carta del SII, traspaso desde otro contador).
+- `plantas/`: 2 preguntas nuevas (plantas que llegan dañadas, maceta incluida o no).
+- Foto en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Validación
+Portafolio y las 4 demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, desplazamiento horizontal ni problemas de `<main>` o aviso de datos ficticios. No vi capturas ni revisé las 25 páginas. Demos bajo 55 KB; portafolio 63 KB.
+
+### Sugerencias para René
+- Revisa que la foto de la veterinaria cargue (no pude verla); si falla, la banda se oculta sola.
+- Hoy el entorno no me dejó abrir más páginas de Unsplash, por eso solo hay una foto nueva; quedan candidatas en CREDITOS.md.
+- Plazos, políticas y datos de las preguntas son ejemplos ficticios.
+- Pendiente: rediseño del portafolio, mejoras al currículum (teléfono o LinkedIn, logros medibles) y fotos en más demos.
+
 ## 2026-12-01 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #58 (`claude/mejora-2026-11-30`), que encadena la #57, #56, #55, #54 y #53; esta solicitud depende de ellas hasta que se fusionen.
