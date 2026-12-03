@@ -1,5 +1,33 @@
 # Registro de cambios
 
+## 2026-12-03 (mejora diaria, jornada breve)
+
+Parte desde `main` (no había solicitudes abiertas de ramas `claude/...`).
+
+### Referencias de competencia
+- Cabañas de Pucón y Villarrica: la búsqueda devolvió sobre todo agregadores (Booking, Airbnb); revisé el listado de Interpatagonia. Idea aplicada: datos prácticos primero (qué llevar, dónde comprar, estacionamiento) y tono directo, de tú. No se copió texto, imágenes ni código. No revisé sitios de sushi, kayak ni cervecerías.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Cabañas, Sushi, Kayak y Cervecería. Sin rediseño hoy; ya tiene carrusel, filtros, cifras y proceso. Pesa 63 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `sushi/`: se quitó una pregunta repetida (delivery aparecía dos veces); pregunta nueva sobre descorche; banda con foto de sushi sobre plato negro antes de las preguntas.
+- `cabanas/`: se quitó una pregunta que repetía lo de leña y desayuno; 2 nuevas (sábanas y toallas, dónde comprar).
+- `kayak/`: 2 preguntas nuevas (perro, estacionamiento).
+- `cerveceria/`: 2 preguntas nuevas (comida, perros).
+- Foto en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Validación
+Las 25 páginas (portafolio, currículum y 23 demos) a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, desplazamiento horizontal ni problemas de `<main>` o aviso de datos ficticios. No revisé capturas a ojo. Demos bajo 56 KB.
+
+### Sugerencias para René
+- Revisa que la foto de sushi cargue (no pude verla); si falla, se oculta sola.
+- Descorche, distancias, cupos y horarios son ejemplos ficticios.
+- Pendiente: mejoras al currículum (teléfono o LinkedIn, logros medibles) y fotos en centro-cultural, navidad, mascotas y taller.
+
 ## 2026-12-02 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #63 (`claude/amigo-secreto-tolerante`); su único cambio es la página de amigo secreto en `propuestas/`. Esta solicitud depende de ella hasta que se fusione.
