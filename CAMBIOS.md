@@ -1,5 +1,33 @@
 # Registro de cambios
 
+## 2026-12-04 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #65 (`claude/mejora-2026-12-03`); esta solicitud depende de ella hasta que se fusione.
+
+### Referencias de competencia
+- Talleres mecánicos de Valdivia: la búsqueda devolvió solo directorios (Mercantil, 2x3, Autocosmos) y artículos, ningún sitio propio que comparar. Idea aplicada de lo que suele preguntar la gente: garantía concreta y poder ver la pieza cambiada. No se copió texto, imágenes ni código. No revisé referencias de portafolios de agencias hoy.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Taller, Navidad, Mascotas y Centro Cultural. Sin rediseño hoy. Pesa 63 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `taller/`: banda con foto de un muro de herramientas antes de las preguntas; 2 preguntas nuevas (garantía del trabajo, ver el desarme).
+- `navidad/`: foto de un adorno de madera sobre las preguntas; 2 preguntas nuevas (departamentos chicos, luz que se apaga).
+- `mascotas/`: 2 preguntas nuevas (azúcar y sal, gatos).
+- `centro-cultural/`: 2 preguntas nuevas (fotos en sala, niños pequeños). Sin foto nueva: no pude abrir más páginas de Unsplash.
+- Fotos en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Validación
+Las 25 páginas a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, desplazamiento horizontal, anclas rotas ni problemas de `<main>` o aviso de datos ficticios. Peso dentro de los límites. No vi capturas a ojo.
+
+### Sugerencias para René
+- Revisa que las fotos de taller y navidad carguen (no pude verlas); si fallan, se ocultan solas.
+- Garantías, plazos y horarios de las preguntas son ejemplos ficticios.
+- Pendiente: mejoras al currículum (teléfono o LinkedIn, logros medibles), rediseño del portafolio y fotos en centro-cultural y mascotas.
+
 ## 2026-12-03 (mejora diaria, jornada breve)
 
 Parte desde `main` (no había solicitudes abiertas de ramas `claude/...`).
