@@ -1,5 +1,61 @@
 # Registro de cambios
 
+## 2026-12-04 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #65 (`claude/mejora-2026-12-03`); esta solicitud depende de ella hasta que se fusione.
+
+### Referencias de competencia
+- Talleres mecánicos de Valdivia: la búsqueda devolvió solo directorios (Mercantil, 2x3, Autocosmos) y artículos, ningún sitio propio que comparar. Idea aplicada de lo que suele preguntar la gente: garantía concreta y poder ver la pieza cambiada. No se copió texto, imágenes ni código. No revisé referencias de portafolios de agencias hoy.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Taller, Navidad, Mascotas y Centro Cultural. Sin rediseño hoy. Pesa 63 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `taller/`: banda con foto de un muro de herramientas antes de las preguntas; 2 preguntas nuevas (garantía del trabajo, ver el desarme).
+- `navidad/`: foto de un adorno de madera sobre las preguntas; 2 preguntas nuevas (departamentos chicos, luz que se apaga).
+- `mascotas/`: 2 preguntas nuevas (azúcar y sal, gatos).
+- `centro-cultural/`: 2 preguntas nuevas (fotos en sala, niños pequeños). Sin foto nueva: no pude abrir más páginas de Unsplash.
+- Fotos en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Validación
+Las 25 páginas a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, desplazamiento horizontal, anclas rotas ni problemas de `<main>` o aviso de datos ficticios. Peso dentro de los límites. No vi capturas a ojo.
+
+### Sugerencias para René
+- Revisa que las fotos de taller y navidad carguen (no pude verlas); si fallan, se ocultan solas.
+- Garantías, plazos y horarios de las preguntas son ejemplos ficticios.
+- Pendiente: mejoras al currículum (teléfono o LinkedIn, logros medibles), rediseño del portafolio y fotos en centro-cultural y mascotas.
+
+## 2026-12-03 (mejora diaria, jornada breve)
+
+Parte desde `main` (no había solicitudes abiertas de ramas `claude/...`).
+
+### Referencias de competencia
+- Cabañas de Pucón y Villarrica: la búsqueda devolvió sobre todo agregadores (Booking, Airbnb); revisé el listado de Interpatagonia. Idea aplicada: datos prácticos primero (qué llevar, dónde comprar, estacionamiento) y tono directo, de tú. No se copió texto, imágenes ni código. No revisé sitios de sushi, kayak ni cervecerías.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Cabañas, Sushi, Kayak y Cervecería. Sin rediseño hoy; ya tiene carrusel, filtros, cifras y proceso. Pesa 63 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `sushi/`: se quitó una pregunta repetida (delivery aparecía dos veces); pregunta nueva sobre descorche; banda con foto de sushi sobre plato negro antes de las preguntas.
+- `cabanas/`: se quitó una pregunta que repetía lo de leña y desayuno; 2 nuevas (sábanas y toallas, dónde comprar).
+- `kayak/`: 2 preguntas nuevas (perro, estacionamiento).
+- `cerveceria/`: 2 preguntas nuevas (comida, perros).
+- Foto en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Validación
+Las 25 páginas (portafolio, currículum y 23 demos) a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, desplazamiento horizontal ni problemas de `<main>` o aviso de datos ficticios. No revisé capturas a ojo. Demos bajo 56 KB.
+
+### Sugerencias para René
+- Revisa que la foto de sushi cargue (no pude verla); si falla, se oculta sola.
+- Descorche, distancias, cupos y horarios son ejemplos ficticios.
+- Pendiente: mejoras al currículum (teléfono o LinkedIn, logros medibles) y fotos en centro-cultural, navidad, mascotas y taller.
+
 ## 2026-12-02 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #63 (`claude/amigo-secreto-tolerante`); su único cambio es la página de amigo secreto en `propuestas/`. Esta solicitud depende de ella hasta que se fusione.
