@@ -1,5 +1,32 @@
 # Registro de cambios
 
+## 2026-12-06 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #67 (`claude/mejora-2026-12-05`), que depende de la #66 y la #65; esta solicitud depende de ellas hasta que se fusionen.
+
+### Referencias de competencia
+- Termas del sur de Chile: la búsqueda devolvió notas de prensa y guías de viaje (Meteored, La Tercera, chile.travel), no sitios propios. Idea aplicada: avisar con franqueza lo que la gente pregunta antes de ir (señal de celular, repetir turno). No se copió texto, imágenes ni código. No revisé portafolios de agencias hoy.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Termas, Hostal, Heladería y Fotografía. Sin rediseño hoy. Pesa 63 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `termas/`: 2 preguntas nuevas (señal de celular, quedarse más de un turno).
+- `hostal/`: 2 preguntas nuevas (desayuno, cómo llegar desde el terminal).
+- `heladeria/`: 2 preguntas nuevas (helado para llevar en verano, conos sin gluten).
+- `fotografia/`: 2 preguntas nuevas (mascotas y familiares, abono y pago).
+- Sin fotos nuevas hoy; no regeneré capturas.
+
+### Validación
+Las 25 páginas a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, desplazamiento horizontal ni problemas de `<main>` o aviso de datos ficticios. No vi capturas a ojo.
+
+### Sugerencias para René
+- Plazos, precios y condiciones de las preguntas son ejemplos ficticios.
+- Pendiente: teléfono o LinkedIn y logros medibles en el currículum, rediseño más atrevido del portafolio y del currículum, y fotos en centro-cultural y mascotas.
+
 ## 2026-12-05 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #66 (`claude/mejora-2026-12-04`), que a su vez depende de la #65; esta solicitud depende de ellas hasta que se fusionen.
