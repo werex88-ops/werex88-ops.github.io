@@ -1,5 +1,33 @@
 # Registro de cambios
 
+## 2026-12-07 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #68 (`claude/mejora-2026-12-06`), que depende de la #67, #66 y #65; esta solicitud depende de ellas hasta que se fusionen.
+
+### Referencias de competencia
+- No revisé sitios de referencia hoy: las búsquedas se dedicaron a obtener fotos verificadas. Sin ideas nuevas que anotar.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Ferretería, Madera, Centro cultural y Mascotas. Sin rediseño hoy (ya tiene carrusel, filtros, búsqueda, tarjetas con efecto, servicios, proceso y contacto). Pesa 63 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `ferreteria/`: se corrigió una contradicción (una pregunta decía despacho gratis sobre $25.000; el pedido lo da gratis desde $60.000); respuestas de despacho rural y corte de madera más concretas; pregunta nueva sobre factura.
+- `madera/`: se quitó una pregunta repetida sobre envíos fuera de la región (quedó una, más completa); aclarado el plazo de una mesa a medida frente al de las piezas del armador; banda con foto de una casa de madera entre árboles.
+- `centro-cultural/`: se fusionaron dos preguntas repetidas sobre niños y sobre fotos; banda con foto de una sala de exposición.
+- `mascotas/`: 2 preguntas nuevas (qué día llega el pedido, bocaditos para cachorros); banda con foto de un perro y su dueño junto a un lago.
+- Fotos registradas en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Validación
+Las 25 páginas a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, desplazamiento horizontal ni problemas de `<main>` o aviso de datos ficticios. No vi capturas a ojo; las fotos nuevas se ocultan solas si no cargan.
+
+### Sugerencias para René
+- Revisa que las tres fotos nuevas carguen y te gusten; la del perro está tomada en Japón (lago), cámbiala si prefieres un paisaje del sur.
+- Plazos, precios y condiciones de las preguntas son ejemplos ficticios.
+- Pendiente: teléfono o LinkedIn y logros medibles en el currículum, y un rediseño más atrevido del currículum.
+
 ## 2026-12-06 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #67 (`claude/mejora-2026-12-05`), que depende de la #66 y la #65; esta solicitud depende de ellas hasta que se fusionen.
