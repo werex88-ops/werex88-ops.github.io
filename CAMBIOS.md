@@ -1,5 +1,172 @@
 # Registro de cambios
 
+## 2026-12-08 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #69 (`claude/mejora-2026-12-07`), que depende de la #68, #67, #66 y #65; esta solicitud depende de ellas hasta que se fusionen.
+
+### Referencias de competencia
+- Panaderías de masa madre en Chile: la búsqueda devolvió notas de prensa, un supermercado y repositorios académicos, no sitios propios de panaderías del sur. Idea aplicada: avisar con franqueza qué pasa con el pan que sobra y a qué hora sale cada horneada. No se copió texto, imágenes ni código. No revisé portafolios de agencias hoy.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Barbería, Gimnasio, Cafetería y Panadería. Sin rediseño hoy.
+
+### Demos tocadas (4 + 1 arreglo)
+- `panaderia/`: 2 preguntas nuevas (pan del día anterior a mitad de precio desde las 17:00, horarios de horneada de las empanadas).
+- `gimnasio/`: 2 preguntas nuevas (cómo se paga el plan, reserva de clases con cupos de 16).
+- `cafeteria/`: 2 preguntas nuevas (leche sin lactosa, medios de pago).
+- `barberia/`: 2 preguntas nuevas (domingos y feriados, cómo cancelar o cambiar la hora).
+- `velas/` (arreglo): se quitó una contradicción (una pregunta decía 220 g = 50 horas y otra 200 g = 40–45 horas) y una pregunta repetida sobre cortar la mecha, que se fusionó con la del vaso ennegrecido; pregunta nueva sobre regalos con fecha.
+- Sin fotos nuevas ni capturas regeneradas hoy.
+
+### Validación
+Revisión de HTML y conteo de preguntas; las páginas editadas solo recibieron texto y una insignia. No hice captura a ojo.
+
+### Sugerencias para René
+- Horarios, precios y condiciones de las preguntas nuevas son ejemplos ficticios; ajústalos si algún cliente real se parece.
+- Pendiente: rediseño más atrevido del currículum y del portafolio; teléfono o LinkedIn y logros medibles en el currículum; fotos en las demos que aún no las tienen.
+
+## 2026-12-07 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #68 (`claude/mejora-2026-12-06`), que depende de la #67, #66 y #65; esta solicitud depende de ellas hasta que se fusionen.
+
+### Referencias de competencia
+- No revisé sitios de referencia hoy: las búsquedas se dedicaron a obtener fotos verificadas. Sin ideas nuevas que anotar.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Ferretería, Madera, Centro cultural y Mascotas. Sin rediseño hoy (ya tiene carrusel, filtros, búsqueda, tarjetas con efecto, servicios, proceso y contacto). Pesa 63 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `ferreteria/`: se corrigió una contradicción (una pregunta decía despacho gratis sobre $25.000; el pedido lo da gratis desde $60.000); respuestas de despacho rural y corte de madera más concretas; pregunta nueva sobre factura.
+- `madera/`: se quitó una pregunta repetida sobre envíos fuera de la región (quedó una, más completa); aclarado el plazo de una mesa a medida frente al de las piezas del armador; banda con foto de una casa de madera entre árboles.
+- `centro-cultural/`: se fusionaron dos preguntas repetidas sobre niños y sobre fotos; banda con foto de una sala de exposición.
+- `mascotas/`: 2 preguntas nuevas (qué día llega el pedido, bocaditos para cachorros); banda con foto de un perro y su dueño junto a un lago.
+- Fotos registradas en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Validación
+Las 25 páginas a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, desplazamiento horizontal ni problemas de `<main>` o aviso de datos ficticios. No vi capturas a ojo; las fotos nuevas se ocultan solas si no cargan.
+
+### Sugerencias para René
+- Revisa que las tres fotos nuevas carguen y te gusten; la del perro está tomada en Japón (lago), cámbiala si prefieres un paisaje del sur.
+- Plazos, precios y condiciones de las preguntas son ejemplos ficticios.
+- Pendiente: teléfono o LinkedIn y logros medibles en el currículum, y un rediseño más atrevido del currículum.
+
+## 2026-12-06 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #67 (`claude/mejora-2026-12-05`), que depende de la #66 y la #65; esta solicitud depende de ellas hasta que se fusionen.
+
+### Referencias de competencia
+- Termas del sur de Chile: la búsqueda devolvió notas de prensa y guías de viaje (Meteored, La Tercera, chile.travel), no sitios propios. Idea aplicada: avisar con franqueza lo que la gente pregunta antes de ir (señal de celular, repetir turno). No se copió texto, imágenes ni código. No revisé portafolios de agencias hoy.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Termas, Hostal, Heladería y Fotografía. Sin rediseño hoy. Pesa 63 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `termas/`: 2 preguntas nuevas (señal de celular, quedarse más de un turno).
+- `hostal/`: 2 preguntas nuevas (desayuno, cómo llegar desde el terminal).
+- `heladeria/`: 2 preguntas nuevas (helado para llevar en verano, conos sin gluten).
+- `fotografia/`: 2 preguntas nuevas (mascotas y familiares, abono y pago).
+- Sin fotos nuevas hoy; no regeneré capturas.
+
+### Validación
+Las 25 páginas a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, desplazamiento horizontal ni problemas de `<main>` o aviso de datos ficticios. No vi capturas a ojo.
+
+### Sugerencias para René
+- Plazos, precios y condiciones de las preguntas son ejemplos ficticios.
+- Pendiente: teléfono o LinkedIn y logros medibles en el currículum, rediseño más atrevido del portafolio y del currículum, y fotos en centro-cultural y mascotas.
+
+## 2026-12-05 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #66 (`claude/mejora-2026-12-04`), que a su vez depende de la #65; esta solicitud depende de ellas hasta que se fusionen.
+
+### Referencias de competencia
+- Panaderías artesanales: la búsqueda en Valdivia devolvió formularios y avisos de empleo; usé como referencia una nota de La Tercera sobre una panadería de barrio de Santiago. Idea aplicada: datos prácticos de retiro (hasta qué hora guardan el pedido, cuándo hay menos fila) y tono cálido y concreto. No se copió texto, imágenes ni código. No revisé portafolios de agencias hoy.
+
+### Currículum
+- El menú de secciones, que desaparecía en móvil, ahora es una franja de botones deslizable bajo la barra superior (con la sección activa resaltada). El contenido no cambió; la versión impresa A4 queda igual (el menú se oculta al imprimir). Pesa 54 KB (límite 90 KB).
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Panadería, Velas, Gimnasio y Barbería. Sin rediseño hoy. Pesa 63 KB.
+
+### Demos tocadas (4)
+- `panaderia/`: se fusionaron dos preguntas repetidas sobre anticipación; 2 preguntas nuevas (retiro tardío, mejor hora para ir).
+- `velas/`: se quitó una pregunta que repetía lo de reciclar el vaso; 2 nuevas (duración de la vela, cómo cortar la mecha); banda con foto de una vela sobre mesa de madera antes de las preguntas.
+- `gimnasio/`: se quitaron dos preguntas duplicadas que se contradecían (estacionamiento de 20 vs 14 cupos, congelar plan dos veces); 2 nuevas (toalla y candado, cómo darse de baja).
+- `barberia/`: 2 preguntas nuevas (hora para dos personas, atraso).
+- Foto de velas en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Validación
+Las 25 páginas a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, desplazamiento horizontal, anclas rotas ni problemas de `<main>` o aviso de datos ficticios. Vi la captura del currículum a 390 px; no vi capturas de las demos.
+
+### Sugerencias para René
+- Revisa que la foto de velas cargue (no la pude ver); si falla, se oculta sola.
+- Horarios, duraciones y plazos de las preguntas son ejemplos ficticios.
+- Pendiente: teléfono o LinkedIn y logros medibles en el currículum, rediseño del portafolio, y fotos en centro-cultural y mascotas.
+
+## 2026-12-04 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #65 (`claude/mejora-2026-12-03`); esta solicitud depende de ella hasta que se fusione.
+
+### Referencias de competencia
+- Talleres mecánicos de Valdivia: la búsqueda devolvió solo directorios (Mercantil, 2x3, Autocosmos) y artículos, ningún sitio propio que comparar. Idea aplicada de lo que suele preguntar la gente: garantía concreta y poder ver la pieza cambiada. No se copió texto, imágenes ni código. No revisé referencias de portafolios de agencias hoy.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Taller, Navidad, Mascotas y Centro Cultural. Sin rediseño hoy. Pesa 63 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `taller/`: banda con foto de un muro de herramientas antes de las preguntas; 2 preguntas nuevas (garantía del trabajo, ver el desarme).
+- `navidad/`: foto de un adorno de madera sobre las preguntas; 2 preguntas nuevas (departamentos chicos, luz que se apaga).
+- `mascotas/`: 2 preguntas nuevas (azúcar y sal, gatos).
+- `centro-cultural/`: 2 preguntas nuevas (fotos en sala, niños pequeños). Sin foto nueva: no pude abrir más páginas de Unsplash.
+- Fotos en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Validación
+Las 25 páginas a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, desplazamiento horizontal, anclas rotas ni problemas de `<main>` o aviso de datos ficticios. Peso dentro de los límites. No vi capturas a ojo.
+
+### Sugerencias para René
+- Revisa que las fotos de taller y navidad carguen (no pude verlas); si fallan, se ocultan solas.
+- Garantías, plazos y horarios de las preguntas son ejemplos ficticios.
+- Pendiente: mejoras al currículum (teléfono o LinkedIn, logros medibles), rediseño del portafolio y fotos en centro-cultural y mascotas.
+
+## 2026-12-03 (mejora diaria, jornada breve)
+
+Parte desde `main` (no había solicitudes abiertas de ramas `claude/...`).
+
+### Referencias de competencia
+- Cabañas de Pucón y Villarrica: la búsqueda devolvió sobre todo agregadores (Booking, Airbnb); revisé el listado de Interpatagonia. Idea aplicada: datos prácticos primero (qué llevar, dónde comprar, estacionamiento) y tono directo, de tú. No se copió texto, imágenes ni código. No revisé sitios de sushi, kayak ni cervecerías.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Cabañas, Sushi, Kayak y Cervecería. Sin rediseño hoy; ya tiene carrusel, filtros, cifras y proceso. Pesa 63 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `sushi/`: se quitó una pregunta repetida (delivery aparecía dos veces); pregunta nueva sobre descorche; banda con foto de sushi sobre plato negro antes de las preguntas.
+- `cabanas/`: se quitó una pregunta que repetía lo de leña y desayuno; 2 nuevas (sábanas y toallas, dónde comprar).
+- `kayak/`: 2 preguntas nuevas (perro, estacionamiento).
+- `cerveceria/`: 2 preguntas nuevas (comida, perros).
+- Foto en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Validación
+Las 25 páginas (portafolio, currículum y 23 demos) a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, desplazamiento horizontal ni problemas de `<main>` o aviso de datos ficticios. No revisé capturas a ojo. Demos bajo 56 KB.
+
+### Sugerencias para René
+- Revisa que la foto de sushi cargue (no pude verla); si falla, se oculta sola.
+- Descorche, distancias, cupos y horarios son ejemplos ficticios.
+- Pendiente: mejoras al currículum (teléfono o LinkedIn, logros medibles) y fotos en centro-cultural, navidad, mascotas y taller.
+
 ## 2026-12-02 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #63 (`claude/amigo-secreto-tolerante`); su único cambio es la página de amigo secreto en `propuestas/`. Esta solicitud depende de ella hasta que se fusione.
