@@ -1,5 +1,33 @@
 # Registro de cambios
 
+## 2026-12-08 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #69 (`claude/mejora-2026-12-07`), que depende de la #68, #67, #66 y #65; esta solicitud depende de ellas hasta que se fusionen.
+
+### Referencias de competencia
+- Panaderías de masa madre en Chile: la búsqueda devolvió notas de prensa, un supermercado y repositorios académicos, no sitios propios de panaderías del sur. Idea aplicada: avisar con franqueza qué pasa con el pan que sobra y a qué hora sale cada horneada. No se copió texto, imágenes ni código. No revisé portafolios de agencias hoy.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Barbería, Gimnasio, Cafetería y Panadería. Sin rediseño hoy.
+
+### Demos tocadas (4 + 1 arreglo)
+- `panaderia/`: 2 preguntas nuevas (pan del día anterior a mitad de precio desde las 17:00, horarios de horneada de las empanadas).
+- `gimnasio/`: 2 preguntas nuevas (cómo se paga el plan, reserva de clases con cupos de 16).
+- `cafeteria/`: 2 preguntas nuevas (leche sin lactosa, medios de pago).
+- `barberia/`: 2 preguntas nuevas (domingos y feriados, cómo cancelar o cambiar la hora).
+- `velas/` (arreglo): se quitó una contradicción (una pregunta decía 220 g = 50 horas y otra 200 g = 40–45 horas) y una pregunta repetida sobre cortar la mecha, que se fusionó con la del vaso ennegrecido; pregunta nueva sobre regalos con fecha.
+- Sin fotos nuevas ni capturas regeneradas hoy.
+
+### Validación
+Revisión de HTML y conteo de preguntas; las páginas editadas solo recibieron texto y una insignia. No hice captura a ojo.
+
+### Sugerencias para René
+- Horarios, precios y condiciones de las preguntas nuevas son ejemplos ficticios; ajústalos si algún cliente real se parece.
+- Pendiente: rediseño más atrevido del currículum y del portafolio; teléfono o LinkedIn y logros medibles en el currículum; fotos en las demos que aún no las tienen.
+
 ## 2026-12-07 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #68 (`claude/mejora-2026-12-06`), que depende de la #67, #66 y #65; esta solicitud depende de ellas hasta que se fusionen.
