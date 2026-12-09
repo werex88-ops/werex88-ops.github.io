@@ -292,3 +292,4 @@ Se muestran como imagen de fondo de la portada y en una franja de galería; si u
 - `centro-cultural` banda antes de las preguntas (sala de exposición vacía de muros blancos, Julia Taubitz) — https://images.unsplash.com/photo-1774021794758-f3fd2e866620
 - `madera` banda antes de las preguntas (casa de madera entre árboles y cerro, Matthew Sichkaruk) — https://images.unsplash.com/photo-1583878594798-c31409c8ab4a
 - `mascotas` banda antes de las preguntas (hombre y perro corriendo hacia un lago) — https://images.unsplash.com/photo-1714999497019-937047a5b5f4
+- `kayak` banda "Así se ve el lago con poco viento" (kayak rojo sobre aguas calmas, Beck VdlaRok) — https://images.unsplash.com/photo-1605571413433-5317578a2107
