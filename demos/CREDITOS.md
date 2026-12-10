@@ -293,3 +293,7 @@ Se muestran como imagen de fondo de la portada y en una franja de galería; si u
 - `madera` banda antes de las preguntas (casa de madera entre árboles y cerro, Matthew Sichkaruk) — https://images.unsplash.com/photo-1583878594798-c31409c8ab4a
 - `mascotas` banda antes de las preguntas (hombre y perro corriendo hacia un lago) — https://images.unsplash.com/photo-1714999497019-937047a5b5f4
 - `kayak` banda "Así se ve el lago con poco viento" (kayak rojo sobre aguas calmas, Beck VdlaRok) — https://images.unsplash.com/photo-1605571413433-5317578a2107
+
+## Jornada 10-12-2026 (enlazada directo; licencia Unsplash gratuita, identificador copiado de la página de la foto; la imagen en sí no se pudo ver desde este entorno)
+- `plantas` banda antes de las preguntas (planta en maceta iluminada por el sol, P / excusethemoss) — https://images.unsplash.com/photo-1751741910904-4226daa332db · https://unsplash.com/photos/a-potted-plant-is-lit-by-sunlight-4XkbEt6tw18
+- Reservadas, no usadas: https://images.unsplash.com/photo-1646239646963-b0b9be56d6b5 (colchoneta con dos bloques, Samantha Sheppard), https://images.unsplash.com/photo-1579016749257-3f5205b5e5ae (colchonetas sobre piso de madera, John Collins)
