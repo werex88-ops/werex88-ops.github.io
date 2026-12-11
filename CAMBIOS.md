@@ -1,5 +1,33 @@
 # Registro de cambios
 
+## 2026-12-11 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #72 (`claude/mejora-2026-12-10`), que depende de la #71, #70, #69, #68, #67, #66 y #65; esta solicitud depende de ellas hasta que se fusionen.
+
+### Referencias de competencia
+- Hostales en Valdivia: la búsqueda solo devolvió agregadores (Kayak, Hotels.com, Expedia, Airbnb), sin sitios propios que comparar. Idea aplicada: responder lo práctico que preocupa en el sur (ropa mojada por la lluvia, pieza para una persona sola).
+- Ficha de un servicio de diseño web en 2x3.cl: estructura clara (descripción, precios, plazos, pasos para contratar) y llamados a la acción directos («Reservar», «Enviar mensaje»). Idea: mantener visibles precios y pasos en el portafolio. No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Termas, Hostal, Heladería y Fotografía. Sin rediseño hoy. Pesa 63 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `termas/`: 2 preguntas nuevas (cuánto dura el turno, ir solo o en grupo).
+- `hostal/`: se corrigió una contradicción (el desayuno decía 7:30 a 10:30 en una parte y 8:00 a 10:00 en una pregunta; ahora ambas dicen 7:30 a 10:30); 2 preguntas nuevas (pieza individual, secar ropa mojada).
+- `heladeria/`: 2 preguntas nuevas (probar sabores, atención con lluvia; coherente con el horario: lunes cerrado).
+- `fotografia/`: 2 preguntas nuevas (visitar el estudio, fotos sin editar).
+- Sin fotos nuevas hoy: estas cuatro ya tienen fotos de Unsplash. No regeneré capturas.
+
+### Validación
+Portafolio y las 4 demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, desplazamiento horizontal ni problemas de `<main>`; aviso de datos ficticios presente en las demos. No vi capturas ni revisé las 25 páginas. Demos bajo 50 KB.
+
+### Sugerencias para René
+- Plazos, cobros y políticas de las preguntas nuevas son ejemplos ficticios.
+- Pendiente: rediseño más atrevido del currículum y del portafolio; teléfono o LinkedIn y logros medibles en el currículum.
+
 ## 2026-12-10 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #71 (`claude/mejora-2026-12-09`), que depende de la #70, #69, #68, #67, #66 y #65; esta solicitud depende de ellas hasta que se fusionen.
