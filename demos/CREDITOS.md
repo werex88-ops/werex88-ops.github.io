@@ -297,3 +297,4 @@ Se muestran como imagen de fondo de la portada y en una franja de galería; si u
 ## Jornada 10-12-2026 (enlazada directo; licencia Unsplash gratuita, identificador copiado de la página de la foto; la imagen en sí no se pudo ver desde este entorno)
 - `plantas` banda antes de las preguntas (planta en maceta iluminada por el sol, P / excusethemoss) — https://images.unsplash.com/photo-1751741910904-4226daa332db · https://unsplash.com/photos/a-potted-plant-is-lit-by-sunlight-4XkbEt6tw18
 - Reservadas, no usadas: https://images.unsplash.com/photo-1646239646963-b0b9be56d6b5 (colchoneta con dos bloques, Samantha Sheppard), https://images.unsplash.com/photo-1579016749257-3f5205b5e5ae (colchonetas sobre piso de madera, John Collins)
+- `veterinaria` (banda de revisión dental, enlace directo) — https://images.unsplash.com/photo-1770836037816-4445dbd449fd

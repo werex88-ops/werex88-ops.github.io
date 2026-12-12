@@ -1,5 +1,35 @@
 # Registro de cambios
 
+## 2026-12-12 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #73 (`claude/mejora-2026-12-11`), que depende de la #72, #71, #70, #69, #68, #67, #66 y #65; esta solicitud depende de ellas hasta que se fusionen.
+
+### Referencias de competencia
+- Clínicas veterinarias en Valdivia y Los Ríos: la búsqueda solo devolvió directorios y agendadores (AgendaPro, Mercantil), sin sitios propios que comparar. Idea aplicada: mostrar lo que se mira en cada control (la boca) y ofrecer presupuesto por escrito antes de un procedimiento.
+- Ficha de un servicio de portafolio web en 2x3.cl (visto en días anteriores): precios, plazos y pasos visibles. Sin copiar texto, imágenes ni código. No pude revisar portafolios de agencias en profundidad hoy.
+
+### Currículum
+- Sello circular giratorio «Valdivia · Los Ríos · Web y soporte TI» con monograma RC sobre la ficha del cargo actual (decorativo, oculto en impresión y con `prefers-reduced-motion`).
+- Las tres cifras de la portada cuentan hasta su valor al aparecer (el texto final no cambia; sin animación si se pide menos movimiento). Contenido, enlaces y versión A4 intactos. Pesa 56 KB (límite 90 KB).
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Veterinaria, Navidad, Taller y Madera. Sin rediseño hoy (el carrusel, los filtros y las secciones ya existen). Pesa 63 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `veterinaria/` (Weñi): banda con foto de una revisión dental antes de las preguntas; 2 preguntas nuevas (limpieza dental con anestesia y ayuno, ficha para segunda opinión).
+- `navidad/` (Estrella Austral): 2 preguntas nuevas (cuánto demora la instalación, consumo de las luces LED).
+- `taller/` (Newen): 2 preguntas nuevas (autos con más de diez años, ver el auto durante la reparación).
+- `madera/` (Mañío): 2 preguntas nuevas (ver las maderas antes de elegir, reparación de muebles ajenos).
+- Foto nueva solo en veterinaria, registrada en `demos/CREDITOS.md` (enlace directo, con `onerror` que oculta la banda). No regeneré capturas.
+
+### Validación
+Currículum, portafolio y las 4 demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin 404 locales, sin desplazamiento horizontal, una sola etiqueta `<main>`, anclas válidas y aviso de datos ficticios en las demos. Vi la captura del currículum; no revisé capturas de las demos ni las 25 páginas. Demos bajo 56 KB.
+
+### Sugerencias para René
+- Plazos, tiempos y condiciones de las preguntas nuevas son ejemplos ficticios.
+- Revisa que la foto de la veterinaria cargue (no pude verla con la red bloqueada).
+- Pendiente: rediseño más atrevido del portafolio; teléfono o LinkedIn y logros medibles en el currículum; fotos en demos que aún tienen pocas (yoga, contable, barbería).
+
 ## 2026-12-11 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #72 (`claude/mejora-2026-12-10`), que depende de la #71, #70, #69, #68, #67, #66 y #65; esta solicitud depende de ellas hasta que se fusionen.
