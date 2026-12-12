@@ -312,6 +312,18 @@ h1.nombre{background:linear-gradient(100deg,var(--tinta) 40%,var(--acento) 78%,v
 @media print{#progreso{display:none}header.hero::before,header.hero::after,.ficha::before{display:none}header.hero{background:none}h1.nombre{background:none;color:var(--tinta);-webkit-background-clip:border-box}.cifras div b{background:none;color:var(--tinta)}.sec-cab .num{color:var(--acento);background:none;padding:0}.exp{background:none;border-left:2px solid var(--linea)}}
 </style>
 <noscript><style>.rv{opacity:1;transform:none}</style></noscript>
+<style>
+/* 05-12-2026: menú de secciones también en móvil (franja deslizable) */
+@media (max-width:680px){
+nav.top .wrap{flex-wrap:wrap;height:auto;padding-top:8px;padding-bottom:8px;gap:4px 12px}
+nav.top ul{display:flex;order:3;width:100%;gap:8px;overflow-x:auto;padding:2px 0 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.top ul::-webkit-scrollbar{display:none}
+nav.top ul a{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:1px solid var(--linea);border-radius:999px;white-space:nowrap;background:#fff;font-size:.86rem}
+nav.top ul a[aria-current]{background:var(--tinta);color:#fff;border-color:var(--tinta);box-shadow:none;padding-bottom:0}
+html{scroll-padding-top:120px}
+}
+@media print{nav.top{display:none!important}}
+</style>
 </head>
 <body>
 
@@ -353,7 +365,8 @@ h1.nombre{background:linear-gradient(100deg,var(--tinta) 40%,var(--acento) 78%,v
         </div>
       </div>
       <aside class="ficha" aria-label="Cargo actual y datos de contacto">
-        <span class="cargo-etq">Cargo actual</span>
+        <svg class="sello" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><defs><path id="sello-c" d="M50 50m-37 0a37 37 0 1 1 74 0a37 37 0 1 1-74 0"/></defs><circle cx="50" cy="50" r="48" fill="#14213D"/><text font-size="9.5" font-weight="700" letter-spacing="2.6" fill="#fff" font-family="Inter,sans-serif"><textPath href="#sello-c">VALDIVIA · LOS RÍOS · WEB Y SOPORTE TI · </textPath></text><circle cx="50" cy="50" r="19" fill="#F2A93B"/><text x="50" y="57" text-anchor="middle" font-size="20" font-family="Instrument Serif,Georgia,serif" fill="#14213D">RC</text></svg>
+      <span class="cargo-etq">Cargo actual</span>
         <h2>Profesional del Departamento de Formación en Arte y Cultura</h2>
         <p class="org">SEREMI de las Culturas, las Artes y el Patrimonio — Región de Los Ríos · desde marzo 2025</p>
         <dl>
@@ -762,6 +775,30 @@ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.write
 </style>
 <script>
 (function(){document.querySelectorAll('.competencia .chip, .comp .chip, .chips .chip').forEach(function(c,i,a){c.style.setProperty('--i',i%12)})})();
+</script>
+<style>
+/* 12-12-2026: sello giratorio y cifras que cuentan (solo pantalla) */
+.sello{position:absolute;right:-14px;top:-38px;width:88px;height:88px;animation:sello-gira 28s linear infinite;filter:drop-shadow(0 8px 14px rgba(20,33,61,.25));pointer-events:none}
+@keyframes sello-gira{to{transform:rotate(360deg)}}
+@media (max-width:680px){.sello{width:68px;height:68px;right:-6px;top:-30px}}
+@media (prefers-reduced-motion:reduce){.sello{animation:none}}
+@media print{.sello{display:none!important}}
+</style>
+<script>
+(function(){
+  var els=document.querySelectorAll('.cifras b');
+  if(!els.length||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return;io.unobserve(e.target);
+    var el=e.target,t=el.textContent,m=t.match(/\d+/);if(!m)return;
+    var n=+m[0],t0=null;
+    el.setAttribute('aria-label',t);
+    function paso(ts){if(!t0)t0=ts;var k=Math.min((ts-t0)/1100,1),v=Math.round(n*(1-Math.pow(1-k,3)));
+      el.textContent=t.replace(/\d+/,v);if(k<1)requestAnimationFrame(paso);else el.textContent=t;}
+    requestAnimationFrame(paso);
+  });},{threshold:.6});
+  els.forEach(function(el){io.observe(el)});
+})();
 </script>
 </body>
 </html>

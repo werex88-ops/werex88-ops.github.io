@@ -277,3 +277,24 @@ Se muestran como imagen de fondo de la portada y en una franja de galería; si u
 ## Jornada 02-12-2026 (enlazada directo; licencia Unsplash gratuita, identificador copiado de la página de resultados de Unsplash; la imagen en sí no pudo verse desde el entorno)
 - `veterinaria` banda antes de las preguntas (veterinario examinando a un perro en la camilla) — https://images.unsplash.com/photo-1770836037289-e00e5f351d11 — Alexander Mass · https://unsplash.com/photos/veterinarian-examines-a-dog-on-an-examination-table-I3KxEBS6iOc
 - Reservadas, no usadas hoy: https://images.unsplash.com/photo-1583878594798-c31409c8ab4a (casa de madera entre árboles y cerro, Matthew Sichkaruk), https://images.unsplash.com/photo-1610048899906-d8f64bc45464 (casa de madera en un lago, Sekwang Chia), https://images.unsplash.com/photo-1770836037275-38b44e4b101f (veterinario poniendo una inyección a un perro pequeño, Alexander Mass)
+
+## Jornada 03-12-2026 (enlazada directo; licencia Unsplash gratuita, identificador copiado de la página de resultados de Unsplash; la imagen en sí no pudo verse desde el entorno)
+- `sushi` banda antes de las preguntas (piezas de sushi sobre plato de cerámica negra) — https://images.unsplash.com/photo-1611143669185-af224c5e3252 — Jakub Dziubak · https://unsplash.com/photos/sushi-on-black-ceramic-plate-iOHJKJqO6E0
+- Reservadas, no usadas hoy: https://images.unsplash.com/photo-1628620801061-51e05d0ad917 (casa de madera junto a un lago entre árboles, Suelee Wright), https://images.unsplash.com/photo-1639405791326-b1168dd7ad71 (casa en el bosque junto a un río, Dan Cutler), https://images.unsplash.com/photo-1553621042-f6e147245754 (variedad de sushi, Riccardo Bergamini)
+
+## Jornada 04-12-2026 (enlazadas directo; licencia Unsplash gratuita, identificador copiado de la página de la foto o del listado; la imagen en sí no pudo verse desde el entorno)
+- `taller` banda antes de las preguntas (muro de taller con herramientas y mesón de trabajo) — https://images.unsplash.com/photo-1760310936486-4dd450aab2a8 — camera obscura · https://unsplash.com/s/photos/workshop-tools
+- `navidad` antes de las preguntas (adorno de madera colgado de un árbol de Navidad) — https://images.unsplash.com/photo-1675375886500-9dbc6a758188 — Dawn McDonald · https://unsplash.com/photos/a-wooden-ornament-hanging-from-a-christmas-tree-DZaXyUi3LxU
+- Reservadas, no usadas hoy: https://images.unsplash.com/photo-1788296817269-8df0458ab799 (herramientas de carpintería en un taller soleado, HENG YIN), https://images.unsplash.com/photo-1518709414768-a88981a4515d (taladro Makita y esmeril angular, Sidney Pearce)
+- `velas/` (banda antes de las preguntas, enlace directo) — https://images.unsplash.com/photo-1636401254943-be3c6fe2b0d2
+
+## Jornada 07-12-2026 (enlazadas directo; licencia Unsplash gratuita, identificador copiado de la página de la foto; la imagen en sí no se pudo ver desde este entorno)
+- `centro-cultural` banda antes de las preguntas (sala de exposición vacía de muros blancos, Julia Taubitz) — https://images.unsplash.com/photo-1774021794758-f3fd2e866620
+- `madera` banda antes de las preguntas (casa de madera entre árboles y cerro, Matthew Sichkaruk) — https://images.unsplash.com/photo-1583878594798-c31409c8ab4a
+- `mascotas` banda antes de las preguntas (hombre y perro corriendo hacia un lago) — https://images.unsplash.com/photo-1714999497019-937047a5b5f4
+- `kayak` banda "Así se ve el lago con poco viento" (kayak rojo sobre aguas calmas, Beck VdlaRok) — https://images.unsplash.com/photo-1605571413433-5317578a2107
+
+## Jornada 10-12-2026 (enlazada directo; licencia Unsplash gratuita, identificador copiado de la página de la foto; la imagen en sí no se pudo ver desde este entorno)
+- `plantas` banda antes de las preguntas (planta en maceta iluminada por el sol, P / excusethemoss) — https://images.unsplash.com/photo-1751741910904-4226daa332db · https://unsplash.com/photos/a-potted-plant-is-lit-by-sunlight-4XkbEt6tw18
+- Reservadas, no usadas: https://images.unsplash.com/photo-1646239646963-b0b9be56d6b5 (colchoneta con dos bloques, Samantha Sheppard), https://images.unsplash.com/photo-1579016749257-3f5205b5e5ae (colchonetas sobre piso de madera, John Collins)
+- `veterinaria` (banda de revisión dental, enlace directo) — https://images.unsplash.com/photo-1770836037816-4445dbd449fd
