@@ -287,3 +287,8 @@ Se muestran como imagen de fondo de la portada y en una franja de galería; si u
 - `navidad` antes de las preguntas (adorno de madera colgado de un árbol de Navidad) — https://images.unsplash.com/photo-1675375886500-9dbc6a758188 — Dawn McDonald · https://unsplash.com/photos/a-wooden-ornament-hanging-from-a-christmas-tree-DZaXyUi3LxU
 - Reservadas, no usadas hoy: https://images.unsplash.com/photo-1788296817269-8df0458ab799 (herramientas de carpintería en un taller soleado, HENG YIN), https://images.unsplash.com/photo-1518709414768-a88981a4515d (taladro Makita y esmeril angular, Sidney Pearce)
 - `velas/` (banda antes de las preguntas, enlace directo) — https://images.unsplash.com/photo-1636401254943-be3c6fe2b0d2
+
+## Jornada 07-12-2026 (enlazadas directo; licencia Unsplash gratuita, identificador copiado de la página de la foto; la imagen en sí no se pudo ver desde este entorno)
+- `centro-cultural` banda antes de las preguntas (sala de exposición vacía de muros blancos, Julia Taubitz) — https://images.unsplash.com/photo-1774021794758-f3fd2e866620
+- `madera` banda antes de las preguntas (casa de madera entre árboles y cerro, Matthew Sichkaruk) — https://images.unsplash.com/photo-1583878594798-c31409c8ab4a
+- `mascotas` banda antes de las preguntas (hombre y perro corriendo hacia un lago) — https://images.unsplash.com/photo-1714999497019-937047a5b5f4
