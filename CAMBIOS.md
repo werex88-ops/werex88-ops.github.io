@@ -1,5 +1,33 @@
 # Registro de cambios
 
+## 2026-12-09 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #70 (`claude/mejora-2026-12-08`), que depende de la #69, #68, #67, #66 y #65; esta solicitud depende de ellas hasta que se fusionen.
+
+### Referencias de competencia
+- Cabañas de Pucón y Villarrica: la búsqueda solo devolvió agregadores (Airbnb, Booking, Interpatagonia), sin sitios propios que comparar. Idea aplicada: responder lo práctico que se pregunta antes de reservar (hora de salida, mínimo de noches, qué pasa si llegas tarde). No se copió texto, imágenes ni código. No revisé portafolios de agencias hoy.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Sushi, Cabañas, Kayak y Cervecería. Sin rediseño hoy (el carrusel y los filtros ya existen). Pesa 63 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `sushi/`: 2 preguntas nuevas (celebraciones y cumpleaños, qué pasa si no puedes ir a un omakase reservado).
+- `cabanas/`: 2 preguntas nuevas (hora de salida, mínimo de noches).
+- `kayak/`: banda con foto de un kayak rojo en aguas calmas antes de las preguntas; 2 preguntas nuevas (llegar tarde, mañana o tarde).
+- `cerveceria/`: 2 preguntas nuevas (latas para regalar o viajar, cada cuánto sale una cerveza nueva).
+- Foto en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Validación
+Portafolio y las 4 demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, desplazamiento horizontal ni problemas de `<main>`. No vi capturas ni revisé las 25 páginas. Demos bajo 56 KB.
+
+### Sugerencias para René
+- Revisa que la foto del kayak cargue (no pude verla); si falla, la banda se oculta sola.
+- Plazos, cobros y políticas de las preguntas nuevas son ejemplos ficticios.
+- Pendiente: rediseño más atrevido del currículum y del portafolio; teléfono o LinkedIn y logros medibles en el currículum; fotos en las demos que aún no las tienen.
+
 ## 2026-12-08 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #69 (`claude/mejora-2026-12-07`), que depende de la #68, #67, #66 y #65; esta solicitud depende de ellas hasta que se fusionen.
