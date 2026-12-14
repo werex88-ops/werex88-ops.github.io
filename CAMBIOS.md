@@ -1,5 +1,33 @@
 # Registro de cambios
 
+## 2026-12-13 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #74 (`claude/mejora-2026-12-12`), que depende de la #73 y anteriores; esta solicitud depende de ellas hasta que se fusionen.
+
+### Referencias de competencia
+- Barberías en Valdivia: la búsqueda solo devolvió agendadores (Fresha, AgendaPro), sin sitios propios que comparar. Idea aplicada: responder lo práctico (productos para la casa, dónde estacionar en hora punta).
+- Portafolio de servicios web en 2x3.cl (visto otros días): precios y pasos visibles. No se copió texto, imágenes ni código. No pude revisar portafolios de agencias en profundidad.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Barbería, Cafetería, Gimnasio y Panadería. Sin rediseño hoy (carrusel, filtros, tarjetas inclinables y secciones ya existen). Pesa 63 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `barberia/` (Tricahue): 2 preguntas nuevas (productos para casa, estacionamiento).
+- `cafeteria/` (Grano & Calma): 2 preguntas nuevas (grupos de trabajo, filtrado a elección).
+- `gimnasio/`: 2 preguntas nuevas (descuento estudiante, cambio de plan).
+- `panaderia/`: 2 preguntas nuevas (ver el amasado, retiro después del cierre). Descarté una de despacho por contradecir otra pregunta existente.
+- Sin fotos nuevas ni capturas regeneradas.
+
+### Validación
+Portafolio y las 4 demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin desplazamiento horizontal, una sola etiqueta `<main>`, anclas válidas y aviso de datos ficticios en las demos. No vi capturas. Demos bajo 48 KB.
+
+### Sugerencias para René
+- Precios, plazos y condiciones de las preguntas nuevas son ejemplos ficticios.
+- Pendiente: rediseño más atrevido del currículum; teléfono o LinkedIn y logros medibles; fotos adicionales en barbería y gimnasio.
+
 ## 2026-12-12 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #73 (`claude/mejora-2026-12-11`), que depende de la #72, #71, #70, #69, #68, #67, #66 y #65; esta solicitud depende de ellas hasta que se fusionen.
