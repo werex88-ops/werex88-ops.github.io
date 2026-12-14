@@ -312,6 +312,18 @@ h1.nombre{background:linear-gradient(100deg,var(--tinta) 40%,var(--acento) 78%,v
 @media print{#progreso{display:none}header.hero::before,header.hero::after,.ficha::before{display:none}header.hero{background:none}h1.nombre{background:none;color:var(--tinta);-webkit-background-clip:border-box}.cifras div b{background:none;color:var(--tinta)}.sec-cab .num{color:var(--acento);background:none;padding:0}.exp{background:none;border-left:2px solid var(--linea)}}
 </style>
 <noscript><style>.rv{opacity:1;transform:none}</style></noscript>
+<style>
+/* 05-12-2026: menú de secciones también en móvil (franja deslizable) */
+@media (max-width:680px){
+nav.top .wrap{flex-wrap:wrap;height:auto;padding-top:8px;padding-bottom:8px;gap:4px 12px}
+nav.top ul{display:flex;order:3;width:100%;gap:8px;overflow-x:auto;padding:2px 0 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.top ul::-webkit-scrollbar{display:none}
+nav.top ul a{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:1px solid var(--linea);border-radius:999px;white-space:nowrap;background:#fff;font-size:.86rem}
+nav.top ul a[aria-current]{background:var(--tinta);color:#fff;border-color:var(--tinta);box-shadow:none;padding-bottom:0}
+html{scroll-padding-top:120px}
+}
+@media print{nav.top{display:none!important}}
+</style>
 </head>
 <body>
 

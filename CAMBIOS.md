@@ -1,5 +1,33 @@
 # Registro de cambios
 
+## 2026-12-05 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #66 (`claude/mejora-2026-12-04`), que a su vez depende de la #65; esta solicitud depende de ellas hasta que se fusionen.
+
+### Referencias de competencia
+- Panaderías artesanales: la búsqueda en Valdivia devolvió formularios y avisos de empleo; usé como referencia una nota de La Tercera sobre una panadería de barrio de Santiago. Idea aplicada: datos prácticos de retiro (hasta qué hora guardan el pedido, cuándo hay menos fila) y tono cálido y concreto. No se copió texto, imágenes ni código. No revisé portafolios de agencias hoy.
+
+### Currículum
+- El menú de secciones, que desaparecía en móvil, ahora es una franja de botones deslizable bajo la barra superior (con la sección activa resaltada). El contenido no cambió; la versión impresa A4 queda igual (el menú se oculta al imprimir). Pesa 54 KB (límite 90 KB).
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Panadería, Velas, Gimnasio y Barbería. Sin rediseño hoy. Pesa 63 KB.
+
+### Demos tocadas (4)
+- `panaderia/`: se fusionaron dos preguntas repetidas sobre anticipación; 2 preguntas nuevas (retiro tardío, mejor hora para ir).
+- `velas/`: se quitó una pregunta que repetía lo de reciclar el vaso; 2 nuevas (duración de la vela, cómo cortar la mecha); banda con foto de una vela sobre mesa de madera antes de las preguntas.
+- `gimnasio/`: se quitaron dos preguntas duplicadas que se contradecían (estacionamiento de 20 vs 14 cupos, congelar plan dos veces); 2 nuevas (toalla y candado, cómo darse de baja).
+- `barberia/`: 2 preguntas nuevas (hora para dos personas, atraso).
+- Foto de velas en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Validación
+Las 25 páginas a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, desplazamiento horizontal, anclas rotas ni problemas de `<main>` o aviso de datos ficticios. Vi la captura del currículum a 390 px; no vi capturas de las demos.
+
+### Sugerencias para René
+- Revisa que la foto de velas cargue (no la pude ver); si falla, se oculta sola.
+- Horarios, duraciones y plazos de las preguntas son ejemplos ficticios.
+- Pendiente: teléfono o LinkedIn y logros medibles en el currículum, rediseño del portafolio, y fotos en centro-cultural y mascotas.
+
 ## 2026-12-04 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #65 (`claude/mejora-2026-12-03`); esta solicitud depende de ella hasta que se fusione.

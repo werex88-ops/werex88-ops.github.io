@@ -286,3 +286,4 @@ Se muestran como imagen de fondo de la portada y en una franja de galería; si u
 - `taller` banda antes de las preguntas (muro de taller con herramientas y mesón de trabajo) — https://images.unsplash.com/photo-1760310936486-4dd450aab2a8 — camera obscura · https://unsplash.com/s/photos/workshop-tools
 - `navidad` antes de las preguntas (adorno de madera colgado de un árbol de Navidad) — https://images.unsplash.com/photo-1675375886500-9dbc6a758188 — Dawn McDonald · https://unsplash.com/photos/a-wooden-ornament-hanging-from-a-christmas-tree-DZaXyUi3LxU
 - Reservadas, no usadas hoy: https://images.unsplash.com/photo-1788296817269-8df0458ab799 (herramientas de carpintería en un taller soleado, HENG YIN), https://images.unsplash.com/photo-1518709414768-a88981a4515d (taladro Makita y esmeril angular, Sidney Pearce)
+- `velas/` (banda antes de las preguntas, enlace directo) — https://images.unsplash.com/photo-1636401254943-be3c6fe2b0d2
