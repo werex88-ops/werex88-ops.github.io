@@ -1,5 +1,34 @@
 # Registro de cambios
 
+## 2026-12-14 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #75 (`claude/mejora-2026-12-13`), que depende de la #74 y anteriores (#65 a #74); esta solicitud depende de ellas hasta que se fusionen.
+
+### Referencias de competencia
+- Ferreterías en Río Bueno y Los Ríos: la búsqueda solo devolvió directorios (Mercantil, Yapo) y tiendas grandes, sin sitios propios que comparar. Idea aplicada: preguntas prácticas de mesón (medios de pago, pintura al color con muestra).
+- No pude revisar portafolios de agencias en profundidad hoy. No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Centro cultural, Ferretería, Mascotas y Sushi. Sin rediseño hoy. Pesa 63 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `centro-cultural/`: 2 preguntas nuevas (inscripción a talleres, arriendo de sala).
+- `ferreteria/`: 2 preguntas nuevas (medios de pago, pintura al color). Pesa 56 KB (límite 60 KB).
+- `mascotas/`: 2 preguntas nuevas (cómo pagar, qué pasa si no le gusta).
+- `sushi/`: 2 preguntas nuevas (opciones veganas, mejor hora para ir sin esperar; coherente con el horario martes a sábado).
+- Sin fotos nuevas ni capturas regeneradas.
+
+### Validación
+Portafolio y las 4 demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin desplazamiento horizontal y una sola etiqueta `<main>`. No vi capturas.
+
+### Sugerencias para René
+- Plazos, medios de pago y condiciones de las preguntas nuevas son ejemplos ficticios.
+- La ferretería está cerca del límite de 60 KB: conviene aligerarla antes de agregarle más.
+- Pendiente: rediseño más atrevido del currículum; teléfono o LinkedIn y logros medibles; fotos adicionales en barbería y gimnasio.
+
 ## 2026-12-13 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #74 (`claude/mejora-2026-12-12`), que depende de la #73 y anteriores; esta solicitud depende de ellas hasta que se fusionen.
