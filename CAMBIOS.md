@@ -1,5 +1,33 @@
 # Registro de cambios
 
+## 2026-12-10 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #71 (`claude/mejora-2026-12-09`), que depende de la #70, #69, #68, #67, #66 y #65; esta solicitud depende de ellas hasta que se fusionen.
+
+### Referencias de competencia
+- Viveros y plantas de interior en Los Ríos: la búsqueda devolvió solo avisos clasificados, directorios y grandes tiendas, sin sitios propios que comparar. Idea aplicada: responder dudas reales de quien compra una planta (poca luz, qué hacer en vacaciones). No se copió texto, imágenes ni código. No revisé portafolios de agencias hoy.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Plantas, Yoga, Velas y Contable. Sin rediseño hoy. Pesa 63 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `plantas/`: banda con foto de una planta iluminada por la ventana antes de las preguntas; 2 preguntas nuevas (poca luz, vacaciones).
+- `yoga/`: 2 preguntas nuevas (cuántas veces por semana, comer antes de la clase).
+- `velas/`: 2 preguntas nuevas (apagar sin humo, uso en dormitorio o baño).
+- `contable/`: 2 preguntas nuevas (tiempo de respuesta, empezar sin ventas).
+- Foto en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Validación
+Portafolio y las 4 demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, desplazamiento horizontal ni problemas de `<main>`, aviso de datos ficticios presente. No vi capturas ni revisé las 25 páginas. Demos bajo 56 KB.
+
+### Sugerencias para René
+- Revisa que la foto de plantas cargue (no pude verla); si falla, la banda se oculta sola.
+- Plazos y condiciones de las preguntas nuevas son ejemplos ficticios.
+- Pendiente: rediseño más atrevido del currículum y del portafolio; teléfono o LinkedIn y logros medibles en el currículum; fotos en las demos que aún no las tienen.
+
 ## 2026-12-09 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #70 (`claude/mejora-2026-12-08`), que depende de la #69, #68, #67, #66 y #65; esta solicitud depende de ellas hasta que se fusionen.
