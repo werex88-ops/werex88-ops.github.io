@@ -225,6 +225,14 @@
 .sos-r ul{margin:14px 0 22px 20px}.sos-r li{margin-bottom:8px}
 @media(max-width:860px){.sos-g{grid-template-columns:minmax(0,1fr);gap:28px}.sos-r{position:static}}
 @media(prefers-reduced-motion:reduce){.sos-f img,.sos-s button{transition:none}.sos-s button:hover{transform:none}}
+
+  .foto-band{padding:48px 0 8px}
+  .foto-band .fb{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:1120px;margin:0 auto;padding:0 22px}
+  .foto-band figure{margin:0;border-radius:18px;overflow:hidden;aspect-ratio:4/3;background:rgba(127,127,127,.18)}
+  .foto-band img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+  .foto-band figure:hover img{transform:scale(1.04)}
+  @media(max-width:640px){.foto-band .fb{grid-template-columns:1fr;gap:12px}.foto-band figure{aspect-ratio:16/10}}
+  @media(prefers-reduced-motion:reduce){.foto-band img{transition:none}}
 </style>
 </head>
 <body>
@@ -367,6 +375,8 @@
 </section>
 
 <section aria-label="Planta con luz de ventana" style="padding:0 20px 40px"><figure style="max-width:1100px;margin:0 auto"><img src="https://images.unsplash.com/photo-1751741910904-4226daa332db?w=1600&q=70&auto=format&fit=crop" alt="Planta en maceta iluminada por el sol de una ventana" loading="lazy" onerror="this.parentNode.remove()" style="width:100%;height:auto;max-height:440px;object-fit:cover;border-radius:18px;display:block"><figcaption style="margin-top:10px;font-size:.92rem;opacity:.8">La luz de la ventana decide más que el riego. Mírala antes de elegir.</figcaption></figure></section>
+<section class="foto-band" aria-label="Invernadero"><div class="fb"><figure><img src="https://images.unsplash.com/photo-1772907952251-09e722aafa6a?w=900&q=70&auto=format&fit=crop" alt="Invernadero lleno de plantas verdes y flores" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></figure><figure><img src="https://images.unsplash.com/photo-1772907952266-3a7981f3f234?w=900&q=70&auto=format&fit=crop" alt="Pasillo de un invernadero con plantas frondosas" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></figure></div></section>
+
 <section id="faq" style="padding-top:20px">
   <div class="contenedor faq">
     <div class="rv"><div class="cab" style="margin:0"><h2>Preguntas <span class="serif">frecuentes</span></h2></div></div>
@@ -381,6 +391,7 @@
       <details><summary>¿Vienen con maceta o solo la planta?</summary><p>Vienen en su maceta de cultivo, protegidas con papel. La maceta decorativa se compra aparte; si la quieres, agrégala al pedido y la enviamos con la planta.</p></details>
       <details><summary>¿Sobrevive en un departamento con poca luz?</summary><p>Algunas sí: el pothos y la sansevieria aguantan luz baja. Prueba el medidor «¿Cuánta luz tiene tu casa?» más arriba; si tu ventana da a un patio interior, evita cactus y suculentas, que se estiran y se debilitan.</p></details>
       <details><summary>¿Qué hago con mis plantas si me voy de vacaciones?</summary><p>Hasta dos semanas aguantan bien: riégalas a fondo antes de salir y déjalas lejos del sol directo. Si te vas por más tiempo, pídele a alguien que les dé un riego a mitad del viaje.</p></details>
+      <details><summary>¿Puedo ir a ver las plantas antes de comprar?</summary><p>Sí, con hora agendada por WhatsApp. Te mostramos el invernadero y eliges la planta en persona; el retiro es sin costo. (Dato de ejemplo.)</p></details>
     </div>
   </div>
 </section>
