@@ -1,5 +1,32 @@
 # Registro de cambios
 
+## 2026-12-15 (mejora diaria, jornada breve)
+
+Parte desde `main` (no había solicitudes abiertas; la #76 y anteriores ya están fusionadas).
+
+### Referencias de competencia
+Hoy no revisé sitios de referencia: dediqué la jornada a conseguir fotos verificadas. Sin copiar texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Plantas, Velas, Yoga y Contable. Sin rediseño hoy.
+
+### Demos tocadas (4)
+- `plantas/` (Raíz Verde): banda con 2 fotos de invernadero; pregunta nueva sobre visitar el invernadero.
+- `velas/`: banda con foto de mechas mojadas en cera de abeja; pregunta nueva sobre si son hechas a mano.
+- `contable/`: tercera foto (escritorio con calculadora) en la galería; pregunta nueva sobre la primera reunión sin costo.
+- `yoga/`: pregunta nueva (estacionamiento y bicicletas).
+- Fotos enlazadas directo desde Unsplash con `onerror` que las oculta; registradas en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Validación
+Portafolio y las 4 demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin desplazamiento horizontal y una sola etiqueta `<main>`. No vi capturas ni validé todas las páginas. Todas bajo 53 KB.
+
+### Sugerencias para René
+- Los datos de las preguntas nuevas son ejemplos ficticios. Revisa que las fotos nuevas carguen (no pude verlas con la red bloqueada).
+- Pendiente: rediseño más atrevido del currículum y del portafolio; teléfono o LinkedIn y logros medibles; fotos en barbería y gimnasio.
+
 ## 2026-12-14 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #75 (`claude/mejora-2026-12-13`), que depende de la #74 y anteriores (#65 a #74); esta solicitud depende de ellas hasta que se fusionen.
