@@ -1,5 +1,29 @@
 # Registro de cambios
 
+## 2026-12-16 (mejora diaria, jornada breve)
+
+Parte desde `main` (no había solicitudes abiertas).
+
+### Referencias de competencia
+Hoy no revisé sitios de referencia; usé la jornada para conseguir fotos verificadas de Unsplash. No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+Sin rediseño hoy.
+
+### Demos tocadas (4)
+- `cafeteria/`, `gimnasio/`, `barberia/`, `panaderia/`: banda con foto real antes de las preguntas frecuentes (cafetera V60, sala con máquinas, sillones de barbero, hogazas en rejilla), con pie de foto y `onerror` que oculta la banda si la imagen no carga.
+- Fotos registradas en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Validación
+Las 4 demos a 320, 390 y 1440 px con imágenes externas bloqueadas: sin errores de JavaScript, sin desplazamiento horizontal, una sola etiqueta `<main>` y aviso de datos ficticios presente. No vi capturas ni validé el resto de las páginas. Todas bajo 50 KB.
+
+### Sugerencias para René
+- Pendiente: rediseño más atrevido del currículum y del portafolio; teléfono o LinkedIn y logros medibles para el currículum.
+- Revisa que las fotos nuevas carguen (no pude verlas desde el entorno).
+
 ## 2026-12-15 (mejora diaria, jornada breve)
 
 Parte desde `main` (no había solicitudes abiertas; la #76 y anteriores ya están fusionadas).

@@ -301,3 +301,9 @@ Se muestran como imagen de fondo de la portada y en una franja de galería; si u
 - `plantas/index.html` (banda invernadero) — https://images.unsplash.com/photo-1772907952251-09e722aafa6a y https://images.unsplash.com/photo-1772907952266-3a7981f3f234
 - `velas/index.html` (banda taller) — https://images.unsplash.com/photo-1794560777220-137bb7a5562b
 - `contable/index.html` (escritorio, tercera foto) — https://images.unsplash.com/photo-1762427354051-a9bdb181ae3b
+
+## Jornada 16-12-2026 (enlazadas directo; licencia Unsplash gratuita, identificador copiado de la página de la foto; la imagen en sí no se pudo ver desde este entorno)
+- `cafeteria` banda antes de las preguntas (cafetera de filtrado V60 sobre madera, Kristaps Ungurs) — https://images.unsplash.com/photo-1791133816527-57e18fb83e59 · https://unsplash.com/photos/pour-over-coffee-maker-on-wood-t_eQY1TQmLc
+- `gimnasio` banda antes de las preguntas (interior de gimnasio con máquinas, Salman Sidheek) — https://images.unsplash.com/photo-1778828494354-9b717d36dc99 · https://unsplash.com/photos/dark-gym-interior-with-exercise-equipment-and-weight-machines-iW79tgCbiMs
+- `barberia` banda antes de las preguntas (sillones de barbero antiguos, Bruce Barrow) — https://images.unsplash.com/photo-1772657850401-a15d99f505d4 · https://unsplash.com/photos/vintage-barber-chairs-in-a-dimly-lit-salon-38ZCvdHMmyk
+- `panaderia` banda antes de las preguntas (hogazas artesanales en rejilla, Intrepid) — https://images.unsplash.com/photo-1763297014734-e2ac58a6f3c0 · https://unsplash.com/photos/several-loaves-of-artisan-bread-on-a-rack-1l2qWh-W5AU
