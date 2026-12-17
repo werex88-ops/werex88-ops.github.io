@@ -307,3 +307,9 @@ Se muestran como imagen de fondo de la portada y en una franja de galería; si u
 - `gimnasio` banda antes de las preguntas (interior de gimnasio con máquinas, Salman Sidheek) — https://images.unsplash.com/photo-1778828494354-9b717d36dc99 · https://unsplash.com/photos/dark-gym-interior-with-exercise-equipment-and-weight-machines-iW79tgCbiMs
 - `barberia` banda antes de las preguntas (sillones de barbero antiguos, Bruce Barrow) — https://images.unsplash.com/photo-1772657850401-a15d99f505d4 · https://unsplash.com/photos/vintage-barber-chairs-in-a-dimly-lit-salon-38ZCvdHMmyk
 - `panaderia` banda antes de las preguntas (hogazas artesanales en rejilla, Intrepid) — https://images.unsplash.com/photo-1763297014734-e2ac58a6f3c0 · https://unsplash.com/photos/several-loaves-of-artisan-bread-on-a-rack-1l2qWh-W5AU
+
+## 17-12-2026
+- `heladeria` galería (helado en cono) — https://images.unsplash.com/photo-1597041505347-26a27f87b914 · https://unsplash.com/photos/ice-cream-in-cone-with-ice-cream-cone-4cXOllb65RA
+- `hostal` galería (cocina con piso de madera y muros blancos) — https://images.unsplash.com/photo-1721739497696-9e1af1c71d4d — Alex Tyson · https://unsplash.com/photos/a-kitchen-with-a-wooden-floor-and-white-walls-gNg4bKgfC2w
+- `termas` galería (tina de madera en un claro del bosque; tomada en Round Top, NY, EE. UU., solo ambiente) — https://images.unsplash.com/photo-1713706980185-26059d47ea87 — Clay Banks · https://unsplash.com/photos/a-wooden-hot-tub-in-the-middle-of-a-forest-X_NJJFP_rQU
+- `fotografia` galería (equipo de fotógrafo sobre mesa de madera) — https://images.unsplash.com/photo-1741377772075-5f0f0d21d6b4 — Micah & Sammie Chaffin · https://unsplash.com/photos/photographers-equipment-arranged-neatly-on-a-wooden-table-eqUdBoSEWCg

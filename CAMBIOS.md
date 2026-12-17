@@ -1,5 +1,32 @@
 # Registro de cambios
 
+## 2026-12-17 (mejora diaria)
+
+Parte desde la rama de la solicitud abierta #78 (`claude/mejora-2026-12-16`); esta solicitud depende de ella hasta que se fusione.
+
+### Referencias de competencia
+- Selección de portafolios de diseño web (artículo de Elementor con 12 ejemplos): numerales y tipografía grandes, color de marca atrevido, animaciones con propósito, estudios de caso y contacto simple. Idea aplicada: numerales de sección grandes con degradé y microinteracciones en el currículum.
+- Nota sobre heladerías chilenas (El Mostrador): sabores presentados con origen concreto (fruta de un valle, receta de casa) y tono cálido. Idea para Maqui: nombrar el origen de cada sabor.
+- No se copió texto, imágenes ni código.
+
+### Currículum
+- Numerales de sección grandes con degradé (reemplazan la píldora roja diminuta), con línea de acento que se alarga al pasar el cursor.
+- Cargo actual de la línea de tiempo con pulso suave; banda de color tenue en Competencias; las chips y tarjetas de formación se levantan al pasar el cursor. Todo con `prefers-reduced-motion` y solo en pantalla (la impresión A4 no cambia). Contenido y enlaces intactos. Pesa 57,7 KB (límite 90 KB).
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Maqui, Radal, Vapor Sur y Cuarto Claro. Sin rediseño mayor hoy.
+
+### Demos tocadas (4)
+- `heladeria/`, `hostal/`, `termas/`, `fotografia/`: tercera foto real en la galería (cono de helado, cocina de uso común, tina de madera en el bosque, equipo fotográfico sobre mesa de madera), pies de foto en todas las fotos y efecto de zoom suave. Las fotos de termas y fotografía son referenciales. Quedan en 3 columnas. Registradas en `demos/CREDITOS.md`.
+- No regeneré capturas.
+
+### Validación
+Las 25 páginas HTML a 320, 390 y 1440 px con recursos externos bloqueados: sin 404 locales, sin errores de JavaScript, sin desplazamiento horizontal, anclas válidas, una sola etiqueta `<main>` y aviso de datos ficticios en cada demo. Vi capturas del currículum; la galería de Maqui con imágenes bloqueadas muestra solo los pies de foto.
+
+### Sugerencias para René
+- Las fotos de termas y fotografía no son de Chile; revisa que no desentonen.
+- Pendiente: rediseño más atrevido del portafolio; teléfono o LinkedIn y logros medibles para el currículum.
+
 ## 2026-12-16 (mejora diaria, jornada breve)
 
 Parte desde `main` (no había solicitudes abiertas).
