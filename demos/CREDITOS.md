@@ -313,3 +313,10 @@ Se muestran como imagen de fondo de la portada y en una franja de galería; si u
 - `hostal` galería (cocina con piso de madera y muros blancos) — https://images.unsplash.com/photo-1721739497696-9e1af1c71d4d — Alex Tyson · https://unsplash.com/photos/a-kitchen-with-a-wooden-floor-and-white-walls-gNg4bKgfC2w
 - `termas` galería (tina de madera en un claro del bosque; tomada en Round Top, NY, EE. UU., solo ambiente) — https://images.unsplash.com/photo-1713706980185-26059d47ea87 — Clay Banks · https://unsplash.com/photos/a-wooden-hot-tub-in-the-middle-of-a-forest-X_NJJFP_rQU
 - `fotografia` galería (equipo de fotógrafo sobre mesa de madera) — https://images.unsplash.com/photo-1741377772075-5f0f0d21d6b4 — Micah & Sammie Chaffin · https://unsplash.com/photos/photographers-equipment-arranged-neatly-on-a-wooden-table-eqUdBoSEWCg
+
+## 18-12-2026 (enlazadas directo; licencia Unsplash gratuita, identificador copiado de la página de la foto; la imagen en sí no se pudo ver desde este entorno)
+- `sushi` banda antes de «pide» (tabla de sushi sobre madera, Fadya Azhary) — https://images.unsplash.com/photo-1563612116625-3012372fccce · https://unsplash.com/photos/sushi-on-wooden-platter-5KS7T3Gs3CA
+- `veterinaria` banda antes de vacunas (gatito blanco en control, Judy Beth Morris) — https://images.unsplash.com/photo-1725409796872-8b41e8eca929 · https://unsplash.com/photos/a-white-kitten-being-examined-by-a-veterinator-5Bi6MWlWMbw
+- `gimnasio` banda antes de la visita (fila de máquinas, Mohamed Fareed) — https://images.unsplash.com/photo-1637430308606-86576d8fef3c · https://unsplash.com/photos/a-gym-with-a-row-of-exercise-machines-rbSNsoXk-3A
+- `mascotas` banda antes del pedido (perro con correa junto a una puerta, Jana Shnipelson) — https://images.unsplash.com/photo-1594151666962-00cbae1327cf · https://unsplash.com/photos/a-dog-sitting-in-front-of-a-door-with-a-leash-bzABf0jJk9M
+- Reservadas, no usadas: https://images.unsplash.com/photo-1531332763073-e0f5f214c673 (lago y cerros, Torres del Paine, Joanna Liu)

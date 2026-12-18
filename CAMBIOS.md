@@ -1,5 +1,32 @@
 # Registro de cambios
 
+## 2026-12-18 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #79 (`claude/mejora-2026-12-17`), que a su vez contiene la #78; esta solicitud depende de ambas hasta que se fusionen.
+
+### Referencias de competencia
+- Artículo de precios de diseñadores web en 2x3.cl: rango de precios visible cerca del inicio, llamado «Solicitar cotizaciones» repetido al inicio, medio y final, tono didáctico y tranquilizador en tú. Refuerza lo que ya hace el portafolio (precios claros y contacto repetido).
+- Selección de portafolios de Shopify: animaciones sutiles en tarjetas, color atrevido, recorrido corto hasta contacto y estudios de caso con contexto. Idea pendiente: pequeños «casos» por demo (problema, solución).
+- No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Nori (sushi), la veterinaria, el gimnasio y la tienda de mascotas. Sin rediseño mayor hoy (63 KB, bajo el límite de 90 KB).
+
+### Demos tocadas (4)
+- `sushi/`, `veterinaria/`, `gimnasio/`, `mascotas/`: una foto real nueva en cada una (tabla de sushi sobre madera, gatito en control, fila de máquinas guiadas, perro con la correa listo para salir), con pie de foto concreto y `onerror` que oculta la banda si la imagen no carga. Registradas en `demos/CREDITOS.md`. No regeneré capturas.
+- Elegí estas porque tenían la menor cantidad de fotos (cabañas, centro cultural, kayak y navidad ya tienen entre 5 y 16).
+
+### Validación
+Las 25 páginas HTML a 320, 390 y 1440 px con recursos externos bloqueados: sin 404 locales, sin errores de JavaScript, sin desplazamiento horizontal, anclas válidas, una sola etiqueta `<main>` y aviso de datos ficticios en cada demo. Vi una captura de la banda de veterinaria con imagen de prueba. Todas las demos tocadas pesan menos de 60 KB.
+
+### Sugerencias para René
+- No pude ver las fotos reales desde el entorno: revisa que carguen y que no desentonen.
+- Las fotos de veterinaria y gimnasio no son de Chile (solo ambiente).
+- Pendiente: rediseño más atrevido del portafolio y del currículum; teléfono o LinkedIn y logros medibles para el currículum.
+
 ## 2026-12-17 (mejora diaria)
 
 Parte desde la rama de la solicitud abierta #78 (`claude/mejora-2026-12-16`); esta solicitud depende de ella hasta que se fusione.
