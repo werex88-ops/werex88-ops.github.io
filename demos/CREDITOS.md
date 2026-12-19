@@ -320,3 +320,9 @@ Se muestran como imagen de fondo de la portada y en una franja de galería; si u
 - `gimnasio` banda antes de la visita (fila de máquinas, Mohamed Fareed) — https://images.unsplash.com/photo-1637430308606-86576d8fef3c · https://unsplash.com/photos/a-gym-with-a-row-of-exercise-machines-rbSNsoXk-3A
 - `mascotas` banda antes del pedido (perro con correa junto a una puerta, Jana Shnipelson) — https://images.unsplash.com/photo-1594151666962-00cbae1327cf · https://unsplash.com/photos/a-dog-sitting-in-front-of-a-door-with-a-leash-bzABf0jJk9M
 - Reservadas, no usadas: https://images.unsplash.com/photo-1531332763073-e0f5f214c673 (lago y cerros, Torres del Paine, Joanna Liu)
+
+## 19-12-2026 (enlazadas directo; licencia Unsplash gratuita, identificador copiado de la página de la foto; la imagen en sí no se pudo ver desde este entorno)
+- `ferreteria` banda antes del consejo del mesón (herramientas en tablero de madera, Miguel Ángel Padriñán Alba) — https://images.unsplash.com/photo-1744302570616-a450cd2191e7 · https://unsplash.com/photos/tools-hang-on-a-wooden-pegboard-in-grayscale-nTRXsj_Un3o
+- `taller` banda antes de «Mecánica de barrio» (taller con dos vehículos, Trương Tuyết Ly) — https://images.unsplash.com/photo-1796314068694-e8e0ce52b9e3 · https://unsplash.com/photos/car-repair-shop-with-two-vehicles-R-uZ_Q0tBA4
+- `kayak` banda antes de seguridad (persona remando en lago calmo, Joe Pohle; ambiente referencial) — https://images.unsplash.com/photo-1647036003492-a74531750323 · https://unsplash.com/photos/a-person-paddling-a-kayak-on-a-calm-lake-Ws0PByekliQ
+- `cerveceria` banda antes de la visita (dos vasos de cerveza sobre mesa de madera, Maria Klichik) — https://images.unsplash.com/photo-1713474898385-26c268d30a23 · https://unsplash.com/photos/two-beer-glasses-sitting-on-top-of-a-wooden-table-P1gmOJq6tPA

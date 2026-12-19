@@ -1,5 +1,30 @@
 # Registro de cambios
 
+## 2026-12-19 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #80 (`claude/mejora-2026-12-18`), que contiene la #79 y la #78; esta solicitud depende de las tres hasta que se fusionen.
+
+### Referencias de competencia
+- Página de Mapu Expediciones y otras agencias en Interpatagonia (Lago Ranco): solo listan agencias con botones de WhatsApp y llamada, sin precios ni duraciones. Aprendizaje: dejar precio, duración y horario a la vista es una ventaja clara de nuestras demos.
+- Página de la fábrica Kunstmann en Welcome Chile: relato de tour y degustación en orden, sin horarios ni precios. Refuerza mantener el horario del tour y el precio del growler visibles.
+- No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy (ya tiene numerales, línea de tiempo, cinta y menú con sección activa).
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a la cervecería, el kayak, el taller y la ferretería. Sin rediseño mayor hoy (carrusel, filtros y tarjetas ya existentes).
+
+### Demos tocadas (4)
+- `ferreteria/`, `taller/`, `kayak/`, `cerveceria/`: una banda ancha nueva con foto real y pie de foto concreto (herramientas en tablero de madera, taller con dos vehículos, kayak en lago calmo, dos vasos de cerveza sobre mesa de madera), con zoom suave, `prefers-reduced-motion` y `onerror` que quita la banda si la imagen no carga. Registradas en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Validación
+Las 25 páginas HTML a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin desplazamiento horizontal, anclas válidas, una sola etiqueta `<main>`, aviso de datos ficticios en cada demo y pesos bajo el límite. Vi una captura de la banda (ferretería) con imagen de prueba.
+
+### Sugerencias para René
+- No pude ver las fotos reales desde el entorno: revisa que carguen y no desentonen (la de kayak no es de Chile).
+- Pendiente: rediseño más atrevido del portafolio y del currículum; teléfono o LinkedIn y logros medibles para el currículum.
+
 ## 2026-12-18 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #79 (`claude/mejora-2026-12-17`), que a su vez contiene la #78; esta solicitud depende de ambas hasta que se fusionen.
