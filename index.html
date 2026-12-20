@@ -324,6 +324,23 @@ html{scroll-padding-top:120px}
 }
 @media print{nav.top{display:none!important}}
 </style>
+<style>
+/* 17-12-2026: numerales grandes, línea de tiempo viva y bandas de color (solo pantalla) */
+@media screen{
+.sec-cab .num{display:block;background:none;padding:0;border-radius:0;font-size:3.4rem;font-weight:800;line-height:1;letter-spacing:-.03em;color:transparent;-webkit-text-stroke:0;background:linear-gradient(135deg,var(--acento),var(--coral) 70%,var(--ambar));-webkit-background-clip:text;background-clip:text;margin-bottom:10px;position:relative}
+.sec-cab .num::after{content:"";display:block;width:44px;height:4px;border-radius:4px;margin-top:10px;background:linear-gradient(90deg,var(--acento),var(--ambar));transition:width .4s}
+.sec-cab:hover .num::after{width:88px}
+@media (max-width:700px){.sec-cab .num{font-size:2.5rem}}
+#competencias{background:linear-gradient(180deg,#fff,#F3F5FB 18%,#F3F5FB 82%,#fff)}
+.chips span,.chip{transition:transform .2s,box-shadow .2s}
+.chips span:hover,.chip:hover{transform:translateY(-3px) rotate(-1deg);box-shadow:0 8px 18px rgba(20,33,61,.12)}
+.estudio{transition:transform .3s,box-shadow .3s,border-color .3s}
+.estudio:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(20,33,61,.12);border-color:var(--acento)}
+.exp.actual::before{animation:cv-pulso 2.4s ease-out infinite}
+@keyframes cv-pulso{0%{box-shadow:0 0 0 0 rgba(44,91,211,.45)}100%{box-shadow:0 0 0 14px rgba(44,91,211,0)}}
+@media (prefers-reduced-motion:reduce){.exp.actual::before{animation:none}.chips span:hover,.chip:hover,.estudio:hover{transform:none}}
+}
+</style>
 </head>
 <body>
 

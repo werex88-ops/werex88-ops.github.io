@@ -301,3 +301,34 @@ Se muestran como imagen de fondo de la portada y en una franja de galería; si u
 - `plantas/index.html` (banda invernadero) — https://images.unsplash.com/photo-1772907952251-09e722aafa6a y https://images.unsplash.com/photo-1772907952266-3a7981f3f234
 - `velas/index.html` (banda taller) — https://images.unsplash.com/photo-1794560777220-137bb7a5562b
 - `contable/index.html` (escritorio, tercera foto) — https://images.unsplash.com/photo-1762427354051-a9bdb181ae3b
+
+## Jornada 16-12-2026 (enlazadas directo; licencia Unsplash gratuita, identificador copiado de la página de la foto; la imagen en sí no se pudo ver desde este entorno)
+- `cafeteria` banda antes de las preguntas (cafetera de filtrado V60 sobre madera, Kristaps Ungurs) — https://images.unsplash.com/photo-1791133816527-57e18fb83e59 · https://unsplash.com/photos/pour-over-coffee-maker-on-wood-t_eQY1TQmLc
+- `gimnasio` banda antes de las preguntas (interior de gimnasio con máquinas, Salman Sidheek) — https://images.unsplash.com/photo-1778828494354-9b717d36dc99 · https://unsplash.com/photos/dark-gym-interior-with-exercise-equipment-and-weight-machines-iW79tgCbiMs
+- `barberia` banda antes de las preguntas (sillones de barbero antiguos, Bruce Barrow) — https://images.unsplash.com/photo-1772657850401-a15d99f505d4 · https://unsplash.com/photos/vintage-barber-chairs-in-a-dimly-lit-salon-38ZCvdHMmyk
+- `panaderia` banda antes de las preguntas (hogazas artesanales en rejilla, Intrepid) — https://images.unsplash.com/photo-1763297014734-e2ac58a6f3c0 · https://unsplash.com/photos/several-loaves-of-artisan-bread-on-a-rack-1l2qWh-W5AU
+
+## 17-12-2026
+- `heladeria` galería (helado en cono) — https://images.unsplash.com/photo-1597041505347-26a27f87b914 · https://unsplash.com/photos/ice-cream-in-cone-with-ice-cream-cone-4cXOllb65RA
+- `hostal` galería (cocina con piso de madera y muros blancos) — https://images.unsplash.com/photo-1721739497696-9e1af1c71d4d — Alex Tyson · https://unsplash.com/photos/a-kitchen-with-a-wooden-floor-and-white-walls-gNg4bKgfC2w
+- `termas` galería (tina de madera en un claro del bosque; tomada en Round Top, NY, EE. UU., solo ambiente) — https://images.unsplash.com/photo-1713706980185-26059d47ea87 — Clay Banks · https://unsplash.com/photos/a-wooden-hot-tub-in-the-middle-of-a-forest-X_NJJFP_rQU
+- `fotografia` galería (equipo de fotógrafo sobre mesa de madera) — https://images.unsplash.com/photo-1741377772075-5f0f0d21d6b4 — Micah & Sammie Chaffin · https://unsplash.com/photos/photographers-equipment-arranged-neatly-on-a-wooden-table-eqUdBoSEWCg
+
+## 18-12-2026 (enlazadas directo; licencia Unsplash gratuita, identificador copiado de la página de la foto; la imagen en sí no se pudo ver desde este entorno)
+- `sushi` banda antes de «pide» (tabla de sushi sobre madera, Fadya Azhary) — https://images.unsplash.com/photo-1563612116625-3012372fccce · https://unsplash.com/photos/sushi-on-wooden-platter-5KS7T3Gs3CA
+- `veterinaria` banda antes de vacunas (gatito blanco en control, Judy Beth Morris) — https://images.unsplash.com/photo-1725409796872-8b41e8eca929 · https://unsplash.com/photos/a-white-kitten-being-examined-by-a-veterinator-5Bi6MWlWMbw
+- `gimnasio` banda antes de la visita (fila de máquinas, Mohamed Fareed) — https://images.unsplash.com/photo-1637430308606-86576d8fef3c · https://unsplash.com/photos/a-gym-with-a-row-of-exercise-machines-rbSNsoXk-3A
+- `mascotas` banda antes del pedido (perro con correa junto a una puerta, Jana Shnipelson) — https://images.unsplash.com/photo-1594151666962-00cbae1327cf · https://unsplash.com/photos/a-dog-sitting-in-front-of-a-door-with-a-leash-bzABf0jJk9M
+- Reservadas, no usadas: https://images.unsplash.com/photo-1531332763073-e0f5f214c673 (lago y cerros, Torres del Paine, Joanna Liu)
+
+## 19-12-2026 (enlazadas directo; licencia Unsplash gratuita, identificador copiado de la página de la foto; la imagen en sí no se pudo ver desde este entorno)
+- `ferreteria` banda antes del consejo del mesón (herramientas en tablero de madera, Miguel Ángel Padriñán Alba) — https://images.unsplash.com/photo-1744302570616-a450cd2191e7 · https://unsplash.com/photos/tools-hang-on-a-wooden-pegboard-in-grayscale-nTRXsj_Un3o
+- `taller` banda antes de «Mecánica de barrio» (taller con dos vehículos, Trương Tuyết Ly) — https://images.unsplash.com/photo-1796314068694-e8e0ce52b9e3 · https://unsplash.com/photos/car-repair-shop-with-two-vehicles-R-uZ_Q0tBA4
+- `kayak` banda antes de seguridad (persona remando en lago calmo, Joe Pohle; ambiente referencial) — https://images.unsplash.com/photo-1647036003492-a74531750323 · https://unsplash.com/photos/a-person-paddling-a-kayak-on-a-calm-lake-Ws0PByekliQ
+- `cerveceria` banda antes de la visita (dos vasos de cerveza sobre mesa de madera, Maria Klichik) — https://images.unsplash.com/photo-1713474898385-26c268d30a23 · https://unsplash.com/photos/two-beer-glasses-sitting-on-top-of-a-wooden-table-P1gmOJq6tPA
+
+## 20-12-2026 (enlazadas directo; licencia Unsplash gratuita, identificador copiado de la página de la foto; la imagen en sí no se pudo ver desde este entorno)
+- `cabanas` banda antes de la ubicación y preguntas (estufa a leña en cabaña de madera, Clay Banks) — https://images.unsplash.com/photo-1716908520076-4acd8a09f537 · https://unsplash.com/photos/a-wood-burning-stove-inside-of-a-wooden-cabin-79yk4XalXCM
+- `navidad` banda antes de las preguntas (guirnalda de luces sobre pared clara, Natalie Kinnear) — https://images.unsplash.com/photo-1733499625839-267296a7457b · https://unsplash.com/photos/a-white-wall-with-a-lot-of-lights-on-it-TvYOs5qCogA
+- `madera` banda antes de las preguntas (virutas sobre mesón con herramientas, Val Vesa) — https://images.unsplash.com/photo-1772207896656-4210003d65ee · https://unsplash.com/photos/wood-shavings-on-a-workbench-with-tools-MHvk6A2uzAY
+- `centro-cultural` banda antes de las preguntas (manos dando forma a greda en un torno, Vitaly Gariev) — https://images.unsplash.com/photo-1753164725860-ffcd260b7b32 · https://unsplash.com/photos/hands-shape-a-clay-pot-on-a-pottery-wheel-BFBikYWtA9c
