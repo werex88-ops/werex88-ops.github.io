@@ -326,3 +326,9 @@ Se muestran como imagen de fondo de la portada y en una franja de galería; si u
 - `taller` banda antes de «Mecánica de barrio» (taller con dos vehículos, Trương Tuyết Ly) — https://images.unsplash.com/photo-1796314068694-e8e0ce52b9e3 · https://unsplash.com/photos/car-repair-shop-with-two-vehicles-R-uZ_Q0tBA4
 - `kayak` banda antes de seguridad (persona remando en lago calmo, Joe Pohle; ambiente referencial) — https://images.unsplash.com/photo-1647036003492-a74531750323 · https://unsplash.com/photos/a-person-paddling-a-kayak-on-a-calm-lake-Ws0PByekliQ
 - `cerveceria` banda antes de la visita (dos vasos de cerveza sobre mesa de madera, Maria Klichik) — https://images.unsplash.com/photo-1713474898385-26c268d30a23 · https://unsplash.com/photos/two-beer-glasses-sitting-on-top-of-a-wooden-table-P1gmOJq6tPA
+
+## 20-12-2026 (enlazadas directo; licencia Unsplash gratuita, identificador copiado de la página de la foto; la imagen en sí no se pudo ver desde este entorno)
+- `cabanas` banda antes de la ubicación y preguntas (estufa a leña en cabaña de madera, Clay Banks) — https://images.unsplash.com/photo-1716908520076-4acd8a09f537 · https://unsplash.com/photos/a-wood-burning-stove-inside-of-a-wooden-cabin-79yk4XalXCM
+- `navidad` banda antes de las preguntas (guirnalda de luces sobre pared clara, Natalie Kinnear) — https://images.unsplash.com/photo-1733499625839-267296a7457b · https://unsplash.com/photos/a-white-wall-with-a-lot-of-lights-on-it-TvYOs5qCogA
+- `madera` banda antes de las preguntas (virutas sobre mesón con herramientas, Val Vesa) — https://images.unsplash.com/photo-1772207896656-4210003d65ee · https://unsplash.com/photos/wood-shavings-on-a-workbench-with-tools-MHvk6A2uzAY
+- `centro-cultural` banda antes de las preguntas (manos dando forma a greda en un torno, Vitaly Gariev) — https://images.unsplash.com/photo-1753164725860-ffcd260b7b32 · https://unsplash.com/photos/hands-shape-a-clay-pot-on-a-pottery-wheel-BFBikYWtA9c

@@ -1,5 +1,26 @@
 # Registro de cambios
 
+## 2026-12-20 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #81 (`claude/mejora-2026-12-19`), que contiene #78, #79 y #80; esta solicitud depende de las cuatro hasta que se fusionen.
+
+### Referencias de competencia
+- Búsqueda de agencias de diseño web para pymes en Chile (resultados de 2x3.cl, Clutch, Wix Partners): casi todas se presentan con listas de servicios genéricas. No pude abrir la página de 2x3.cl (error del sitio), así que no hay más observaciones que esa. Refuerza mostrar proyectos concretos, con precio y plazo.
+- Búsqueda de panaderías artesanales en el sur (para la demo de panadería): sin sitio propio claro; la información está en notas de prensa y directorios. No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a madera (Mañío), navidad, centro cultural y cabañas. Sin rediseño mayor hoy.
+
+### Demos tocadas (4)
+- `cabanas/`, `navidad/`, `madera/`, `centro-cultural/`: banda ancha con foto real y pie de foto concreto (estufa a leña en cabaña, luces cálidas, virutas en el mesón, manos en un torno de greda), con zoom suave, `prefers-reduced-motion` y `onerror` que quita la banda si la imagen no carga. Registradas en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Sugerencias para René
+- No pude ver las fotos reales desde el entorno: revisa que carguen y que no desentonen (ninguna es confirmadamente del sur de Chile).
+- Pendiente: rediseño más atrevido del portafolio y del currículum; teléfono o LinkedIn y logros medibles para el currículum.
+
 ## 2026-12-19 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #80 (`claude/mejora-2026-12-18`), que contiene la #79 y la #78; esta solicitud depende de las tres hasta que se fusionen.
