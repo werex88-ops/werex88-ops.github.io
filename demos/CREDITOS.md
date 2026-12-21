@@ -332,3 +332,10 @@ Se muestran como imagen de fondo de la portada y en una franja de galería; si u
 - `navidad` banda antes de las preguntas (guirnalda de luces sobre pared clara, Natalie Kinnear) — https://images.unsplash.com/photo-1733499625839-267296a7457b · https://unsplash.com/photos/a-white-wall-with-a-lot-of-lights-on-it-TvYOs5qCogA
 - `madera` banda antes de las preguntas (virutas sobre mesón con herramientas, Val Vesa) — https://images.unsplash.com/photo-1772207896656-4210003d65ee · https://unsplash.com/photos/wood-shavings-on-a-workbench-with-tools-MHvk6A2uzAY
 - `centro-cultural` banda antes de las preguntas (manos dando forma a greda en un torno, Vitaly Gariev) — https://images.unsplash.com/photo-1753164725860-ffcd260b7b32 · https://unsplash.com/photos/hands-shape-a-clay-pot-on-a-pottery-wheel-BFBikYWtA9c
+
+## 21-12-2026 (enlazadas directo; licencia Unsplash gratuita según la página consultada; la imagen en sí no se pudo ver desde este entorno)
+- `plantas` galería del invernadero (interior de invernadero) — https://images.unsplash.com/photo-1508857650881-64475119d798 · https://unsplash.com/s/photos/plant-nursery
+- `velas` taller de los sábados (aceite vertido a una jarra) — https://images.unsplash.com/photo-1788537404964-cfa2d4d21fed · https://unsplash.com/s/photos/candle-making
+- `velas` taller de los sábados (mano encendiendo una vela) — https://images.unsplash.com/photo-1612293905607-b003de9e54fb · https://unsplash.com/s/photos/candle-making
+- `yoga` sábados a la orilla (lago en la Patagonia chilena, martin bennie) — https://images.unsplash.com/photo-1782383618703-5117c444883b · https://unsplash.com/photos/wooden-posts-in-patagonian-lake-at-sunrise-fIKwcBkoWIY
+- `contable` banda «caja de zapatos» (calculadora sobre papeles) — https://images.unsplash.com/photo-1642043175009-5997b3a078d8 · https://unsplash.com/s/photos/bookkeeping

@@ -418,7 +418,7 @@ html{scroll-padding-top:120px}
   <div class="wrap sec">
     <div class="sec-cab"><span class="num">02</span><h2>Trayectoria profesional</h2><p>Experiencia en el sector público cultural, la educación superior, la capacitación y el soporte informático.</p></div>
     <div>
-      <div class="mapa rv" aria-hidden="true"><p class="mapa-t">Un vistazo: 2007 a hoy</p><div class="mapa-g"><div class="lane"><span class="lbl" style="left:1.67%">Supervisor Administrativo <small>2007–2014</small></span><i class="barra a" style="left:1.67%;width:33.89%;--d:0.00s"></i></div>
+      <div class="mapa rv"><p class="mapa-t">Un vistazo: 2007 a hoy</p><div class="mapa-g"><div class="lane"><span class="lbl" style="left:1.67%">Supervisor Administrativo <small>2007–2014</small></span><i class="barra a" style="left:1.67%;width:33.89%;--d:0.00s"></i></div>
 <div class="lane"><span class="lbl" style="left:35.56%">Soporte informático <small>2014–2015</small></span><i class="barra b" style="left:35.56%;width:6.28%;--d:0.08s"></i></div>
 <div class="lane"><span class="lbl" style="left:41.84%">Proyecto REA (MINEDUC) <small>2015–2017</small></span><i class="barra a" style="left:41.84%;width:10.88%;--d:0.16s"></i></div>
 <div class="lane"><span class="lbl" style="left:46.03%">Relator SENCE <small>2016–2019</small></span><i class="barra b" style="left:46.03%;width:15.48%;--d:0.24s"></i></div>
@@ -815,6 +815,40 @@ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.write
     requestAnimationFrame(paso);
   });},{threshold:.6});
   els.forEach(function(el){io.observe(el)});
+})();
+</script>
+<style>
+/* 21-12-2026: mapa clicable y filtro de trayectoria (solo pantalla) */
+.mapa .lane{cursor:pointer;border-radius:6px}.mapa .lane:hover{background:rgba(127,127,127,.12)}
+.mapa .lane:hover .barra{height:14px}
+.mapa-ayuda{font-size:.78rem;color:var(--gris);margin-top:8px}
+.tfil{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.tfil button{font:inherit;font-size:.86rem;font-weight:600;border:1px solid var(--tinta);background:transparent;color:var(--tinta);border-radius:99px;padding:8px 15px;min-height:40px;cursor:pointer}
+.tfil button[aria-pressed=true]{background:var(--tinta);color:#fff}
+.exp{transition:opacity .3s,box-shadow .3s}
+.exp.tenue{opacity:.38!important}
+.exp.foco{box-shadow:0 0 0 3px var(--acento);border-radius:12px}
+@media(prefers-reduced-motion:reduce){.exp{transition:none}}
+@media print{.tfil,.mapa-ayuda{display:none!important}.exp.tenue{opacity:1!important}.exp.foco{box-shadow:none}}
+</style>
+<script>
+(function(){
+var mapa=document.querySelector('.mapa'),ex=[].slice.call(document.querySelectorAll('#trayectoria .exp'));
+if(!mapa||ex.length!==8)return;
+var quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var destino=[7,6,5,4,2,3,1,0],area=['cultura','cultura','tec','cultura','tec','tec','tec','admin'];
+var barra=document.createElement('div');barra.className='tfil';barra.setAttribute('role','group');barra.setAttribute('aria-label','Destacar experiencia por área');
+[['todo','Toda la trayectoria'],['cultura','Cultura y educación'],['tec','Tecnología'],['admin','Administración']].forEach(function(o,i){
+var b=document.createElement('button');b.type='button';b.textContent=o[1];b.setAttribute('aria-pressed',i===0);
+b.onclick=function(){[].forEach.call(barra.children,function(x){x.setAttribute('aria-pressed',x===b)});
+ex.forEach(function(el,n){el.classList.toggle('tenue',o[0]!=='todo'&&area[n]!==o[0])})};barra.appendChild(b)});
+mapa.after(barra);
+var ay=document.createElement('p');ay.className='mapa-ayuda';ay.textContent='Toca una barra para ir al detalle de ese cargo.';mapa.appendChild(ay);
+[].forEach.call(mapa.querySelectorAll('.lane'),function(l,n){
+var el=ex[destino[n]];l.setAttribute('role','button');l.tabIndex=0;l.setAttribute('aria-label','Ver detalle: '+l.querySelector('.lbl').textContent);
+function ir(){barra.firstChild.click();ex.forEach(function(x){x.classList.remove('foco')});el.classList.add('foco');el.scrollIntoView({behavior:quieto?'auto':'smooth',block:'center'});setTimeout(function(){el.classList.remove('foco')},2600)}
+l.onclick=ir;l.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();ir()}};
+});
 })();
 </script>
 </body>

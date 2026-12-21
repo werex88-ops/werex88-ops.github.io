@@ -1,5 +1,40 @@
 # Registro de cambios
 
+## 2026-12-21 (mejora diaria)
+
+Parte desde la rama de la solicitud abierta #82 (`claude/mejora-2026-12-20`), que contiene #78, #79, #80 y #81. Fusionando esta se incorpora todo lo anterior.
+
+### Referencias de competencia
+- Guía de portafolios para diseñadores web freelance (alexberman.com): mostrar pocos casos bien contados, llamados a la acción concretos y pensar primero en el celular.
+- Selección de portafolios de Colorlib: varios muestran sus sitios funcionando o en video en la primera pantalla. Idea aplicada: dejar probar las demos dentro del portafolio.
+- Busqué viveros y talleres de velas del sur, pero no encontré sitios propios útiles (salieron tiendas grandes y notas). No se copió texto, imágenes ni código.
+
+### Currículum
+- El mapa 2007 a hoy ahora es clicable (también con teclado): cada barra lleva al cargo y lo destaca.
+- Botones para destacar la experiencia por área (cultura y educación, tecnología, administración). Atenúan, no ocultan. La clasificación de cada cargo la hice yo: revísala.
+- Texto, secciones, enlaces y datos sin cambios. La impresión A4 sigue en 4 páginas. 60 KB.
+
+### Portafolio
+- Nueva sección «Pruébalo en vivo»: ocho demos funcionando dentro de un teléfono o una pantalla de computador, con selector por rubro. Cargan solo al llegar a la sección. 67 KB.
+- «Mejorada hoy» pasa a plantas, velas, contable y yoga.
+
+### Demos tocadas (4)
+- `plantas/`: se muda a Valdivia; calculadora de reparto por comuna (día y costo, salta feriados fijos); se quitaron las cifras «+3.200 plantas, 4,9 estrellas»; una foto más.
+- `velas/`: se muda a Valdivia; sección «Sábados de taller» con fechas, cupos y total; las opiniones quedan marcadas como ejemplo y se quitó «+1.400 clientas»; dos fotos.
+- `yoga/`: «Sábados a la orilla del lago» (verano 2027) con fechas reservables y foto de un lago patagónico chileno.
+- `contable/`: cuenta regresiva a cada vencimiento, recordatorio mensual descargable para el calendario (.ics) y banda con foto.
+- No regeneré capturas.
+
+### Validación
+Las 25 páginas a 320, 390 y 1440 px: sin errores de JavaScript, sin 404 locales, sin desplazamiento horizontal, anclas válidas, una sola etiqueta `<main>` y aviso en las demos. Probé las funciones nuevas con una imagen de prueba en lugar de las fotos.
+
+### Sugerencias para René
+- Hay varias solicitudes abiertas sin fusionar (#78 a #82 y esta). Basta con revisar y fusionar esta, y cerrar las otras.
+- No pude ver las fotos reales desde el entorno: revisa que carguen y no desentonen.
+- Precios, fechas y comunas nuevas son ficticios; ajústalos si algo suena irreal.
+- Pendiente: teléfono o LinkedIn y logros medibles para el currículum.
+
+
 ## 2026-12-20 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #81 (`claude/mejora-2026-12-19`), que contiene #78, #79 y #80; esta solicitud depende de las cuatro hasta que se fusionen.

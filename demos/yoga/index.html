@@ -222,6 +222,16 @@ footer.pie a{text-decoration:underline}
 @keyframes semIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media(max-width:820px){.sem-g{grid-template-columns:minmax(0,1fr);gap:28px}}
 @media(prefers-reduced-motion:reduce){.sem-res li{animation:none}.sem .op label:hover span{transform:none}}
+
+.verano{position:relative;padding:90px 0;background:linear-gradient(160deg,#4d6f7b,#22342b);overflow:hidden}
+.ver-f{position:absolute;inset:0}.ver-f img{width:100%;height:100%;object-fit:cover}
+.verano .w{position:relative}.ver-c{max-width:540px;background:var(--crema);border-radius:24px;padding:32px}
+.verano ul{list-style:none;padding:0;margin:18px 0;display:grid;gap:8px}
+.verano li a{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;border:1px solid var(--linea);border-radius:12px;color:inherit;text-decoration:none}
+.verano li a:hover{background:var(--salvia)}.verano li span{color:var(--arcilla);font-weight:700}
+.ver-v{font-weight:700}
+@media(max-width:600px){.ver-c{padding:22px}.verano{padding:48px 0}}
+
 </style>
 </head>
 <body>
@@ -390,6 +400,15 @@ footer.pie a{text-decoration:underline}
    <blockquote class="rv"><p>«La clase de las 19:00 es mi cierre del día. Salgo liviana y con la cabeza tranquila.»</p><footer>Alumna de ejemplo, Llifén<br><span class="ejemplo">Opinión de ejemplo</span></footer></blockquote>
   </div>
  </div>
+</section>
+
+<section class="verano" id="verano" aria-labelledby="t-ver">
+ <div class="ver-f"><img src="https://images.unsplash.com/photo-1782383618703-5117c444883b?w=1600&q=70&auto=format&fit=crop" alt="Postes de madera en un lago de la Patagonia chilena al amanecer" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></div>
+ <div class="w"><div class="ver-c"><p class="eti">Temporada de verano</p><h2 id="t-ver">Sábados a la orilla del lago</h2>
+  <p>En enero y febrero sacamos las colchonetas al pasto. Partimos a las 9:00, antes de que pegue el viento. Trae agua, gorro y una capa para el final. Si llueve, practicamos en la sala.</p>
+  <ul id="ver-l"></ul>
+  <p class="ver-v">$10.000 la clase · con pack o mensual, sin costo adicional</p>
+ </div></div>
 </section>
 
 <section class="sal" id="ubicacion" aria-labelledby="t-ub">
@@ -603,6 +622,17 @@ pinta();
 })();
 </script>
 
+<script>
+(function(){
+var l=document.getElementById('ver-l'),h=new Date(),d=new Date(h.getFullYear(),h.getMonth(),h.getDate()+1),n=0;
+var fin=new Date(2027,1,28);if(d<new Date(2027,0,1))d=new Date(2027,0,1);
+while(d.getDay()!==6)d.setDate(d.getDate()+1);
+while(n<4&&d<=fin){var t=d.toLocaleDateString('es-CL',{day:'numeric',month:'long'}),li=document.createElement('li');
+li.innerHTML='<a target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent('Hola, quiero un cupo en la clase junto al lago del sábado '+t+'.')+'">Sábado '+t+', 9:00 <span>Reservar →</span></a>';
+l.appendChild(li);d.setDate(d.getDate()+7);n++;}
+if(!n)l.innerHTML='<li>La temporada de verano terminó. Vuelve en diciembre.</li>';
+})();
+</script>
 <div class="aviso-demo" role="note" style="position:fixed;left:12px;bottom:12px;z-index:9999;max-width:calc(100% - 96px);background:rgba(17,17,17,.88);color:#fff;font:500 12px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;padding:8px 12px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.25)">Propuesta de diseño de ejemplo; datos ficticios · <a href="../" style="color:#ffd27a;text-decoration:underline">← Portafolio</a></div>
 </body>
 </html>
