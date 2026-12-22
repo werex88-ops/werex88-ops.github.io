@@ -1,5 +1,34 @@
 # Registro de cambios
 
+## 2026-12-22 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #83 (`claude/mejora-2026-12-21`), que contiene #78 a #82. Fusionando esta se incorpora todo lo anterior.
+
+### Referencias de competencia
+- Nota de El Mostrador sobre helados con sabores chilenos: los sabores se presentan con ingredientes y orígenes concretos y con carta de temporada. Idea aplicada: marcar en la heladería la temporada que corre hoy.
+- Búsqueda de termas de Los Ríos (guías de turismo y notas): no encontré sitios propios útiles; se refuerza avisar con franqueza qué llevar. No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a termas, hostal, heladería y fotografía. Sin rediseño mayor hoy. 67 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `termas/`: «Tu bolso en seis cosas», lista para marcar con barra de avance.
+- `hostal/`: «Instrucciones para quien te espera», mensaje con dirección, recepción y desayuno y botón para copiarlo.
+- `heladeria/`: la temporada del mes corriente se resalta con «ahora» (se arregló un vacío: noviembre no estaba en ninguna temporada; ahora «Septiembre a noviembre»).
+- `fotografia/`: «Qué ponerte el día de la sesión», consejos de vestuario por tipo de sesión.
+- No regeneré capturas ni agregué fotos.
+
+### Validación
+Las 25 páginas a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin 404 locales, sin desplazamiento horizontal, anclas válidas, una sola etiqueta `<main>` y aviso en las demos. Probé cada función nueva.
+
+### Sugerencias para René
+- Hay varias solicitudes abiertas (#78 a #83 y esta). Basta con revisar y fusionar esta, y cerrar las otras.
+- Los consejos de vestuario y del bolso son de sentido común; ajústalos a tu estilo.
+- Pendiente: rediseño más atrevido del portafolio y del currículum; teléfono o LinkedIn y logros medibles para el currículum.
+
 ## 2026-12-21 (mejora diaria)
 
 Parte desde la rama de la solicitud abierta #82 (`claude/mejora-2026-12-20`), que contiene #78, #79, #80 y #81. Fusionando esta se incorpora todo lo anterior.

@@ -339,3 +339,6 @@ Se muestran como imagen de fondo de la portada y en una franja de galería; si u
 - `velas` taller de los sábados (mano encendiendo una vela) — https://images.unsplash.com/photo-1612293905607-b003de9e54fb · https://unsplash.com/s/photos/candle-making
 - `yoga` sábados a la orilla (lago en la Patagonia chilena, martin bennie) — https://images.unsplash.com/photo-1782383618703-5117c444883b · https://unsplash.com/photos/wooden-posts-in-patagonian-lake-at-sunrise-fIKwcBkoWIY
 - `contable` banda «caja de zapatos» (calculadora sobre papeles) — https://images.unsplash.com/photo-1642043175009-5997b3a078d8 · https://unsplash.com/s/photos/bookkeeping
+
+## 22-12-2026
+- Sin fotos nuevas hoy; las mejoras fueron de contenido e interacción.
