@@ -1,5 +1,35 @@
 # Registro de cambios
 
+## 2026-12-23 (mejora diaria)
+
+Parte desde la rama de la solicitud abierta #84 (`claude/mejora-2026-12-22`), que contiene #78 a #83. Fusionando esta se incorpora todo lo anterior.
+
+### Referencias de competencia
+- Nota de La Tercera sobre una panadería de masa madre en Santiago: precios por pieza a la vista, panes descritos por corteza y miga, y posibilidad de reservar y pasar a buscar. Idea aplicada: encargo de pan de pascua con hora de retiro y precio claro.
+- Búsqueda de panaderías de masa madre en Valdivia y de agencias web chilenas (Clutch, 2x3.cl): salieron directorios y tiendas grandes, sin sitios propios útiles para observar. No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a panadería, cafetería, barbería y sushi. Sin rediseño mayor hoy: el carrusel, los filtros y la cinta de rubros siguen como estaban. 67 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `panaderia/` (Horno Pellín): sección «Pan de pascua para el 24» con hora de retiro, cantidad, total y encargo por WhatsApp; una foto nueva.
+- `cafeteria/` (Grano & Calma): «Cuánto café y cuánta agua», guía para preparar en casa (V60, prensa, moka, espresso) según tazas; banda con foto del tostador.
+- `barberia/` (Tricahue): «Cómo pedir tu corte», cinco estilos con explicación y la frase para decírsela al barbero.
+- `sushi/` (Kaiyō): «Qué llegó esta semana», pizarra de pescados con origen y día de llegada, y un aviso que cambia según el día.
+- No regeneré capturas.
+
+### Validación
+Las cinco páginas tocadas (portafolio y cuatro demos) a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin desplazamiento horizontal, anclas válidas, una sola etiqueta `<main>` y aviso en las demos. Probé cada función nueva y vi capturas a 390 px. Las demás páginas no cambiaron. Todas las páginas siguen bajo 60 KB.
+
+### Sugerencias para René
+- Precios, cupos, horarios y días de llegada del pescado son inventados para la demo; cambia lo que no calce con tu estilo.
+- La sección de pan de pascua tiene fechas de Navidad: conviene retirarla después del 24.
+- Pendiente: rediseño más atrevido del portafolio y del currículum; teléfono o LinkedIn y logros medibles para el currículum.
+- Hay varias solicitudes abiertas (#78 a #84 y esta). Basta con revisar y fusionar esta, y cerrar las otras.
+
 ## 2026-12-22 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #83 (`claude/mejora-2026-12-21`), que contiene #78 a #82. Fusionando esta se incorpora todo lo anterior.
