@@ -255,20 +255,28 @@
   .foto-band figure:hover img{transform:scale(1.04)}
   @media(max-width:640px){.foto-band .fb{grid-template-columns:1fr;gap:12px}.foto-band figure{aspect-ratio:16/10}}
   @media(prefers-reduced-motion:reduce){.foto-band img{transition:none}}
+
+.tvel{padding:80px 20px;background:#efe3d3}.tv-g{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.tv-f{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tv-f figure{margin:0;aspect-ratio:3/4;border-radius:200px 200px 8px 8px;overflow:hidden;background:linear-gradient(#c98b63,#4a2e22)}.tv-f figure:nth-child(2){margin-top:40px}.tv-f img{width:100%;height:100%;object-fit:cover}
+.tvel h2{font-family:'Marcellus',serif;font-weight:400;font-size:clamp(30px,4vw,48px);line-height:1.15;margin-bottom:16px}.tvel p{margin:12px 0}
+.tv-d{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.tv-d button{border:1px solid var(--tierra);background:transparent;color:var(--tierra);padding:10px 16px;min-height:44px;cursor:pointer}.tv-d button[aria-pressed=true]{background:var(--tierra);color:var(--marfil)}
+.tv-l select{font:inherit;padding:8px 12px;margin-left:8px;min-height:42px}
+@media(max-width:760px){.tv-g{grid-template-columns:1fr;gap:28px}}
+
 </style>
 </head>
 <body>
 <a class="volver" href="../">← Portafolio</a>
 
 <div class="aviso"><div>
-  <span>Envío gratis sobre $30.000</span><span>Hechas a mano en pequeños lotes</span><span>Cera de soya 100% natural</span><span>Retiro gratis en Ñuñoa</span>
-  <span>Envío gratis sobre $30.000</span><span>Hechas a mano en pequeños lotes</span><span>Cera de soya 100% natural</span><span>Retiro gratis en Ñuñoa</span>
+  <span>Envío gratis sobre $30.000</span><span>Hechas a mano en pequeños lotes</span><span>Cera de soya 100% natural</span><span>Retiro gratis en Valdivia</span>
+  <span>Envío gratis sobre $30.000</span><span>Hechas a mano en pequeños lotes</span><span>Cera de soya 100% natural</span><span>Retiro gratis en Valdivia</span>
 </div></div>
 
 <nav>
   <div class="contenedor">
     <ul><li><a href="#tienda">Tienda</a></li><li><a href="#duracion">Duración</a></li><li><a href="#aroma">Tu aroma</a></li><li><a href="#ingredientes">Ingredientes</a></li><li><a href="#historia">Nosotras</a></li></ul>
-    <a class="logo" href="#">Luz de Cera<small>Atelier · Santiago</small></a>
+    <a class="logo" href="#">Luz de Cera<small>Taller · Valdivia</small></a>
     <button class="carrito-btn" id="abrir"><span class="txt">Carrito</span><span class="n" id="n">0</span></button>
   </div>
 </nav>
@@ -349,11 +357,11 @@
 
 <section style="padding-top:0">
   <div class="contenedor">
-    <div class="cab rv"><div class="mini" style="color:var(--suave)">+1.400 clientas felices</div><h2>Lo que <span class="cursiva">dicen</span></h2></div>
+    <div class="cab rv"><div class="mini" style="color:var(--suave)">Opiniones de ejemplo</div><h2>Lo que <span class="cursiva">dicen</span></h2></div>
     <div class="resenas rv">
-      <div class="resena"><div class="estrellas">★★★★★</div><p>“La de lavanda es la única que me ayuda a dormir. Ya voy en mi cuarta.”</p><span>Camila · Providencia</span></div>
-      <div class="resena"><div class="estrellas">★★★★★</div><p>“Llegó envuelta como un regalo, con una notita escrita a mano. Precioso.”</p><span>Josefa · Valparaíso</span></div>
-      <div class="resena"><div class="estrellas">★★★★★</div><p>“Duran muchísimo y el aroma llena todo el living sin ser invasivo.”</p><span>Martina · Ñuñoa</span></div>
+      <div class="resena"><div class="estrellas">★★★★★</div><p>“La de lavanda es la única que me ayuda a dormir. Ya voy en mi cuarta.”</p><span>Camila, Isla Teja · ejemplo</span></div>
+      <div class="resena"><div class="estrellas">★★★★★</div><p>“Llegó envuelta como un regalo, con una notita escrita a mano. Precioso.”</p><span>Josefa, Osorno · ejemplo</span></div>
+      <div class="resena"><div class="estrellas">★★★★★</div><p>“Duran muchísimo y el aroma llena todo el living sin ser invasivo.”</p><span>Martina, Paillaco · ejemplo</span></div>
     </div>
   </div>
 </section>
@@ -401,11 +409,22 @@
 
 <section class="foto-band" aria-label="Taller de velas"><div class="fb"><figure><img src="https://images.unsplash.com/photo-1794560777220-137bb7a5562b?w=900&q=70&auto=format&fit=crop" alt="Persona mojando mechas en cera de abeja derretida sobre una tabla de madera" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></figure></div></section>
 
+<section class="tvel" id="taller" aria-labelledby="t-tal"><div class="tv-g">
+  <div class="tv-f"><figure><img src="https://images.unsplash.com/photo-1788537404964-cfa2d4d21fed?w=900&q=70&auto=format&fit=crop" alt="Alguien vierte aceite de un frasco de vidrio a una jarra metálica" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></figure><figure><img src="https://images.unsplash.com/photo-1612293905607-b003de9e54fb?w=900&q=70&auto=format&fit=crop" alt="Una mano enciende con un fósforo una vela en frasco café" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></figure></div>
+  <div><h2 id="t-tal">Sábados de taller: <span class="cursiva">haz tu propia vela</span></h2>
+  <p>Dos horas y media en el mesón. Eliges el aroma, derrites la cera, fijas la mecha y te llevas dos velas de 220 g. Hay té de hierbas y delantal para todos. No necesitas experiencia.</p>
+  <p><b>$28.000 por persona</b> · de 11:00 a 13:30 · máximo 6 cupos</p>
+  <div class="tv-d" id="tv-d" role="group" aria-label="Elegir sábado"></div>
+  <label class="tv-l">¿Cuántas personas? <select id="tv-n"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+  <p id="tv-t" aria-live="polite"></p>
+  <a class="btn" id="tv-wa" href="#" target="_blank" rel="noopener">Pedir cupo por WhatsApp</a></div>
+</div></section>
+
 <section class="vfaq" id="preguntas">
   <div class="contenedor">
     <div><div class="mini" style="color:var(--terracota)">Antes de comprar</div><h2 class="titular" style="font-size:clamp(30px,4vw,46px);margin-top:10px">Preguntas <span class="cursiva">frecuentes</span></h2></div>
     <div>
-      <details open><summary>¿Cuánto demora el despacho?</summary><p>Armamos tu pedido en 24 a 48 horas hábiles. A Santiago llega en 1 o 2 días y a regiones en 3 a 5, con número de seguimiento por correo.</p></details><details><summary>¿Cuánto dura una vela de 220 g?</summary><p>Unas 50 horas si la prendes de a tres horas seguidas. Si la dejas menos de una hora, la cera no se derrite pareja y se hace un túnel en el centro.</p></details><details><summary>¿Por qué se ennegrece el vaso?</summary><p>Casi siempre es una mecha muy larga. Con la vela apagada y fría, córtala a unos 5 mm con tijera o cortaúñas antes de cada encendida, y evita las corrientes de aire.</p></details>
+      <details open><summary>¿Cuánto demora el despacho?</summary><p>Armamos tu pedido en 24 a 48 horas hábiles. En Valdivia llega en 1 o 2 días y al resto de Chile en 3 a 5, con número de seguimiento por correo.</p></details><details><summary>¿Cuánto dura una vela de 220 g?</summary><p>Unas 50 horas si la prendes de a tres horas seguidas. Si la dejas menos de una hora, la cera no se derrite pareja y se hace un túnel en el centro.</p></details><details><summary>¿Por qué se ennegrece el vaso?</summary><p>Casi siempre es una mecha muy larga. Con la vela apagada y fría, córtala a unos 5 mm con tijera o cortaúñas antes de cada encendida, y evita las corrientes de aire.</p></details>
       <details><summary>¿Puedo cambiar una vela si no me gusta el aroma?</summary><p>Si la vela está sin prender y llega en su caja, la cambiamos dentro de 10 días. Una vez encendida no podemos recibirla, por eso mandamos una muestra del aroma con tu pedido si la pides. (Dato de ejemplo.)</p></details>
       <details><summary>¿Se pueden reciclar los vasos?</summary><p>Sí. Cuando se acaba la cera, los dejas en agua caliente, sacas el resto, lavas y te queda un vaso para cepillos, lápices o una plantita. Si nos traes 5, te regalamos un cambio de mecha.</p></details>
       <details><summary>¿Cuánto demoran en llegar si es para un regalo con fecha?</summary><p>Pídela con una semana de margen. Si compras antes de las 14:00 de un día hábil, sale esa misma tarde; para un cumpleaños o una fecha fija, escríbenos y te decimos si alcanzamos.</p></details>
@@ -428,7 +447,7 @@
 </main>
 <footer>
   <div class="contenedor">
-    <div><div class="logo">Luz de Cera</div><p>Velas artesanales de cera de soya.<br>Hechas a mano en Ñuñoa, Santiago.</p></div>
+    <div><div class="logo">Luz de Cera</div><p>Velas artesanales de cera de soya.<br>Hechas a mano en Valdivia, Región de Los Ríos.</p></div>
     <div><h5>Tienda</h5><p>Velas<br>Sets de regalo<br>Recargas</p></div>
     <div><h5>Ayuda</h5><p>Envíos<br>Cuidado de tu vela<br>Preguntas frecuentes</p></div>
     <div><h5>Contacto</h5><p>@luzdecera.velas<br>hola@luzdecera.cl</p></div>
@@ -540,6 +559,17 @@ pinta(2);
 </script>
 
 
+<script>
+(function(){
+var g=document.getElementById('tv-d'),n=document.getElementById('tv-n'),sel='',h=new Date(),d=new Date(h.getFullYear(),h.getMonth(),h.getDate()+3);
+while(d.getDay()!==6)d.setDate(d.getDate()+1);
+function pinta(){var q=+n.value;document.getElementById('tv-t').textContent=q+(q>1?' personas':' persona')+' el sábado '+sel+': $'+(q*28000).toLocaleString('es-CL');
+document.getElementById('tv-wa').href='https://wa.me/?text='+encodeURIComponent('Hola, quiero '+q+' cupo(s) para el taller de velas del sábado '+sel+'.');}
+for(var i=0;i<4;i++){(function(f,i){var b=document.createElement('button');b.type='button';var t=f.toLocaleDateString('es-CL',{day:'numeric',month:'long'});b.textContent=t;b.setAttribute('aria-pressed',i===0);if(!i)sel=t;
+b.onclick=function(){sel=t;[].forEach.call(g.children,function(x){x.setAttribute('aria-pressed',x===b)});pinta()};g.appendChild(b)})(new Date(d.getFullYear(),d.getMonth(),d.getDate()+7*i),i)}
+n.onchange=pinta;pinta();
+})();
+</script>
 <div class="aviso-demo" role="note" style="position:fixed;left:12px;bottom:12px;z-index:9999;max-width:calc(100% - 96px);background:rgba(17,17,17,.88);color:#fff;font:500 12px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;padding:8px 12px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.25)">Propuesta de diseño de ejemplo; datos ficticios · <a href="../" style="color:#ffd27a;text-decoration:underline">← Portafolio</a></div>
 </body>
 </html>
