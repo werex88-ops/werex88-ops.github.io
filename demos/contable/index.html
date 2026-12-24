@@ -213,6 +213,13 @@ fieldset{border:0}
 .pri-pasos li::before{content:counter(p);width:26px;height:26px;border-radius:50%;background:var(--latón);color:var(--vino);font-weight:700;display:grid;place-items:center;font-size:13px}
 @media(max-width:860px){.pri-g{grid-template-columns:minmax(0,1fr)}.pri-r{position:static}}
 @media(prefers-reduced-motion:reduce){.pri-bar i,.pri-l label{transition:none}.pri-l label:hover{transform:none}}
+
+.cal .falta{display:inline-block;margin-top:12px;background:var(--vino);color:#fff;border-radius:99px;padding:4px 12px;font-weight:700;font-size:13px}
+.cal-a{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}.cal-a span{font-size:14px;color:var(--suave)}.ics{background:var(--vino);color:#fff;cursor:pointer}
+.mesa{padding:48px 0}.mesa figure{margin:0;display:grid;grid-template-columns:1.6fr 1fr;border-radius:18px;overflow:hidden;background:var(--vino);color:#fff}.mesa img{width:100%;height:100%;min-height:260px;max-height:360px;object-fit:cover}
+.mesa figcaption{padding:32px;align-self:center;font-family:'Newsreader',serif;font-size:clamp(20px,2.4vw,28px);line-height:1.3}
+@media(max-width:700px){.mesa figure{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -311,11 +318,14 @@ fieldset{border:0}
 <section class="hue" aria-labelledby="t-cal"><div class="w">
   <div class="cab rv"><p class="eti">Calendario tributario</p><h2 id="t-cal">Fechas que no se pasan</h2><p>Las fechas pueden variar cada año; las confirmamos contigo en cada aviso.</p></div>
   <div class="cal">
-    <article class="rv"><b>Día 12</b><span>Declaración mensual de IVA y pagos provisionales, en papel. En línea, plazo hasta el día 20.</span></article>
-    <article class="rv"><b>Día 13</b><span>Cotizaciones previsionales de los trabajadores del mes anterior (según entidad).</span></article>
-    <article class="rv"><b>Abril</b><span>Operación Renta: declaración anual de impuestos a la renta.</span></article>
+    <article class="rv" data-dia="12"><b>Día 12</b><span>Declaración mensual de IVA y pagos provisionales, en papel. En línea, plazo hasta el día 20.</span></article>
+    <article class="rv" data-dia="13"><b>Día 13</b><span>Cotizaciones previsionales de los trabajadores del mes anterior (según entidad).</span></article>
+    <article class="rv" data-dia="abril"><b>Abril</b><span>Operación Renta: declaración anual de impuestos a la renta.</span></article>
   </div>
+  <p class="cal-a"><button type="button" class="btn ics" id="ics">Agregar el aviso mensual a mi calendario</button> <span>Descarga un recordatorio para el día 10, con dos días de margen.</span></p>
 </div></section>
+
+<section class="mesa" aria-label="Así trabajamos"><div class="w"><figure><img src="https://images.unsplash.com/photo-1642043175009-5997b3a078d8?w=1400&q=70&auto=format&fit=crop" alt="Calculadora sobre una pila de documentos" loading="lazy" decoding="async" onerror="this.parentNode.remove()"><figcaption>La caja de zapatos con boletas también sirve. La traes, la ordenamos y te devolvemos una carpeta por mes.</figcaption></figure></div></section>
 
 <section class="traer" id="traer" aria-labelledby="t-tr"><div class="w">
   <div class="cab rv"><p class="eti">Para la primera reunión</p><h2 id="t-tr">¿Qué papeles traigo?</h2><p>Elige cómo trabajas y marca lo que ya tienes a mano. Así la reunión parte de una vez y no se pierde tiempo.</p></div>
@@ -418,6 +428,22 @@ fieldset{border:0}
 
 <footer class="pie"><div class="w"><span>Lenga Asesorías · Contabilidad y tributación · Paillaco, Región de Los Ríos</span><span>Sitio de ejemplo · Diseño por <a href="../">Werex Studio</a>. Negocio, precios y contactos ficticios.</span></div></footer>
 
+<script>
+(function(){
+var h=new Date(),hoy=new Date(h.getFullYear(),h.getMonth(),h.getDate());
+[].forEach.call(document.querySelectorAll('.cal [data-dia]'),function(a){var v=a.dataset.dia,f;
+if(v==='abril'){f=new Date(h.getFullYear(),3,30);if(f<hoy)f.setFullYear(f.getFullYear()+1);}
+else{f=new Date(h.getFullYear(),h.getMonth(),+v);if(f<hoy)f.setMonth(f.getMonth()+1);}
+var n=Math.round((f-hoy)/864e5),s=document.createElement('span');s.className='falta';
+s.textContent=v==='abril'?'Quedan '+n+' días para el cierre de abril':n===0?'Vence hoy':'Faltan '+n+(n===1?' día':' días');
+a.appendChild(document.createElement('br'));a.appendChild(s);});
+document.getElementById('ics').onclick=function(){
+var f=new Date(h.getFullYear(),h.getMonth(),10);if(f<hoy)f.setMonth(f.getMonth()+1);
+var d=''+f.getFullYear()+('0'+(f.getMonth()+1)).slice(-2)+'10';
+var t=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Lenga ejemplo//ES','BEGIN:VEVENT','UID:lenga-aviso-'+d+'@ejemplo','DTSTAMP:'+d+'T120000Z','DTSTART;VALUE=DATE:'+d,'RRULE:FREQ=MONTHLY;BYMONTHDAY=10','SUMMARY:Juntar papeles para el IVA y cotizaciones','END:VEVENT','END:VCALENDAR'].join('\r\n');
+var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/calendar'}));a.download='aviso-mensual.ics';document.body.appendChild(a);a.click();a.remove();};
+})();
+</script>
 <div class="aviso-demo" role="note" style="position:fixed;left:12px;bottom:12px;z-index:9999;max-width:calc(100% - 96px);background:rgba(17,17,17,.88);color:#fff;font:500 12px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;padding:8px 12px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.25)">Propuesta de diseño de ejemplo; datos ficticios · <a href="../" style="color:#ffd27a;text-decoration:underline">← Portafolio</a></div>
 <script>
 (function(){

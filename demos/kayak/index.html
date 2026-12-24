@@ -235,6 +235,7 @@ footer.pie .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:w
 .semaforo p{color:#dbe8ee;font-size:15.5px}
 @media(max-width:860px){.viento .cols2{grid-template-columns:1fr;gap:28px}.viento .foto{aspect-ratio:16/10}}
 </style>
+<style>.banda-d19{padding:40px 20px 8px}.banda-d19 figure{max-width:1100px;margin:0 auto;border-radius:18px;overflow:hidden;position:relative;background:rgba(127,127,127,.15)}.banda-d19 img{width:100%;height:auto;max-height:440px;object-fit:cover;display:block;transition:transform .9s}.banda-d19 figure:hover img{transform:scale(1.03)}.banda-d19 figcaption{padding:12px 4px 0;font-size:.95rem;opacity:.85}@media(prefers-reduced-motion:reduce){.banda-d19 img{transition:none}}</style>
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -256,6 +257,9 @@ footer.pie .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:w
   </div>
 </header>
 
+<style>.fiestas{background:#ff7a59;color:#12202a;text-align:center;padding:10px 16px;font-size:14px;font-weight:600}.fiestas[hidden]{display:none}.fiestas a{text-decoration:underline}</style>
+<p class="fiestas" id="fiestas" role="note" hidden>Fiestas: el 24 y el 31 solo salida de la mañana (9:30). El 25 de diciembre y el 1 de enero no salimos. Reserva antes de las 20:00 del día anterior.</p>
+<script>(function(){var d=new Date(),m=d.getMonth(),n=d.getDate();if((m===11&&n>=20)||(m===0&&n<=3))document.getElementById('fiestas').hidden=false})();</script>
 <main id="contenido">
 <section class="hero" style="padding:0">
   <div class="wrap">
@@ -408,6 +412,7 @@ footer.pie .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:w
   </div>
 </section>
 
+<section class="banda-d19" aria-label="Persona remando en kayak sobre un lago calmo"><figure><img src="https://images.unsplash.com/photo-1647036003492-a74531750323?w=1600&q=70&auto=format&fit=crop" alt="Persona remando en kayak sobre un lago calmo" loading="lazy" decoding="async" onerror="this.closest('section').remove()"><figcaption>Remar temprano, con el lago como espejo, es lo que más se recuerda de la salida.</figcaption></figure></section>
 <section class="seg" id="seguridad">
   <div class="wrap grid">
     <div class="rv">
