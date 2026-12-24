@@ -1,5 +1,34 @@
 # Registro de cambios
 
+## 2026-12-24 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #85 (`claude/mejora-2026-12-23`), que contiene #78 a #84. Fusionando esta se incorpora todo lo anterior.
+
+### Referencias de competencia
+- Guía de portafolios de diseño web de Webflow (ejemplos recomendados): trabajo primero, un titular claro, proyectos en tarjetas o galería, llamado a contacto discreto y animaciones moderadas. El portafolio ya cumple casi todo eso; no se tocó su estructura.
+- Ficha de un centro de entrenamiento de Valdivia en AgendaPro: lista larga de servicios sin precios ni horarios confiables. Refuerza lo que ya hace la demo del gimnasio: precios y horarios a la vista. No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a gimnasio, mascotas, veterinaria y kayak; se actualizó el texto de las tarjetas de gimnasio y mascotas. Sin rediseño mayor hoy. Peso: ver más abajo (límite 90 KB).
+
+### Demos tocadas (4)
+- `gimnasio/` (Forja): titular y textos sin clichés; cifras coherentes con lo que muestra la página (19 clases y 4 coaches, antes «+40» y «12»); nueva sección «Sin fila de fierros»: mapa de cuándo suele estar llena la sala, con la hora actual marcada.
+- `mascotas/` (Pata Feliz): pasa de Santiago a Valdivia; se quitaron «+2.500 perritos felices», «100 % natural» y «revisada por veterinaria», que eran afirmaciones sin respaldo; reseñas marcadas como ejemplo; nueva sección «¿Te llega a tu casa?» con día y costo de reparto por sector.
+- `veterinaria/` (Weñi) y `kayak/` (Mawün): aviso de fiestas (24 y 31 de diciembre, 25 y 1 de enero) que se muestra solo entre el 20 de diciembre y el 3 de enero.
+- No regeneré capturas ni agregué fotos nuevas.
+
+### Validación
+Portafolio, currículum y las cuatro demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin desplazamiento horizontal, anclas válidas, una sola etiqueta `<main>` y aviso en las demos. Vi capturas a 390 px de las secciones nuevas. Las páginas no tocadas no cambiaron.
+
+### Sugerencias para René
+- Los horarios de fiestas, costos de reparto y el mapa de ocupación son inventados para la demo; ajústalos a tu estilo.
+- El aviso de fiestas de veterinaria y kayak se oculta solo después del 3 de enero.
+- Pendiente: rediseño más atrevido del portafolio y del currículum; teléfono o LinkedIn y logros medibles para el currículum.
+- Hay varias solicitudes abiertas (#78 a #85 y esta). Basta con revisar y fusionar esta, y cerrar las otras.
+
 ## 2026-12-23 (mejora diaria)
 
 Parte desde la rama de la solicitud abierta #84 (`claude/mejora-2026-12-22`), que contiene #78 a #83. Fusionando esta se incorpora todo lo anterior.

@@ -305,6 +305,10 @@ footer p{font-size:15px}
     <a class="btn" href="#agenda" aria-label="Pedir hora"><span>Pedir hora</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h2v2h6V2h2v2h3v18H4V4h3zm-1 8v10h12V10zm2 2h3v3H8z"/></svg></a>
   </div>
 </header>
+<style>.fiestas{background:#1f3d2e;color:#fff;text-align:center;padding:10px 16px;font-size:14px;font-weight:600}.fiestas[hidden]{display:none}.fiestas a{text-decoration:underline}</style>
+<p class="fiestas" id="fiestas" role="note" hidden>Fiestas: el 24 y el 31 atendemos hasta las 14:00; el 25 de diciembre y el 1 de enero solo hay guardia telefónica. Si es urgente, <a href="#triage">revisa la guía</a>.</p>
+<script>(function(){var d=new Date(),m=d.getMonth(),n=d.getDate();if((m===11&&n>=20)||(m===0&&n<=3))document.getElementById('fiestas').hidden=false})();</script>
+
 
 <main id="contenido">
 <section class="hero" style="padding-top:48px">
