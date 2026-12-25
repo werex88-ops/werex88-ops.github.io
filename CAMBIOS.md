@@ -1,5 +1,282 @@
 # Registro de cambios
 
+## 2026-12-25 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #86 (`claude/mejora-2026-12-24`), que contiene #78 a #85. Fusionando esta se incorpora todo lo anterior.
+
+### Referencias de competencia
+- Directorio de clases de yoga en Valdivia (2x3.cl) y precios de referencia: listas de profesores sin horarios ni sala claros. Refuerza que la demo de yoga muestre qué se practica y cuánto dura, y que ofrezca algo útil antes de pedir una reserva.
+- Sitios de contabilidad para pymes en Chile (Lofwork, Contable.app, NSS): promesas de «todo incluido» y cifras de clientes. Idea aplicada con otro enfoque: una calculadora concreta (boleta de honorarios) en vez de eslóganes. La tasa de retención 2026 (15,25 %) se contrastó con prensa y SII. No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy (ya tiene barra de avance, color a elección, menú con sección activa y versión A4). Se mantiene pendiente un rediseño más atrevido.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a navidad, yoga, contable y ferretería, y sus tarjetas mencionan la novedad. Sin rediseño mayor: carrusel, filtros, demo en vivo y cinta siguen igual. 68 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `navidad/` (Estrella Austral): «Y el 26, ¿cómo lo guardo?», guía con pasos marcables y barra de avance para guardar árbol, luces, adornos frágiles y coronas; ofrece agendar el desarme; pregunta nueva.
+- `yoga/` (Aire Sur): «Tres pausas de escritorio» (cuello, espalda baja, muñecas) con duración de cada una y aviso de cuidado; pregunta nueva sobre molestias de espalda.
+- `contable/` (Lenga): calculadora de boleta de honorarios con retención 2026 de 15,25 % (en ambos sentidos: bruto a líquido y líquido a bruto); pregunta nueva.
+- `ferreteria/` (Lleuque): «¿Qué llevar para colgar sin romper la pared?», broca, tarugo y tornillo según objeto y tipo de pared; pregunta nueva sobre arriendo de taladro. Para mantenerla bajo 60 KB se quitaron comentarios y sangrías del HTML.
+- En navidad también se quitaron comentarios CSS y el comentario de Analytics (la guía para WordPress se conserva).
+- No regeneré capturas ni agregué fotos nuevas.
+
+### Validación
+Portafolio, currículum y las cuatro demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin desplazamiento horizontal, anclas válidas, una sola etiqueta `<main>` y aviso en las demos. Probé cada función nueva y vi capturas. Las páginas no tocadas no cambiaron.
+
+### Sugerencias para René
+- Fechas de retiro, precios y datos de las demos son de ejemplo. La tasa de retención sube a 16 % en 2027: hay que actualizar la calculadora de Lenga en enero de 2027.
+- Pendiente: rediseño más atrevido del currículum y del portafolio; teléfono o LinkedIn y logros medibles para el currículum.
+- Hay varias solicitudes abiertas (#78 a #86 y esta). Basta con revisar y fusionar esta, y cerrar las otras.
+
+## 2026-12-24 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #85 (`claude/mejora-2026-12-23`), que contiene #78 a #84. Fusionando esta se incorpora todo lo anterior.
+
+### Referencias de competencia
+- Guía de portafolios de diseño web de Webflow (ejemplos recomendados): trabajo primero, un titular claro, proyectos en tarjetas o galería, llamado a contacto discreto y animaciones moderadas. El portafolio ya cumple casi todo eso; no se tocó su estructura.
+- Ficha de un centro de entrenamiento de Valdivia en AgendaPro: lista larga de servicios sin precios ni horarios confiables. Refuerza lo que ya hace la demo del gimnasio: precios y horarios a la vista. No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a gimnasio, mascotas, veterinaria y kayak; se actualizó el texto de las tarjetas de gimnasio y mascotas. Sin rediseño mayor hoy. Peso: ver más abajo (límite 90 KB).
+
+### Demos tocadas (4)
+- `gimnasio/` (Forja): titular y textos sin clichés; cifras coherentes con lo que muestra la página (19 clases y 4 coaches, antes «+40» y «12»); nueva sección «Sin fila de fierros»: mapa de cuándo suele estar llena la sala, con la hora actual marcada.
+- `mascotas/` (Pata Feliz): pasa de Santiago a Valdivia; se quitaron «+2.500 perritos felices», «100 % natural» y «revisada por veterinaria», que eran afirmaciones sin respaldo; reseñas marcadas como ejemplo; nueva sección «¿Te llega a tu casa?» con día y costo de reparto por sector.
+- `veterinaria/` (Weñi) y `kayak/` (Mawün): aviso de fiestas (24 y 31 de diciembre, 25 y 1 de enero) que se muestra solo entre el 20 de diciembre y el 3 de enero.
+- No regeneré capturas ni agregué fotos nuevas.
+
+### Validación
+Portafolio, currículum y las cuatro demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin desplazamiento horizontal, anclas válidas, una sola etiqueta `<main>` y aviso en las demos. Vi capturas a 390 px de las secciones nuevas. Las páginas no tocadas no cambiaron.
+
+### Sugerencias para René
+- Los horarios de fiestas, costos de reparto y el mapa de ocupación son inventados para la demo; ajústalos a tu estilo.
+- El aviso de fiestas de veterinaria y kayak se oculta solo después del 3 de enero.
+- Pendiente: rediseño más atrevido del portafolio y del currículum; teléfono o LinkedIn y logros medibles para el currículum.
+- Hay varias solicitudes abiertas (#78 a #85 y esta). Basta con revisar y fusionar esta, y cerrar las otras.
+
+## 2026-12-23 (mejora diaria)
+
+Parte desde la rama de la solicitud abierta #84 (`claude/mejora-2026-12-22`), que contiene #78 a #83. Fusionando esta se incorpora todo lo anterior.
+
+### Referencias de competencia
+- Nota de La Tercera sobre una panadería de masa madre en Santiago: precios por pieza a la vista, panes descritos por corteza y miga, y posibilidad de reservar y pasar a buscar. Idea aplicada: encargo de pan de pascua con hora de retiro y precio claro.
+- Búsqueda de panaderías de masa madre en Valdivia y de agencias web chilenas (Clutch, 2x3.cl): salieron directorios y tiendas grandes, sin sitios propios útiles para observar. No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a panadería, cafetería, barbería y sushi. Sin rediseño mayor hoy: el carrusel, los filtros y la cinta de rubros siguen como estaban. 67 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `panaderia/` (Horno Pellín): sección «Pan de pascua para el 24» con hora de retiro, cantidad, total y encargo por WhatsApp; una foto nueva.
+- `cafeteria/` (Grano & Calma): «Cuánto café y cuánta agua», guía para preparar en casa (V60, prensa, moka, espresso) según tazas; banda con foto del tostador.
+- `barberia/` (Tricahue): «Cómo pedir tu corte», cinco estilos con explicación y la frase para decírsela al barbero.
+- `sushi/` (Kaiyō): «Qué llegó esta semana», pizarra de pescados con origen y día de llegada, y un aviso que cambia según el día.
+- No regeneré capturas.
+
+### Validación
+Las cinco páginas tocadas (portafolio y cuatro demos) a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin desplazamiento horizontal, anclas válidas, una sola etiqueta `<main>` y aviso en las demos. Probé cada función nueva y vi capturas a 390 px. Las demás páginas no cambiaron. Todas las páginas siguen bajo 60 KB.
+
+### Sugerencias para René
+- Precios, cupos, horarios y días de llegada del pescado son inventados para la demo; cambia lo que no calce con tu estilo.
+- La sección de pan de pascua tiene fechas de Navidad: conviene retirarla después del 24.
+- Pendiente: rediseño más atrevido del portafolio y del currículum; teléfono o LinkedIn y logros medibles para el currículum.
+- Hay varias solicitudes abiertas (#78 a #84 y esta). Basta con revisar y fusionar esta, y cerrar las otras.
+
+## 2026-12-22 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #83 (`claude/mejora-2026-12-21`), que contiene #78 a #82. Fusionando esta se incorpora todo lo anterior.
+
+### Referencias de competencia
+- Nota de El Mostrador sobre helados con sabores chilenos: los sabores se presentan con ingredientes y orígenes concretos y con carta de temporada. Idea aplicada: marcar en la heladería la temporada que corre hoy.
+- Búsqueda de termas de Los Ríos (guías de turismo y notas): no encontré sitios propios útiles; se refuerza avisar con franqueza qué llevar. No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a termas, hostal, heladería y fotografía. Sin rediseño mayor hoy. 67 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `termas/`: «Tu bolso en seis cosas», lista para marcar con barra de avance.
+- `hostal/`: «Instrucciones para quien te espera», mensaje con dirección, recepción y desayuno y botón para copiarlo.
+- `heladeria/`: la temporada del mes corriente se resalta con «ahora» (se arregló un vacío: noviembre no estaba en ninguna temporada; ahora «Septiembre a noviembre»).
+- `fotografia/`: «Qué ponerte el día de la sesión», consejos de vestuario por tipo de sesión.
+- No regeneré capturas ni agregué fotos.
+
+### Validación
+Las 25 páginas a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin 404 locales, sin desplazamiento horizontal, anclas válidas, una sola etiqueta `<main>` y aviso en las demos. Probé cada función nueva.
+
+### Sugerencias para René
+- Hay varias solicitudes abiertas (#78 a #83 y esta). Basta con revisar y fusionar esta, y cerrar las otras.
+- Los consejos de vestuario y del bolso son de sentido común; ajústalos a tu estilo.
+- Pendiente: rediseño más atrevido del portafolio y del currículum; teléfono o LinkedIn y logros medibles para el currículum.
+
+## 2026-12-21 (mejora diaria)
+
+Parte desde la rama de la solicitud abierta #82 (`claude/mejora-2026-12-20`), que contiene #78, #79, #80 y #81. Fusionando esta se incorpora todo lo anterior.
+
+### Referencias de competencia
+- Guía de portafolios para diseñadores web freelance (alexberman.com): mostrar pocos casos bien contados, llamados a la acción concretos y pensar primero en el celular.
+- Selección de portafolios de Colorlib: varios muestran sus sitios funcionando o en video en la primera pantalla. Idea aplicada: dejar probar las demos dentro del portafolio.
+- Busqué viveros y talleres de velas del sur, pero no encontré sitios propios útiles (salieron tiendas grandes y notas). No se copió texto, imágenes ni código.
+
+### Currículum
+- El mapa 2007 a hoy ahora es clicable (también con teclado): cada barra lleva al cargo y lo destaca.
+- Botones para destacar la experiencia por área (cultura y educación, tecnología, administración). Atenúan, no ocultan. La clasificación de cada cargo la hice yo: revísala.
+- Texto, secciones, enlaces y datos sin cambios. La impresión A4 sigue en 4 páginas. 60 KB.
+
+### Portafolio
+- Nueva sección «Pruébalo en vivo»: ocho demos funcionando dentro de un teléfono o una pantalla de computador, con selector por rubro. Cargan solo al llegar a la sección. 67 KB.
+- «Mejorada hoy» pasa a plantas, velas, contable y yoga.
+
+### Demos tocadas (4)
+- `plantas/`: se muda a Valdivia; calculadora de reparto por comuna (día y costo, salta feriados fijos); se quitaron las cifras «+3.200 plantas, 4,9 estrellas»; una foto más.
+- `velas/`: se muda a Valdivia; sección «Sábados de taller» con fechas, cupos y total; las opiniones quedan marcadas como ejemplo y se quitó «+1.400 clientas»; dos fotos.
+- `yoga/`: «Sábados a la orilla del lago» (verano 2027) con fechas reservables y foto de un lago patagónico chileno.
+- `contable/`: cuenta regresiva a cada vencimiento, recordatorio mensual descargable para el calendario (.ics) y banda con foto.
+- No regeneré capturas.
+
+### Validación
+Las 25 páginas a 320, 390 y 1440 px: sin errores de JavaScript, sin 404 locales, sin desplazamiento horizontal, anclas válidas, una sola etiqueta `<main>` y aviso en las demos. Probé las funciones nuevas con una imagen de prueba en lugar de las fotos.
+
+### Sugerencias para René
+- Hay varias solicitudes abiertas sin fusionar (#78 a #82 y esta). Basta con revisar y fusionar esta, y cerrar las otras.
+- No pude ver las fotos reales desde el entorno: revisa que carguen y no desentonen.
+- Precios, fechas y comunas nuevas son ficticios; ajústalos si algo suena irreal.
+- Pendiente: teléfono o LinkedIn y logros medibles para el currículum.
+
+
+## 2026-12-20 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #81 (`claude/mejora-2026-12-19`), que contiene #78, #79 y #80; esta solicitud depende de las cuatro hasta que se fusionen.
+
+### Referencias de competencia
+- Búsqueda de agencias de diseño web para pymes en Chile (resultados de 2x3.cl, Clutch, Wix Partners): casi todas se presentan con listas de servicios genéricas. No pude abrir la página de 2x3.cl (error del sitio), así que no hay más observaciones que esa. Refuerza mostrar proyectos concretos, con precio y plazo.
+- Búsqueda de panaderías artesanales en el sur (para la demo de panadería): sin sitio propio claro; la información está en notas de prensa y directorios. No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a madera (Mañío), navidad, centro cultural y cabañas. Sin rediseño mayor hoy.
+
+### Demos tocadas (4)
+- `cabanas/`, `navidad/`, `madera/`, `centro-cultural/`: banda ancha con foto real y pie de foto concreto (estufa a leña en cabaña, luces cálidas, virutas en el mesón, manos en un torno de greda), con zoom suave, `prefers-reduced-motion` y `onerror` que quita la banda si la imagen no carga. Registradas en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Sugerencias para René
+- No pude ver las fotos reales desde el entorno: revisa que carguen y que no desentonen (ninguna es confirmadamente del sur de Chile).
+- Pendiente: rediseño más atrevido del portafolio y del currículum; teléfono o LinkedIn y logros medibles para el currículum.
+
+## 2026-12-19 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #80 (`claude/mejora-2026-12-18`), que contiene la #79 y la #78; esta solicitud depende de las tres hasta que se fusionen.
+
+### Referencias de competencia
+- Página de Mapu Expediciones y otras agencias en Interpatagonia (Lago Ranco): solo listan agencias con botones de WhatsApp y llamada, sin precios ni duraciones. Aprendizaje: dejar precio, duración y horario a la vista es una ventaja clara de nuestras demos.
+- Página de la fábrica Kunstmann en Welcome Chile: relato de tour y degustación en orden, sin horarios ni precios. Refuerza mantener el horario del tour y el precio del growler visibles.
+- No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy (ya tiene numerales, línea de tiempo, cinta y menú con sección activa).
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a la cervecería, el kayak, el taller y la ferretería. Sin rediseño mayor hoy (carrusel, filtros y tarjetas ya existentes).
+
+### Demos tocadas (4)
+- `ferreteria/`, `taller/`, `kayak/`, `cerveceria/`: una banda ancha nueva con foto real y pie de foto concreto (herramientas en tablero de madera, taller con dos vehículos, kayak en lago calmo, dos vasos de cerveza sobre mesa de madera), con zoom suave, `prefers-reduced-motion` y `onerror` que quita la banda si la imagen no carga. Registradas en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Validación
+Las 25 páginas HTML a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin desplazamiento horizontal, anclas válidas, una sola etiqueta `<main>`, aviso de datos ficticios en cada demo y pesos bajo el límite. Vi una captura de la banda (ferretería) con imagen de prueba.
+
+### Sugerencias para René
+- No pude ver las fotos reales desde el entorno: revisa que carguen y no desentonen (la de kayak no es de Chile).
+- Pendiente: rediseño más atrevido del portafolio y del currículum; teléfono o LinkedIn y logros medibles para el currículum.
+
+## 2026-12-18 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #79 (`claude/mejora-2026-12-17`), que a su vez contiene la #78; esta solicitud depende de ambas hasta que se fusionen.
+
+### Referencias de competencia
+- Artículo de precios de diseñadores web en 2x3.cl: rango de precios visible cerca del inicio, llamado «Solicitar cotizaciones» repetido al inicio, medio y final, tono didáctico y tranquilizador en tú. Refuerza lo que ya hace el portafolio (precios claros y contacto repetido).
+- Selección de portafolios de Shopify: animaciones sutiles en tarjetas, color atrevido, recorrido corto hasta contacto y estudios de caso con contexto. Idea pendiente: pequeños «casos» por demo (problema, solución).
+- No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Nori (sushi), la veterinaria, el gimnasio y la tienda de mascotas. Sin rediseño mayor hoy (63 KB, bajo el límite de 90 KB).
+
+### Demos tocadas (4)
+- `sushi/`, `veterinaria/`, `gimnasio/`, `mascotas/`: una foto real nueva en cada una (tabla de sushi sobre madera, gatito en control, fila de máquinas guiadas, perro con la correa listo para salir), con pie de foto concreto y `onerror` que oculta la banda si la imagen no carga. Registradas en `demos/CREDITOS.md`. No regeneré capturas.
+- Elegí estas porque tenían la menor cantidad de fotos (cabañas, centro cultural, kayak y navidad ya tienen entre 5 y 16).
+
+### Validación
+Las 25 páginas HTML a 320, 390 y 1440 px con recursos externos bloqueados: sin 404 locales, sin errores de JavaScript, sin desplazamiento horizontal, anclas válidas, una sola etiqueta `<main>` y aviso de datos ficticios en cada demo. Vi una captura de la banda de veterinaria con imagen de prueba. Todas las demos tocadas pesan menos de 60 KB.
+
+### Sugerencias para René
+- No pude ver las fotos reales desde el entorno: revisa que carguen y que no desentonen.
+- Las fotos de veterinaria y gimnasio no son de Chile (solo ambiente).
+- Pendiente: rediseño más atrevido del portafolio y del currículum; teléfono o LinkedIn y logros medibles para el currículum.
+
+## 2026-12-17 (mejora diaria)
+
+Parte desde la rama de la solicitud abierta #78 (`claude/mejora-2026-12-16`); esta solicitud depende de ella hasta que se fusione.
+
+### Referencias de competencia
+- Selección de portafolios de diseño web (artículo de Elementor con 12 ejemplos): numerales y tipografía grandes, color de marca atrevido, animaciones con propósito, estudios de caso y contacto simple. Idea aplicada: numerales de sección grandes con degradé y microinteracciones en el currículum.
+- Nota sobre heladerías chilenas (El Mostrador): sabores presentados con origen concreto (fruta de un valle, receta de casa) y tono cálido. Idea para Maqui: nombrar el origen de cada sabor.
+- No se copió texto, imágenes ni código.
+
+### Currículum
+- Numerales de sección grandes con degradé (reemplazan la píldora roja diminuta), con línea de acento que se alarga al pasar el cursor.
+- Cargo actual de la línea de tiempo con pulso suave; banda de color tenue en Competencias; las chips y tarjetas de formación se levantan al pasar el cursor. Todo con `prefers-reduced-motion` y solo en pantalla (la impresión A4 no cambia). Contenido y enlaces intactos. Pesa 57,7 KB (límite 90 KB).
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a Maqui, Radal, Vapor Sur y Cuarto Claro. Sin rediseño mayor hoy.
+
+### Demos tocadas (4)
+- `heladeria/`, `hostal/`, `termas/`, `fotografia/`: tercera foto real en la galería (cono de helado, cocina de uso común, tina de madera en el bosque, equipo fotográfico sobre mesa de madera), pies de foto en todas las fotos y efecto de zoom suave. Las fotos de termas y fotografía son referenciales. Quedan en 3 columnas. Registradas en `demos/CREDITOS.md`.
+- No regeneré capturas.
+
+### Validación
+Las 25 páginas HTML a 320, 390 y 1440 px con recursos externos bloqueados: sin 404 locales, sin errores de JavaScript, sin desplazamiento horizontal, anclas válidas, una sola etiqueta `<main>` y aviso de datos ficticios en cada demo. Vi capturas del currículum; la galería de Maqui con imágenes bloqueadas muestra solo los pies de foto.
+
+### Sugerencias para René
+- Las fotos de termas y fotografía no son de Chile; revisa que no desentonen.
+- Pendiente: rediseño más atrevido del portafolio; teléfono o LinkedIn y logros medibles para el currículum.
+
+## 2026-12-16 (mejora diaria, jornada breve)
+
+Parte desde `main` (no había solicitudes abiertas).
+
+### Referencias de competencia
+Hoy no revisé sitios de referencia; usé la jornada para conseguir fotos verificadas de Unsplash. No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy.
+
+### Portafolio
+Sin rediseño hoy.
+
+### Demos tocadas (4)
+- `cafeteria/`, `gimnasio/`, `barberia/`, `panaderia/`: banda con foto real antes de las preguntas frecuentes (cafetera V60, sala con máquinas, sillones de barbero, hogazas en rejilla), con pie de foto y `onerror` que oculta la banda si la imagen no carga.
+- Fotos registradas en `demos/CREDITOS.md`. No regeneré capturas.
+
+### Validación
+Las 4 demos a 320, 390 y 1440 px con imágenes externas bloqueadas: sin errores de JavaScript, sin desplazamiento horizontal, una sola etiqueta `<main>` y aviso de datos ficticios presente. No vi capturas ni validé el resto de las páginas. Todas bajo 50 KB.
+
+### Sugerencias para René
+- Pendiente: rediseño más atrevido del currículum y del portafolio; teléfono o LinkedIn y logros medibles para el currículum.
+- Revisa que las fotos nuevas carguen (no pude verlas desde el entorno).
+
 ## 2026-12-15 (mejora diaria, jornada breve)
 
 Parte desde `main` (no había solicitudes abiertas; la #76 y anteriores ya están fusionadas).

@@ -10,226 +10,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Public+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--az:#10304a;--az2:#1b4566;--noche:#0a2133;--papel:#f5f0e4;--crema:#fbf8f0;--linea:#d9d0ba;--rojo:#c63d22;--rojo-c:#ff8a6b;--acero:#55626e;--tinta:#14232f;--verde:#2f6b4f}
-html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%;overflow-x:clip}
-body{font-family:'Public Sans',system-ui,sans-serif;background:var(--papel);color:var(--tinta);line-height:1.6;font-size:17px;overflow-x:hidden}
-img,svg{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-button,input,select,textarea{font:inherit;color:inherit}
-button{cursor:pointer}
-h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
-p{text-wrap:pretty}
-.mono{font-family:'DM Mono',ui-monospace,monospace}
-.w{max-width:1160px;margin:0 auto;padding:0 20px}
-:focus-visible{outline:3px solid var(--rojo);outline-offset:3px;border-radius:4px}
-.os :focus-visible,.hero :focus-visible,footer :focus-visible{outline-color:var(--rojo-c)}
-.saltar{position:absolute;left:12px;top:-60px;background:var(--rojo);color:#fff;padding:10px 16px;border-radius:8px;z-index:100;font-weight:700}
-.saltar:focus{top:10px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:6px;font-weight:700;font-size:.97rem;border:2px solid transparent;transition:transform .15s,background .15s;text-align:center}
-.b1{background:var(--rojo);color:#fff}
-.b1:hover{background:#a8311a;transform:translateY(-1px)}
-.b2{border-color:currentColor;background:transparent}
-.b2:hover{background:rgba(255,255,255,.1)}
-.b3{background:var(--az);color:#fff}
-.b3:hover{background:var(--az2)}
-.btn[disabled],.btn[aria-disabled="true"]{opacity:.5;pointer-events:none}
-/* cabecera */
-header{position:sticky;top:0;z-index:50;background:var(--az);color:var(--papel);border-bottom:4px solid var(--rojo)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}
-.logo{display:flex;align-items:center;gap:10px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.28rem;letter-spacing:-.01em;min-height:44px}
-.logo i{width:34px;height:34px;border-radius:7px;background:var(--papel);display:grid;place-items:center;flex:none}
-.menu{display:flex;gap:4px;align-items:center}
-.menu a{padding:10px 12px;font-weight:600;font-size:.93rem;border-radius:6px}
-.menu a:hover{background:rgba(255,255,255,.12)}
-.nav-der{display:flex;gap:8px;align-items:center}
-.pedido-link{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:6px;background:var(--papel);color:var(--az);font-weight:700;font-size:.93rem}
-.pedido-link b{background:var(--rojo);color:#fff;border-radius:99px;min-width:22px;height:22px;display:grid;place-items:center;font-size:.78rem;padding:0 6px}
-.burger{display:none;min-height:44px;min-width:44px;background:transparent;border:2px solid var(--papel);color:var(--papel);border-radius:6px;font-weight:700;padding:0 12px}
-/* portada */
-.hero{background:var(--az);color:var(--papel);position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(245,240,228,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(245,240,228,.07) 1px,transparent 1px);background-size:36px 36px;pointer-events:none}
-.hero .w{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:56px;padding-bottom:64px}
-.eti{font-family:'DM Mono',monospace;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--rojo);font-weight:500}
-.hero .eti{color:var(--rojo-c)}
-.hero h1{font-size:clamp(2.5rem,6.2vw,4.7rem);font-weight:800;margin:14px 0 18px}
-.hero h1 em{font-style:normal;color:var(--rojo-c)}
-.hero p.lead{font-size:1.14rem;max-width:50ch;color:#dfe6e8}
-.hero .acc{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.estado{display:inline-flex;align-items:center;gap:10px;margin-top:28px;font-size:.93rem;background:rgba(0,0,0,.25);border:1px solid rgba(245,240,228,.25);padding:8px 14px;border-radius:99px}
-.estado i{width:10px;height:10px;border-radius:50%;background:#9aa6af;flex:none}
-.estado.abierto i{background:#58d68d;box-shadow:0 0 0 4px rgba(88,214,141,.25)}
-.hero svg.pared{width:100%;height:auto;border-radius:10px;box-shadow:0 24px 50px rgba(0,0,0,.35);border:6px solid #0a2133}
-/* secciones */
-section{padding:84px 0}
-.cab{max-width:680px;margin-bottom:38px}
-.cab h2{font-size:clamp(2rem,4.2vw,3rem);font-weight:800;margin:10px 0 12px}
-.cab p{color:var(--acero)}
-.os{background:var(--az);color:var(--papel)}
-.os .cab p{color:#cdd8de}
-.os .eti{color:var(--rojo-c)}
-.alt{background:var(--crema);border-block:1px solid var(--linea)}
-.valores{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.val{background:var(--crema);border:1px solid var(--linea);border-top:4px solid var(--az);padding:22px;border-radius:4px}
-.val svg{width:40px;height:40px;color:var(--rojo);margin-bottom:12px}
-.val h3{font-size:1.2rem;margin-bottom:6px}
-.val p{font-size:.95rem;color:var(--acero)}
-/* calculadora */
-.calc{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:start}
-.panel{background:var(--noche);border:1px solid rgba(245,240,228,.18);border-radius:8px;padding:26px}
-.campo{display:grid;gap:7px;margin-bottom:20px}
-.campo label,.campo legend{font-weight:700;font-size:.9rem}
-.campo select,.campo input[type=number],.campo input[type=text]{min-height:48px;border-radius:6px;border:2px solid #4a6a83;background:#0f2c42;color:var(--papel);padding:0 12px;width:100%}
-.campo input[type=range]{width:100%;accent-color:var(--rojo-c);min-height:32px}
-.fila-num{display:grid;grid-template-columns:1fr 96px;gap:14px;align-items:center}
-.chk{display:flex;gap:10px;align-items:flex-start;font-size:.93rem;min-height:44px;align-items:center}
-.chk input{width:22px;height:22px;accent-color:var(--rojo-c);flex:none}
-.ayuda{font-size:.85rem;color:#b9c8d1}
-.lista{width:100%;border-collapse:collapse;font-size:.95rem}
-.lista caption{text-align:left;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.3rem;padding-bottom:12px}
-.lista th{font-family:'DM Mono',monospace;font-weight:500;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#aebdc7;padding:6px 8px;border-bottom:1px solid rgba(245,240,228,.25)}
-.lista td{padding:10px 8px;border-bottom:1px solid rgba(245,240,228,.12);vertical-align:top}
-.lista td.n,.lista th.n{text-align:right;font-family:'DM Mono',monospace;white-space:nowrap}
-.lista tfoot td{border:0;font-weight:700;font-size:1.1rem;padding-top:14px}
-.acc-calc{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px;align-items:center}
-.nota-calc{font-size:.85rem;color:#b9c8d1;margin-top:14px}
-/* catálogo */
-.cat-wrap{display:grid;grid-template-columns:1fr 340px;gap:28px;align-items:start}
-.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-.chip{min-height:44px;padding:0 16px;border-radius:99px;border:2px solid var(--az);background:transparent;font-weight:600;font-size:.92rem;color:var(--az)}
-.chip[aria-pressed="true"]{background:var(--az);color:#fff}
-.buscar{margin-bottom:18px}
-.buscar input{width:100%;min-height:48px;border:2px solid var(--linea);background:#fff;border-radius:6px;padding:0 14px}
-.prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
-.prod{background:#fff;border:1px solid var(--linea);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:6px}
-.prod .ico{width:100%;height:76px;background:var(--papel);border-radius:4px;display:grid;place-items:center;color:var(--az);margin-bottom:4px}
-.prod .ico svg{width:42px;height:42px}
-.prod .cat{font-family:'DM Mono',monospace;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--acero)}
-.prod h3{font-size:1.04rem;font-weight:600;font-family:'Public Sans',sans-serif;letter-spacing:0;line-height:1.3}
-.prod .pr{font-family:'DM Mono',monospace;font-weight:500;font-size:1.12rem;margin-top:auto;padding-top:6px}
-.prod .pr small{font-size:.74rem;color:var(--acero)}
-.prod .btn{min-height:44px;padding:0 12px;font-size:.9rem}
-.vacio{padding:30px;border:2px dashed var(--linea);border-radius:6px;color:var(--acero);text-align:center;grid-column:1/-1}
-.ped{position:sticky;top:90px;background:#fff;border:2px solid var(--az);border-radius:8px;padding:20px}
-.ped h3{font-size:1.4rem;margin-bottom:10px}
-.ped ul{list-style:none;display:grid;gap:10px;margin-bottom:14px;max-height:300px;overflow:auto}
-.ped li{display:grid;grid-template-columns:1fr auto;gap:4px 10px;font-size:.93rem;border-bottom:1px dashed var(--linea);padding-bottom:10px}
-.ped li .sub{font-family:'DM Mono',monospace;text-align:right}
-.qty{display:inline-flex;align-items:center;border:2px solid var(--az);border-radius:6px;overflow:hidden}
-.qty button{width:44px;height:44px;border:0;background:var(--papel);font-weight:700;font-size:1.1rem}
-.qty output{min-width:34px;text-align:center;font-family:'DM Mono',monospace}
-.ped .vacio{padding:18px;font-size:.92rem}
-.tot{display:grid;grid-template-columns:1fr auto;gap:4px;font-size:.95rem;margin:10px 0}
-.tot span:nth-child(even){font-family:'DM Mono',monospace;text-align:right}
-.tot .gran{font-weight:700;font-size:1.15rem;border-top:2px solid var(--az);padding-top:8px;margin-top:4px}
-.ped .campo{margin-bottom:12px}
-.ped .campo select,.ped .campo input{border:2px solid var(--linea);background:#fff;color:var(--tinta);min-height:46px;border-radius:6px;padding:0 10px;width:100%}
-.ped .btn{width:100%}
-.mini{font-size:.82rem;color:var(--acero);margin-top:10px}
-.aviso-ok{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-/* nosotros */
-.nos{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-.nos svg{width:100%;height:auto;border-radius:8px;border:1px solid var(--linea)}
-.nos p{margin-top:14px;color:#33444f}
-.cifras{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
-.cifras div{border-left:4px solid var(--rojo);padding-left:12px}
-.cifras b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:1.7rem;line-height:1.1}
-.cifras span{font-size:.85rem;color:var(--acero)}
-.ops{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.op{background:#fff;border:1px solid var(--linea);padding:24px;border-radius:6px}
-.op blockquote{font-size:1.04rem;margin-bottom:14px}
-.op cite{font-style:normal;font-weight:700;font-size:.92rem;display:block}
-.op .rot{display:inline-block;margin-top:8px;font-family:'DM Mono',monospace;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;background:var(--papel);padding:3px 8px;border-radius:3px;color:var(--acero)}
-.ubi{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
-.hor{width:100%;border-collapse:collapse;margin:14px 0 18px}
-.hor td{padding:9px 0;border-bottom:1px solid rgba(245,240,228,.18)}
-.hor td:last-child{text-align:right;font-family:'DM Mono',monospace}
-.hor tr.hoy td{color:var(--rojo-c);font-weight:700}
-.dir{color:#dfe6e8;margin-top:6px}
-.mapa{width:100%;height:auto;border-radius:8px;border:1px solid rgba(245,240,228,.25)}
-details{background:#fff;border:1px solid var(--linea);border-radius:6px;margin-bottom:10px}
-summary{padding:16px 20px;font-weight:700;cursor:pointer;min-height:48px;list-style-position:inside}
-details p{padding:0 20px 18px;color:#33444f}
-.faq{max-width:780px}
-footer{background:var(--noche);color:#c3d0d8;padding:34px 0 90px;font-size:.9rem}
-footer .w{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
-footer b{color:#fff}
-.rv{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
-.rv.v{opacity:1;transform:none}
-@media (max-width:980px){
- .valores{grid-template-columns:repeat(2,1fr)}
- .calc,.cat-wrap,.ubi,.nos,.hero .w{grid-template-columns:1fr}
- .ped{position:static}
- .ops{grid-template-columns:1fr}
-}
-@media (max-width:860px){
- .burger{display:inline-flex;align-items:center}
- .menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--az);flex-direction:column;align-items:stretch;padding:8px 20px 16px;border-bottom:4px solid var(--rojo)}
- .menu.abierto{display:flex}
- .menu a{padding:14px 12px;min-height:48px}
- .nav-der .wa-h{display:none}
-}
-@media (max-width:560px){
- section{padding:60px 0}
- .valores{grid-template-columns:1fr}
- .cifras{grid-template-columns:1fr}
- .fila-num{grid-template-columns:1fr 84px}
- .logo span{font-size:1.1rem}
- .pedido-link span.t{display:none}
- .lista{font-size:.88rem}
- .lista thead th:nth-child(2),.lista tbody td:nth-child(2){display:none}
- .hero .w{padding-top:36px}
-}
-@media (max-width:360px){.w{padding:0 14px}.logo span{font-size:1rem}.btn{padding:0 14px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.btn{transition:none}}
-
-.hero{isolation:isolate}
-.hero-foto{position:absolute;inset:0;z-index:-1;background:inherit;overflow:hidden}
-.hero-foto img{width:100%;height:100%;object-fit:cover;opacity:.62}
-.hero-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,8,10,.8),rgba(6,8,10,.3))}
-@media(max-width:760px){.hero-foto::after{background:rgba(6,8,10,.68)}}
-.foto-band{padding:56px 0 24px}
-.foto-band .fb{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:1120px;margin:0 auto;padding:0 22px}
-.foto-band figure{margin:0;border-radius:18px;overflow:hidden;aspect-ratio:4/3;background:rgba(127,127,127,.18)}
-.foto-band .fb.n2{grid-template-columns:repeat(2,1fr)}
-.foto-band img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s}
-.foto-band figure:hover img{transform:scale(1.04)}
-@media(max-width:640px){.foto-band .fb,.foto-band .fb.n2{grid-template-columns:1fr;gap:12px}.foto-band figure{aspect-ratio:16/10}}
-@media(prefers-reduced-motion:reduce){.foto-band img{transition:none}}
-
-.fij{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
-.fij figure{border-radius:10px;overflow:hidden;aspect-ratio:4/3;background:var(--az);border:3px solid var(--az)}
-.fij figure img{width:100%;height:100%;object-fit:cover;display:block}
-.fij-sel{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
-.fij-sel button{min-height:44px;padding:0 16px;border:2px solid var(--az);background:transparent;border-radius:6px;font-weight:700;color:var(--az)}
-.fij-sel button[aria-pressed="true"]{background:var(--az);color:var(--papel)}
-.fij-res{background:#fff;border-left:6px solid var(--rojo);border-radius:6px;padding:18px 20px;box-shadow:0 2px 0 rgba(0,0,0,.06)}
-.fij-res h3{font-size:1.35rem;margin-bottom:6px}
-.fij-res ul{margin:10px 0 0 18px}
-.fij-res li{margin:3px 0}
-@media(max-width:820px){.fij{grid-template-columns:1fr}}
-
-.inv{background:var(--az);color:var(--papel)}
-.inv .cab h2{color:#fff}
-.inv-g{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;margin-top:30px;align-items:start}
-.inv-l{list-style:none;display:grid;gap:10px}
-.inv-l label{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:14px 18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:10px;cursor:pointer;transition:background .2s,transform .2s}
-.inv-l label:hover{background:rgba(255,255,255,.13);transform:translateX(4px)}
-.inv-l input{width:22px;height:22px;accent-color:#ff8a6b}
-.inv-l b{display:block;font-size:1.02rem}
-.inv-l small{color:#c7d3dc;font-size:.88rem}
-.inv-l .pr{font-weight:800;color:#ffd7cb;white-space:nowrap}
-.inv-l input:checked~div b{text-decoration:line-through;opacity:.7}
-.inv-res{background:var(--crema);color:var(--tinta);border-radius:14px;padding:26px;position:sticky;top:90px}
-.inv-res h3{font-size:1.3rem;margin-bottom:10px}
-.inv-barra{height:12px;border-radius:8px;background:#e6dfcc;overflow:hidden;margin:10px 0 14px}
-.inv-barra i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--verde),#6bbf8a);transition:width .5s}
-.inv-tot{font-size:2rem;font-weight:800;color:var(--rojo);line-height:1.1}
-.inv-res .btn{margin-top:16px;width:100%;background:var(--rojo);color:#fff}
-@media(max-width:820px){.inv-g{grid-template-columns:1fr}.inv-res{position:static}}
-@media(prefers-reduced-motion:reduce){.inv-l label,.inv-barra i{transition:none}}
-</style>
+<style>*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}:root{--az:#10304a;--az2:#1b4566;--noche:#0a2133;--papel:#f5f0e4;--crema:#fbf8f0;--linea:#d9d0ba;--rojo:#c63d22;--rojo-c:#ff8a6b;--acero:#55626e;--tinta:#14232f;--verde:#2f6b4f}html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%;overflow-x:clip}body{font-family:'Public Sans',system-ui,sans-serif;background:var(--papel);color:var(--tinta);line-height:1.6;font-size:17px;overflow-x:hidden}img,svg{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}p{text-wrap:pretty}.mono{font-family:'DM Mono',ui-monospace,monospace}.w{max-width:1160px;margin:0 auto;padding:0 20px}:focus-visible{outline:3px solid var(--rojo);outline-offset:3px;border-radius:4px}.os :focus-visible,.hero :focus-visible,footer :focus-visible{outline-color:var(--rojo-c)}.saltar{position:absolute;left:12px;top:-60px;background:var(--rojo);color:#fff;padding:10px 16px;border-radius:8px;z-index:100;font-weight:700}.saltar:focus{top:10px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:6px;font-weight:700;font-size:.97rem;border:2px solid transparent;transition:transform .15s,background .15s;text-align:center}.b1{background:var(--rojo);color:#fff}.b1:hover{background:#a8311a;transform:translateY(-1px)}.b2{border-color:currentColor;background:transparent}.b2:hover{background:rgba(255,255,255,.1)}.b3{background:var(--az);color:#fff}.b3:hover{background:var(--az2)}.btn[disabled],.btn[aria-disabled="true"]{opacity:.5;pointer-events:none}header{position:sticky;top:0;z-index:50;background:var(--az);color:var(--papel);border-bottom:4px solid var(--rojo)}.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}.logo{display:flex;align-items:center;gap:10px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.28rem;letter-spacing:-.01em;min-height:44px}.logo i{width:34px;height:34px;border-radius:7px;background:var(--papel);display:grid;place-items:center;flex:none}.menu{display:flex;gap:4px;align-items:center}.menu a{padding:10px 12px;font-weight:600;font-size:.93rem;border-radius:6px}.menu a:hover{background:rgba(255,255,255,.12)}.nav-der{display:flex;gap:8px;align-items:center}.pedido-link{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:6px;background:var(--papel);color:var(--az);font-weight:700;font-size:.93rem}.pedido-link b{background:var(--rojo);color:#fff;border-radius:99px;min-width:22px;height:22px;display:grid;place-items:center;font-size:.78rem;padding:0 6px}.burger{display:none;min-height:44px;min-width:44px;background:transparent;border:2px solid var(--papel);color:var(--papel);border-radius:6px;font-weight:700;padding:0 12px}.hero{background:var(--az);color:var(--papel);position:relative;overflow:hidden}.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(245,240,228,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(245,240,228,.07) 1px,transparent 1px);background-size:36px 36px;pointer-events:none}.hero .w{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:56px;padding-bottom:64px}.eti{font-family:'DM Mono',monospace;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--rojo);font-weight:500}.hero .eti{color:var(--rojo-c)}.hero h1{font-size:clamp(2.5rem,6.2vw,4.7rem);font-weight:800;margin:14px 0 18px}.hero h1 em{font-style:normal;color:var(--rojo-c)}.hero p.lead{font-size:1.14rem;max-width:50ch;color:#dfe6e8}.hero .acc{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.estado{display:inline-flex;align-items:center;gap:10px;margin-top:28px;font-size:.93rem;background:rgba(0,0,0,.25);border:1px solid rgba(245,240,228,.25);padding:8px 14px;border-radius:99px}.estado i{width:10px;height:10px;border-radius:50%;background:#9aa6af;flex:none}.estado.abierto i{background:#58d68d;box-shadow:0 0 0 4px rgba(88,214,141,.25)}.hero svg.pared{width:100%;height:auto;border-radius:10px;box-shadow:0 24px 50px rgba(0,0,0,.35);border:6px solid #0a2133}section{padding:84px 0}.cab{max-width:680px;margin-bottom:38px}.cab h2{font-size:clamp(2rem,4.2vw,3rem);font-weight:800;margin:10px 0 12px}.cab p{color:var(--acero)}.os{background:var(--az);color:var(--papel)}.os .cab p{color:#cdd8de}.os .eti{color:var(--rojo-c)}.alt{background:var(--crema);border-block:1px solid var(--linea)}.valores{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.val{background:var(--crema);border:1px solid var(--linea);border-top:4px solid var(--az);padding:22px;border-radius:4px}.val svg{width:40px;height:40px;color:var(--rojo);margin-bottom:12px}.val h3{font-size:1.2rem;margin-bottom:6px}.val p{font-size:.95rem;color:var(--acero)}.calc{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:start}.panel{background:var(--noche);border:1px solid rgba(245,240,228,.18);border-radius:8px;padding:26px}.campo{display:grid;gap:7px;margin-bottom:20px}.campo label,.campo legend{font-weight:700;font-size:.9rem}.campo select,.campo input[type=number],.campo input[type=text]{min-height:48px;border-radius:6px;border:2px solid #4a6a83;background:#0f2c42;color:var(--papel);padding:0 12px;width:100%}.campo input[type=range]{width:100%;accent-color:var(--rojo-c);min-height:32px}.fila-num{display:grid;grid-template-columns:1fr 96px;gap:14px;align-items:center}.chk{display:flex;gap:10px;align-items:flex-start;font-size:.93rem;min-height:44px;align-items:center}.chk input{width:22px;height:22px;accent-color:var(--rojo-c);flex:none}.ayuda{font-size:.85rem;color:#b9c8d1}.lista{width:100%;border-collapse:collapse;font-size:.95rem}.lista caption{text-align:left;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.3rem;padding-bottom:12px}.lista th{font-family:'DM Mono',monospace;font-weight:500;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#aebdc7;padding:6px 8px;border-bottom:1px solid rgba(245,240,228,.25)}.lista td{padding:10px 8px;border-bottom:1px solid rgba(245,240,228,.12);vertical-align:top}.lista td.n,.lista th.n{text-align:right;font-family:'DM Mono',monospace;white-space:nowrap}.lista tfoot td{border:0;font-weight:700;font-size:1.1rem;padding-top:14px}.acc-calc{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px;align-items:center}.nota-calc{font-size:.85rem;color:#b9c8d1;margin-top:14px}.cat-wrap{display:grid;grid-template-columns:1fr 340px;gap:28px;align-items:start}.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.chip{min-height:44px;padding:0 16px;border-radius:99px;border:2px solid var(--az);background:transparent;font-weight:600;font-size:.92rem;color:var(--az)}.chip[aria-pressed="true"]{background:var(--az);color:#fff}.buscar{margin-bottom:18px}.buscar input{width:100%;min-height:48px;border:2px solid var(--linea);background:#fff;border-radius:6px;padding:0 14px}.prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}.prod{background:#fff;border:1px solid var(--linea);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:6px}.prod .ico{width:100%;height:76px;background:var(--papel);border-radius:4px;display:grid;place-items:center;color:var(--az);margin-bottom:4px}.prod .ico svg{width:42px;height:42px}.prod .cat{font-family:'DM Mono',monospace;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--acero)}.prod h3{font-size:1.04rem;font-weight:600;font-family:'Public Sans',sans-serif;letter-spacing:0;line-height:1.3}.prod .pr{font-family:'DM Mono',monospace;font-weight:500;font-size:1.12rem;margin-top:auto;padding-top:6px}.prod .pr small{font-size:.74rem;color:var(--acero)}.prod .btn{min-height:44px;padding:0 12px;font-size:.9rem}.vacio{padding:30px;border:2px dashed var(--linea);border-radius:6px;color:var(--acero);text-align:center;grid-column:1/-1}.ped{position:sticky;top:90px;background:#fff;border:2px solid var(--az);border-radius:8px;padding:20px}.ped h3{font-size:1.4rem;margin-bottom:10px}.ped ul{list-style:none;display:grid;gap:10px;margin-bottom:14px;max-height:300px;overflow:auto}.ped li{display:grid;grid-template-columns:1fr auto;gap:4px 10px;font-size:.93rem;border-bottom:1px dashed var(--linea);padding-bottom:10px}.ped li .sub{font-family:'DM Mono',monospace;text-align:right}.qty{display:inline-flex;align-items:center;border:2px solid var(--az);border-radius:6px;overflow:hidden}.qty button{width:44px;height:44px;border:0;background:var(--papel);font-weight:700;font-size:1.1rem}.qty output{min-width:34px;text-align:center;font-family:'DM Mono',monospace}.ped .vacio{padding:18px;font-size:.92rem}.tot{display:grid;grid-template-columns:1fr auto;gap:4px;font-size:.95rem;margin:10px 0}.tot span:nth-child(even){font-family:'DM Mono',monospace;text-align:right}.tot .gran{font-weight:700;font-size:1.15rem;border-top:2px solid var(--az);padding-top:8px;margin-top:4px}.ped .campo{margin-bottom:12px}.ped .campo select,.ped .campo input{border:2px solid var(--linea);background:#fff;color:var(--tinta);min-height:46px;border-radius:6px;padding:0 10px;width:100%}.ped .btn{width:100%}.mini{font-size:.82rem;color:var(--acero);margin-top:10px}.aviso-ok{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.nos{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.nos svg{width:100%;height:auto;border-radius:8px;border:1px solid var(--linea)}.nos p{margin-top:14px;color:#33444f}.cifras{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}.cifras div{border-left:4px solid var(--rojo);padding-left:12px}.cifras b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:1.7rem;line-height:1.1}.cifras span{font-size:.85rem;color:var(--acero)}.ops{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.op{background:#fff;border:1px solid var(--linea);padding:24px;border-radius:6px}.op blockquote{font-size:1.04rem;margin-bottom:14px}.op cite{font-style:normal;font-weight:700;font-size:.92rem;display:block}.op .rot{display:inline-block;margin-top:8px;font-family:'DM Mono',monospace;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;background:var(--papel);padding:3px 8px;border-radius:3px;color:var(--acero)}.ubi{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}.hor{width:100%;border-collapse:collapse;margin:14px 0 18px}.hor td{padding:9px 0;border-bottom:1px solid rgba(245,240,228,.18)}.hor td:last-child{text-align:right;font-family:'DM Mono',monospace}.hor tr.hoy td{color:var(--rojo-c);font-weight:700}.dir{color:#dfe6e8;margin-top:6px}.mapa{width:100%;height:auto;border-radius:8px;border:1px solid rgba(245,240,228,.25)}details{background:#fff;border:1px solid var(--linea);border-radius:6px;margin-bottom:10px}summary{padding:16px 20px;font-weight:700;cursor:pointer;min-height:48px;list-style-position:inside}details p{padding:0 20px 18px;color:#33444f}.faq{max-width:780px}footer{background:var(--noche);color:#c3d0d8;padding:34px 0 90px;font-size:.9rem}footer .w{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}footer b{color:#fff}.rv{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}.rv.v{opacity:1;transform:none}@media (max-width:980px){.valores{grid-template-columns:repeat(2,1fr)}.calc,.cat-wrap,.ubi,.nos,.hero .w{grid-template-columns:1fr}.ped{position:static}.ops{grid-template-columns:1fr}}@media (max-width:860px){.burger{display:inline-flex;align-items:center}.menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--az);flex-direction:column;align-items:stretch;padding:8px 20px 16px;border-bottom:4px solid var(--rojo)}.menu.abierto{display:flex}.menu a{padding:14px 12px;min-height:48px}.nav-der .wa-h{display:none}}@media (max-width:560px){section{padding:60px 0}.valores{grid-template-columns:1fr}.cifras{grid-template-columns:1fr}.fila-num{grid-template-columns:1fr 84px}.logo span{font-size:1.1rem}.pedido-link span.t{display:none}.lista{font-size:.88rem}.lista thead th:nth-child(2),.lista tbody td:nth-child(2){display:none}.hero .w{padding-top:36px}}@media (max-width:360px){.w{padding:0 14px}.logo span{font-size:1rem}.btn{padding:0 14px}}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.btn{transition:none}}.hero{isolation:isolate}.hero-foto{position:absolute;inset:0;z-index:-1;background:inherit;overflow:hidden}.hero-foto img{width:100%;height:100%;object-fit:cover;opacity:.62}.hero-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,8,10,.8),rgba(6,8,10,.3))}@media(max-width:760px){.hero-foto::after{background:rgba(6,8,10,.68)}}.foto-band{padding:56px 0 24px}.foto-band .fb{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:1120px;margin:0 auto;padding:0 22px}.foto-band figure{margin:0;border-radius:18px;overflow:hidden;aspect-ratio:4/3;background:rgba(127,127,127,.18)}.foto-band .fb.n2{grid-template-columns:repeat(2,1fr)}.foto-band img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s}.foto-band figure:hover img{transform:scale(1.04)}@media(max-width:640px){.foto-band .fb,.foto-band .fb.n2{grid-template-columns:1fr;gap:12px}.foto-band figure{aspect-ratio:16/10}}@media(prefers-reduced-motion:reduce){.foto-band img{transition:none}}.fij{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}.fij figure{border-radius:10px;overflow:hidden;aspect-ratio:4/3;background:var(--az);border:3px solid var(--az)}.fij figure img{width:100%;height:100%;object-fit:cover;display:block}.fij-sel{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.fij-sel button{min-height:44px;padding:0 16px;border:2px solid var(--az);background:transparent;border-radius:6px;font-weight:700;color:var(--az)}.fij-sel button[aria-pressed="true"]{background:var(--az);color:var(--papel)}.fij-res{background:#fff;border-left:6px solid var(--rojo);border-radius:6px;padding:18px 20px;box-shadow:0 2px 0 rgba(0,0,0,.06)}.fij-res h3{font-size:1.35rem;margin-bottom:6px}.fij-res ul{margin:10px 0 0 18px}.fij-res li{margin:3px 0}@media(max-width:820px){.fij{grid-template-columns:1fr}}.inv{background:var(--az);color:var(--papel)}.inv .cab h2{color:#fff}.inv-g{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;margin-top:30px;align-items:start}.inv-l{list-style:none;display:grid;gap:10px}.inv-l label{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:14px 18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:10px;cursor:pointer;transition:background .2s,transform .2s}.inv-l label:hover{background:rgba(255,255,255,.13);transform:translateX(4px)}.inv-l input{width:22px;height:22px;accent-color:#ff8a6b}.inv-l b{display:block;font-size:1.02rem}.inv-l small{color:#c7d3dc;font-size:.88rem}.inv-l .pr{font-weight:800;color:#ffd7cb;white-space:nowrap}.inv-l input:checked~div b{text-decoration:line-through;opacity:.7}.inv-res{background:var(--crema);color:var(--tinta);border-radius:14px;padding:26px;position:sticky;top:90px}.inv-res h3{font-size:1.3rem;margin-bottom:10px}.inv-barra{height:12px;border-radius:8px;background:#e6dfcc;overflow:hidden;margin:10px 0 14px}.inv-barra i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--verde),#6bbf8a);transition:width .5s}.inv-tot{font-size:2rem;font-weight:800;color:var(--rojo);line-height:1.1}.inv-res .btn{margin-top:16px;width:100%;background:var(--rojo);color:#fff}@media(max-width:820px){.inv-g{grid-template-columns:1fr}.inv-res{position:static}}@media(prefers-reduced-motion:reduce){.inv-l label,.inv-barra i{transition:none}}</style>
+<style>.banda-d19{padding:40px 20px 8px}.banda-d19 figure{max-width:1100px;margin:0 auto;border-radius:18px;overflow:hidden;position:relative;background:rgba(127,127,127,.15)}.banda-d19 img{width:100%;height:auto;max-height:440px;object-fit:cover;display:block;transition:transform .9s}.banda-d19 figure:hover img{transform:scale(1.03)}.banda-d19 figcaption{padding:12px 4px 0;font-size:.95rem;opacity:.85}@media(prefers-reduced-motion:reduce){.banda-d19 img{transition:none}}</style>
+<style>.cg-r{display:grid;gap:12px;margin:0}.cg-r div{padding:14px 16px;border-radius:6px;background:#0f2c42;border-left:4px solid var(--rojo-c)}.cg-r dt{font:.76rem 'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#cdd8de}.cg-r dd{margin:4px 0 0;font-weight:600}.cg-av{margin:16px 0 0;padding:14px 16px;border-radius:6px;background:#3a1a14;border:1px solid var(--rojo-c);color:#ffd7cb}</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -246,126 +29,120 @@ footer b{color:#fff}
 <header><div class="w nav">
   <a class="logo" href="#inicio" aria-label="Ferretería Lleuque, inicio"><i aria-hidden="true"><svg width="22" height="22" viewBox="0 0 48 48"><path d="M8 12h32v10H8zM19 22h10v22H19z" fill="#10304a"/><circle cx="38" cy="17" r="4" fill="#c63d22"/></svg></i><span>Lleuque</span></a>
   <nav class="menu" id="menu" aria-label="Principal">
-    <a href="#calculadora">Calculadora</a><a href="#invierno">Invierno</a><a href="#consejo">Consejos</a><a href="#catalogo">Catálogo</a><a href="#nosotros">Nosotros</a><a href="#visita">Visítanos</a>
+ <a href="#calculadora">Calculadora</a><a href="#invierno">Invierno</a><a href="#consejo">Consejos</a><a href="#catalogo">Catálogo</a><a href="#nosotros">Nosotros</a><a href="#visita">Visítanos</a>
   </nav>
   <div class="nav-der">
-    <a class="pedido-link" href="#catalogo" aria-label="Ver mi pedido"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h3l2.5 11h10L21 7H7"/><circle cx="9" cy="19" r="1.5"/><circle cx="18" cy="19" r="1.5"/></svg><span class="t">Pedido</span><b id="cnt">0</b></a>
-    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menú</button>
+ <a class="pedido-link" href="#catalogo" aria-label="Ver mi pedido"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h3l2.5 11h10L21 7H7"/><circle cx="9" cy="19" r="1.5"/><circle cx="18" cy="19" r="1.5"/></svg><span class="t">Pedido</span><b id="cnt">0</b></a>
+ <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menú</button>
   </div>
 </div></header>
-
 <main>
 <section class="hero" id="inicio" style="padding:0"><div class="hero-foto" aria-hidden="true"><img src="https://images.unsplash.com/photo-1499744349893-0c6de53516e6?w=1800&q=70&auto=format&fit=crop" alt="" decoding="async" fetchpriority="high" onerror="this.parentNode.remove()"></div><div class="w">
   <div>
-    <p class="eti">Ferretería de barrio · Río Bueno</p>
-    <h1>Todo para tu obra, <em>sin viajar a la ciudad.</em></h1>
-    <p class="lead">Herramientas, fijaciones, materiales y pintura con consejo de quien sí ha hecho el cerco. Calcula lo que necesitas, arma tu pedido y lo dejamos listo para retirar o despachar.</p>
-    <div class="acc">
-      <a class="btn b1" href="#calculadora">Calcular mis materiales</a>
-      <a class="btn b2" href="#catalogo">Ver catálogo</a>
-    </div>
-    <div class="estado" id="estado" role="status"><i></i><span>Revisando horario…</span></div>
+ <p class="eti">Ferretería de barrio · Río Bueno</p>
+ <h1>Todo para tu obra, <em>sin viajar a la ciudad.</em></h1>
+ <p class="lead">Herramientas, fijaciones, materiales y pintura con consejo de quien sí ha hecho el cerco. Calcula lo que necesitas, arma tu pedido y lo dejamos listo para retirar o despachar.</p>
+ <div class="acc">
+ <a class="btn b1" href="#calculadora">Calcular mis materiales</a>
+ <a class="btn b2" href="#catalogo">Ver catálogo</a>
+ </div>
+ <div class="estado" id="estado" role="status"><i></i><span>Revisando horario…</span></div>
   </div>
   <svg class="pared" viewBox="0 0 520 440" role="img" aria-label="Ilustración de un panel de herramientas con martillo, llave, serrucho, alicate y huincha">
-    <defs><pattern id="pp" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="2.4" fill="#0a2133" opacity=".55"/></pattern></defs>
-    <rect width="520" height="440" fill="#1b4566"/><rect width="520" height="440" fill="url(#pp)"/>
-    <g fill="#f5f0e4" stroke="#0a2133" stroke-width="3" stroke-linejoin="round">
-      <g transform="rotate(-18 130 140)"><rect x="118" y="70" width="22" height="170" rx="6" fill="#d9a066"/><rect x="82" y="56" width="96" height="30" rx="5" fill="#c9d2d8"/><rect x="156" y="62" width="30" height="18" fill="#c9d2d8"/></g>
-      <g transform="rotate(14 330 130)"><rect x="318" y="70" width="24" height="180" rx="6" fill="#c63d22"/><path d="M300 40a30 30 0 0 1 60 0v30h-14v-26a16 16 0 0 0-32 0v26h-14z" fill="#c9d2d8"/></g>
-      <g transform="rotate(-8 400 340)"><path d="M300 300h190l-10 28H310z" fill="#c9d2d8"/><rect x="460" y="298" width="46" height="36" rx="6" fill="#d9a066"/><path d="M312 328l8 12 8-12 8 12 8-12 8 12 8-12 8 12 8-12 8 12 8-12 8 12 8-12 8 12 8-12z" fill="#c9d2d8"/></g>
-      <g transform="rotate(10 120 340)"><path d="M92 270h20l6 50-12 90h-8l-12-90z" fill="#c63d22"/><path d="M92 270c-14-14-6-36 12-38 14 2 22 20 8 38z" fill="#c9d2d8"/></g>
-      <g><circle cx="230" cy="300" r="46" fill="#f5c400" stroke="#0a2133"/><circle cx="230" cy="300" r="22" fill="#1b4566"/><rect x="262" y="318" width="36" height="22" rx="4" fill="#0a2133"/></g>
-    </g>
-    <text x="260" y="420" text-anchor="middle" font-family="DM Mono, monospace" font-size="13" fill="#f5f0e4" opacity=".8">cada cosa en su lugar</text>
+ <defs><pattern id="pp" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="2.4" fill="#0a2133" opacity=".55"/></pattern></defs>
+ <rect width="520" height="440" fill="#1b4566"/><rect width="520" height="440" fill="url(#pp)"/>
+ <g fill="#f5f0e4" stroke="#0a2133" stroke-width="3" stroke-linejoin="round">
+ <g transform="rotate(-18 130 140)"><rect x="118" y="70" width="22" height="170" rx="6" fill="#d9a066"/><rect x="82" y="56" width="96" height="30" rx="5" fill="#c9d2d8"/><rect x="156" y="62" width="30" height="18" fill="#c9d2d8"/></g>
+ <g transform="rotate(14 330 130)"><rect x="318" y="70" width="24" height="180" rx="6" fill="#c63d22"/><path d="M300 40a30 30 0 0 1 60 0v30h-14v-26a16 16 0 0 0-32 0v26h-14z" fill="#c9d2d8"/></g>
+ <g transform="rotate(-8 400 340)"><path d="M300 300h190l-10 28H310z" fill="#c9d2d8"/><rect x="460" y="298" width="46" height="36" rx="6" fill="#d9a066"/><path d="M312 328l8 12 8-12 8 12 8-12 8 12 8-12 8 12 8-12 8 12 8-12 8 12 8-12 8 12 8-12z" fill="#c9d2d8"/></g>
+ <g transform="rotate(10 120 340)"><path d="M92 270h20l6 50-12 90h-8l-12-90z" fill="#c63d22"/><path d="M92 270c-14-14-6-36 12-38 14 2 22 20 8 38z" fill="#c9d2d8"/></g>
+ <g><circle cx="230" cy="300" r="46" fill="#f5c400" stroke="#0a2133"/><circle cx="230" cy="300" r="22" fill="#1b4566"/><rect x="262" y="318" width="36" height="22" rx="4" fill="#0a2133"/></g>
+ </g>
+ <text x="260" y="420" text-anchor="middle" font-family="DM Mono, monospace" font-size="13" fill="#f5f0e4" opacity=".8">cada cosa en su lugar</text>
   </svg>
 </div></section>
-
 <section aria-labelledby="t-val"><div class="w">
   <div class="cab rv"><p class="eti">Por qué Lleuque</p><h2 id="t-val">Una ferretería que te ahorra el segundo viaje</h2><p>Sabemos que nadie quiere volver por un tornillo. Por eso armamos el pedido contigo, completo y con holgura.</p></div>
   <div class="valores">
-    <div class="val rv"><svg aria-hidden="true"><use href="#i-con"/></svg><h3>Lista completa</h3><p>Te preguntamos el proyecto y armamos la lista con cantidades, para que nada falte a mitad del trabajo.</p></div>
-    <div class="val rv"><svg aria-hidden="true"><use href="#i-her"/></svg><h3>Consejo honesto</h3><p>Te decimos cuándo conviene la herramienta económica y cuándo vale la pena una mejor.</p></div>
-    <div class="val rv"><svg aria-hidden="true"><use href="#i-hog"/></svg><h3>Pensado para el sur</h3><p>Preservantes, selladores y fijaciones para la lluvia y la humedad del invierno de Los Ríos.</p></div>
-    <div class="val rv"><svg aria-hidden="true"><use href="#i-ele"/></svg><h3>Despacho local</h3><p>Entregamos en Río Bueno y sectores cercanos. Retiro en tienda sin costo.</p></div>
+ <div class="val rv"><svg aria-hidden="true"><use href="#i-con"/></svg><h3>Lista completa</h3><p>Te preguntamos el proyecto y armamos la lista con cantidades, para que nada falte a mitad del trabajo.</p></div>
+ <div class="val rv"><svg aria-hidden="true"><use href="#i-her"/></svg><h3>Consejo honesto</h3><p>Te decimos cuándo conviene la herramienta económica y cuándo vale la pena una mejor.</p></div>
+ <div class="val rv"><svg aria-hidden="true"><use href="#i-hog"/></svg><h3>Pensado para el sur</h3><p>Preservantes, selladores y fijaciones para la lluvia y la humedad del invierno de Los Ríos.</p></div>
+ <div class="val rv"><svg aria-hidden="true"><use href="#i-ele"/></svg><h3>Despacho local</h3><p>Entregamos en Río Bueno y sectores cercanos. Retiro en tienda sin costo.</p></div>
   </div>
 </div></section>
-
 <section class="os" id="calculadora" aria-labelledby="t-cal"><div class="w">
   <div class="cab rv"><p class="eti">Calculadora de materiales</p><h2 id="t-cal">¿Qué vas a construir?</h2><p>Elige el proyecto, indica el tamaño y te armamos una lista estimada. Después la sumas a tu pedido con un clic.</p></div>
   <div class="calc">
-    <div class="panel rv">
-      <div class="campo"><label for="proy">Proyecto</label>
-        <select id="proy">
-          <option value="cerco">Cerco de madera</option>
-          <option value="radier">Radier (piso de hormigón)</option>
-          <option value="pintar">Pintar muros interiores</option>
-          <option value="huerto">Cajones de huerto</option>
-        </select></div>
-      <div class="campo"><label for="medida" id="lab-med">Largo del cerco (metros)</label>
-        <div class="fila-num"><input type="range" id="medida" min="2" max="60" value="12" aria-labelledby="lab-med"><input type="number" id="medida-n" min="1" max="500" value="12" aria-labelledby="lab-med"></div>
-        <span class="ayuda" id="ayuda-med">Cerco de 1,2 m de alto con tablas horizontales.</span></div>
-      <label class="chk"><input type="checkbox" id="holgura" checked> Incluir 10 % de holgura por cortes y mermas</label>
-    </div>
-    <div class="panel rv">
-      <table class="lista" aria-live="polite">
-        <caption id="cap">Lista para tu cerco</caption>
-        <thead><tr><th scope="col">Material</th><th scope="col">Detalle</th><th scope="col" class="n">Cant.</th><th scope="col" class="n">Subtotal</th></tr></thead>
-        <tbody id="lista-b"></tbody>
-        <tfoot><tr><td colspan="3">Total estimado</td><td class="n" id="lista-t">$0</td></tr></tfoot>
-      </table>
-      <div class="acc-calc"><button class="btn b1" id="add-todo" type="button">Agregar todo a mi pedido</button><span class="ayuda" id="add-msg" role="status"></span></div>
-      <p class="nota-calc">Es una estimación para planificar. Antes de comprar, te la revisamos en el mesón sin costo.</p>
-    </div>
+ <div class="panel rv">
+ <div class="campo"><label for="proy">Proyecto</label>
+ <select id="proy">
+ <option value="cerco">Cerco de madera</option>
+ <option value="radier">Radier (piso de hormigón)</option>
+ <option value="pintar">Pintar muros interiores</option>
+ <option value="huerto">Cajones de huerto</option>
+ </select></div>
+ <div class="campo"><label for="medida" id="lab-med">Largo del cerco (metros)</label>
+ <div class="fila-num"><input type="range" id="medida" min="2" max="60" value="12" aria-labelledby="lab-med"><input type="number" id="medida-n" min="1" max="500" value="12" aria-labelledby="lab-med"></div>
+ <span class="ayuda" id="ayuda-med">Cerco de 1,2 m de alto con tablas horizontales.</span></div>
+ <label class="chk"><input type="checkbox" id="holgura" checked> Incluir 10 % de holgura por cortes y mermas</label>
+ </div>
+ <div class="panel rv">
+ <table class="lista" aria-live="polite">
+ <caption id="cap">Lista para tu cerco</caption>
+ <thead><tr><th scope="col">Material</th><th scope="col">Detalle</th><th scope="col" class="n">Cant.</th><th scope="col" class="n">Subtotal</th></tr></thead>
+ <tbody id="lista-b"></tbody>
+ <tfoot><tr><td colspan="3">Total estimado</td><td class="n" id="lista-t">$0</td></tr></tfoot>
+ </table>
+ <div class="acc-calc"><button class="btn b1" id="add-todo" type="button">Agregar todo a mi pedido</button><span class="ayuda" id="add-msg" role="status"></span></div>
+ <p class="nota-calc">Es una estimación para planificar. Antes de comprar, te la revisamos en el mesón sin costo.</p>
+ </div>
   </div>
 </div></section>
-
 <section id="catalogo" aria-labelledby="t-cat"><div class="w">
   <div class="cab rv"><p class="eti">Catálogo</p><h2 id="t-cat">Arma tu pedido y lo dejamos listo</h2><p>Filtra por categoría o busca por nombre. Los precios son de ejemplo e incluyen IVA.</p></div>
   <div class="cat-wrap">
-    <div>
-      <div class="filtros" id="filtros" role="group" aria-label="Categorías"></div>
-      <div class="buscar"><label for="q" class="aviso-ok">Buscar producto</label><input type="search" id="q" placeholder="Buscar: clavos, látex, taladro…" autocomplete="off"></div>
-      <div class="prods" id="prods" aria-live="polite"></div>
-    </div>
-    <aside class="ped" aria-labelledby="t-ped">
-      <h3 id="t-ped">Tu pedido</h3>
-      <ul id="ped-l"></ul>
-      <div class="tot" id="tot"></div>
-      <div class="campo"><label for="ent">Entrega</label>
-        <select id="ent"><option value="0">Retiro en tienda · gratis</option><option value="3500">Despacho en Río Bueno urbano · $3.500</option><option value="8900">Despacho sector rural cercano · $8.900</option></select></div>
-      <div class="campo"><label for="nom">Tu nombre</label><input type="text" id="nom" placeholder="Ej.: Marcela" autocomplete="given-name"></div>
-      <a class="btn b1" id="wa" href="#" target="_blank" rel="noopener" aria-disabled="true">Enviar pedido por WhatsApp</a>
-      <p class="mini">Despacho urbano gratis desde $60.000. Confirmamos stock y valor final por WhatsApp antes de cobrar.</p>
-    </aside>
+ <div>
+ <div class="filtros" id="filtros" role="group" aria-label="Categorías"></div>
+ <div class="buscar"><label for="q" class="aviso-ok">Buscar producto</label><input type="search" id="q" placeholder="Buscar: clavos, látex, taladro…" autocomplete="off"></div>
+ <div class="prods" id="prods" aria-live="polite"></div>
+ </div>
+ <aside class="ped" aria-labelledby="t-ped">
+ <h3 id="t-ped">Tu pedido</h3>
+ <ul id="ped-l"></ul>
+ <div class="tot" id="tot"></div>
+ <div class="campo"><label for="ent">Entrega</label>
+ <select id="ent"><option value="0">Retiro en tienda · gratis</option><option value="3500">Despacho en Río Bueno urbano · $3.500</option><option value="8900">Despacho sector rural cercano · $8.900</option></select></div>
+ <div class="campo"><label for="nom">Tu nombre</label><input type="text" id="nom" placeholder="Ej.: Marcela" autocomplete="given-name"></div>
+ <a class="btn b1" id="wa" href="#" target="_blank" rel="noopener" aria-disabled="true">Enviar pedido por WhatsApp</a>
+ <p class="mini">Despacho urbano gratis desde $60.000. Confirmamos stock y valor final por WhatsApp antes de cobrar.</p>
+ </aside>
   </div>
 </div></section>
-
 <section class="alt" id="nosotros" aria-labelledby="t-nos"><div class="w nos">
   <svg viewBox="0 0 520 380" role="img" aria-label="Ilustración de la fachada de la ferretería con letrero y estantes visibles por la vitrina">
-    <rect width="520" height="380" fill="#e9dfc8"/>
-    <rect y="300" width="520" height="80" fill="#cfc3a6"/>
-    <rect x="50" y="70" width="420" height="230" fill="#10304a"/>
-    <rect x="50" y="70" width="420" height="52" fill="#c63d22"/>
-    <text x="260" y="105" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="30" fill="#fbf8f0">FERRETERÍA LLEUQUE</text>
-    <rect x="76" y="148" width="190" height="128" fill="#1b4566" stroke="#f5f0e4" stroke-width="4"/>
-    <g stroke="#f5f0e4" stroke-width="3"><path d="M76 190h190M76 232h190"/></g>
-    <g fill="#d9a066"><rect x="90" y="166" width="34" height="18"/><rect x="134" y="160" width="22" height="24"/><rect x="170" y="168" width="40" height="16"/><rect x="96" y="208" width="44" height="18"/><rect x="156" y="204" width="26" height="22"/><rect x="200" y="210" width="50" height="16"/></g>
-    <g fill="#f5f0e4"><rect x="92" y="248" width="30" height="22"/><rect x="132" y="244" width="30" height="26"/><rect x="172" y="250" width="30" height="20"/></g>
-    <rect x="300" y="148" width="64" height="152" fill="#0a2133" stroke="#f5f0e4" stroke-width="4"/>
-    <circle cx="352" cy="228" r="4" fill="#f5f0e4"/>
-    <rect x="388" y="190" width="56" height="86" fill="#f5f0e4"/><text x="416" y="214" text-anchor="middle" font-family="DM Mono, monospace" font-size="11" fill="#10304a">ABIERTO</text><text x="416" y="234" text-anchor="middle" font-family="DM Mono, monospace" font-size="10" fill="#10304a">de lun a sáb</text>
-    <g fill="#55626e"><rect x="40" y="320" width="80" height="8"/><rect x="400" y="330" width="90" height="8"/></g>
-    <g stroke="#2f6b4f" stroke-width="5" fill="none"><path d="M440 300c0-26 8-42 24-54M440 300c0-18-6-30-20-40"/></g>
+ <rect width="520" height="380" fill="#e9dfc8"/>
+ <rect y="300" width="520" height="80" fill="#cfc3a6"/>
+ <rect x="50" y="70" width="420" height="230" fill="#10304a"/>
+ <rect x="50" y="70" width="420" height="52" fill="#c63d22"/>
+ <text x="260" y="105" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="30" fill="#fbf8f0">FERRETERÍA LLEUQUE</text>
+ <rect x="76" y="148" width="190" height="128" fill="#1b4566" stroke="#f5f0e4" stroke-width="4"/>
+ <g stroke="#f5f0e4" stroke-width="3"><path d="M76 190h190M76 232h190"/></g>
+ <g fill="#d9a066"><rect x="90" y="166" width="34" height="18"/><rect x="134" y="160" width="22" height="24"/><rect x="170" y="168" width="40" height="16"/><rect x="96" y="208" width="44" height="18"/><rect x="156" y="204" width="26" height="22"/><rect x="200" y="210" width="50" height="16"/></g>
+ <g fill="#f5f0e4"><rect x="92" y="248" width="30" height="22"/><rect x="132" y="244" width="30" height="26"/><rect x="172" y="250" width="30" height="20"/></g>
+ <rect x="300" y="148" width="64" height="152" fill="#0a2133" stroke="#f5f0e4" stroke-width="4"/>
+ <circle cx="352" cy="228" r="4" fill="#f5f0e4"/>
+ <rect x="388" y="190" width="56" height="86" fill="#f5f0e4"/><text x="416" y="214" text-anchor="middle" font-family="DM Mono, monospace" font-size="11" fill="#10304a">ABIERTO</text><text x="416" y="234" text-anchor="middle" font-family="DM Mono, monospace" font-size="10" fill="#10304a">de lun a sáb</text>
+ <g fill="#55626e"><rect x="40" y="320" width="80" height="8"/><rect x="400" y="330" width="90" height="8"/></g>
+ <g stroke="#2f6b4f" stroke-width="5" fill="none"><path d="M440 300c0-26 8-42 24-54M440 300c0-18-6-30-20-40"/></g>
   </svg>
   <div class="rv">
-    <p class="eti">Nosotros</p>
-    <h2 id="t-nos" style="font-size:clamp(2rem,4vw,2.8rem);font-weight:800;margin:10px 0 0">Del mesón de barrio a tu obra</h2>
-    <p>Lleuque es una ferretería ficticia de Río Bueno, creada para este ejemplo, que parte con una idea simple: atender como se atiende a un vecino. Preguntamos qué vas a hacer, calculamos contigo y anotamos lo que falta antes de que lo necesites.</p>
-    <p>Trabajamos con maestros, constructores independientes, dueños de parcela y gente que arregla su casa los fines de semana.</p>
-    <div class="cifras"><div><b>6 días</b><span>de atención a la semana</span></div><div><b>6</b><span>categorías de productos</span></div><div><b>0 $</b><span>retiro en tienda</span></div></div>
+ <p class="eti">Nosotros</p>
+ <h2 id="t-nos" style="font-size:clamp(2rem,4vw,2.8rem);font-weight:800;margin:10px 0 0">Del mesón de barrio a tu obra</h2>
+ <p>Lleuque es una ferretería ficticia de Río Bueno, creada para este ejemplo, que parte con una idea simple: atender como se atiende a un vecino. Preguntamos qué vas a hacer, calculamos contigo y anotamos lo que falta antes de que lo necesites.</p>
+ <p>Trabajamos con maestros, constructores independientes, dueños de parcela y gente que arregla su casa los fines de semana.</p>
+ <div class="cifras"><div><b>6 días</b><span>de atención a la semana</span></div><div><b>6</b><span>categorías de productos</span></div><div><b>0 $</b><span>retiro en tienda</span></div></div>
   </div>
 </div></section>
-
 <section class="inv" id="invierno" aria-labelledby="t-inv"><div class="w">
 <div class="cab rv"><p class="eti" style="color:#ffd7cb">Antes de que llueva</p><h2 id="t-inv">La lista de mayo: prepara la casa para el invierno</h2><p style="color:#c7d3dc">En el sur, el invierno no avisa. Marca lo que ya hiciste y te armamos el pedido con lo que falta. Precios de ejemplo.</p></div>
 <div class="inv-g"><ul class="inv-l rv" id="inv-l">
@@ -378,25 +155,41 @@ footer b{color:#fff}
 <li><label><input type="checkbox" data-p="9900" data-n="Ordenar el patio con luz"><div><b>Ordenar el patio con luz</b><small>Un foco de exterior con sensor para el barro y la oscuridad de las seis · Foco LED con sensor</small></div><span class="pr">$9.900</span></label></li>
 </ul>
 <aside class="inv-res rv" aria-live="polite"><h3>Lo que te falta</h3><div class="inv-barra" aria-hidden="true"><i id="inv-b"></i></div><p id="inv-n" style="font-size:.95rem;color:var(--acero)"></p><div class="inv-tot" id="inv-t">$0</div><small style="color:var(--acero)">en materiales, aproximado</small><a class="btn b1" id="inv-wa" href="#invierno">Pedir lo que falta por WhatsApp</a></aside></div></div></section>
-
+<section class="banda-d19" aria-label="Herramientas colgadas en un tablero de madera, ordenadas por tamaño"><figure><img src="https://images.unsplash.com/photo-1744302570616-a450cd2191e7?w=1600&q=70&auto=format&fit=crop" alt="Herramientas colgadas en un tablero de madera, ordenadas por tamaño" loading="lazy" decoding="async" onerror="this.closest('section').remove()"><figcaption>Cada herramienta tiene su lugar en el mesón: si necesitas una llave o un alicate, te lo pasamos al tiro.</figcaption></figure></section>
 <section class="alt" id="consejo" aria-labelledby="t-fij"><div class="w fij">
   <div class="rv"><p class="eti">El consejo del mesón</p><h2 id="t-fij">¿Qué tornillo va en cada material?</h2><p>La pregunta que más escuchamos al otro lado del mostrador. Toca el material y te decimos qué llevar (y qué no).</p>
   <div class="fij-sel" role="group" aria-label="Material donde vas a fijar"><button type="button" aria-pressed="true" data-m="madera">Madera</button><button type="button" aria-pressed="false" data-m="hormigon">Hormigón o ladrillo</button><button type="button" aria-pressed="false" data-m="zinc">Zinc y planchas</button><button type="button" aria-pressed="false" data-m="yeso">Tabique de yeso-cartón</button></div>
   <div class="fij-res" aria-live="polite" id="fij-res"></div></div>
   <figure class="rv"><img src="https://images.unsplash.com/photo-1602052793312-b99c2a9ee797?w=1200&q=70&auto=format&fit=crop" alt="Martillo de carpintero junto a una herramienta manual sobre una superficie" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></figure>
 </div></section>
-
+<section class="os" id="colgar" aria-labelledby="t-cg"><div class="w">
+  <div class="cab rv"><p class="eti">Antes de taladrar</p><h2 id="t-cg">¿Qué llevar para colgar sin romper la pared?</h2><p>Dinos qué vas a colgar y en qué pared: te decimos broca, tarugo y tornillo.</p></div>
+  <div class="calc">
+ <div class="panel rv">
+ <div class="campo"><label for="cg-o">Qué vas a colgar</label>
+ <select id="cg-o"><option value="cuadro">Un cuadro o espejo liviano (hasta 5 kg)</option><option value="repisa">Una repisa con libros (hasta 15 kg)</option><option value="tv">Un televisor con soporte (hasta 30 kg)</option></select></div>
+ <div class="campo"><label for="cg-p">En qué pared</label>
+ <select id="cg-p"><option value="yeso">Tabique de yeso-cartón</option><option value="hormigon">Hormigón o ladrillo macizo</option><option value="madera">Madera (pie derecho o tabla)</option></select></div>
+ <p class="ayuda" style="color:#cdd8de">¿No sabes qué pared tienes? Golpea con el nudillo: si suena hueco, es tabique.</p>
+ </div>
+ <div class="panel rv" aria-live="polite">
+ <dl class="cg-r" id="cg-r"></dl>
+ <p class="cg-av" id="cg-av"></p>
+ <p class="nota-calc">Guía general. Revisa el peso máximo que indica el fabricante del soporte.</p>
+ </div>
+  </div>
+</div></section>
 <section aria-labelledby="t-op"><div class="w">
   <div class="cab rv"><p class="eti">Opiniones</p><h2 id="t-op">Lo que dirían nuestros clientes</h2></div>
   <div class="ops">
-    <div class="op rv"><blockquote>“Me armaron la lista del cerco completa y alcanzó justo. No tuve que volver a buscar clavos.”</blockquote><cite>Cliente de ejemplo · Río Bueno</cite><span class="rot">Opinión de ejemplo</span></div>
-    <div class="op rv"><blockquote>“Pedí por WhatsApp en la mañana y a la tarde estaba todo embolsado para retirar. Muy ordenados.”</blockquote><cite>Cliente de ejemplo · La Unión</cite><span class="rot">Opinión de ejemplo</span></div>
-    <div class="op rv"><blockquote>“Me aconsejaron un sellador para la humedad del baño y se nota la diferencia después del invierno.”</blockquote><cite>Cliente de ejemplo · Paillaco</cite><span class="rot">Opinión de ejemplo</span></div>
+ <div class="op rv"><blockquote>“Me armaron la lista del cerco completa y alcanzó justo. No tuve que volver a buscar clavos.”</blockquote><cite>Cliente de ejemplo · Río Bueno</cite><span class="rot">Opinión de ejemplo</span></div>
+ <div class="op rv"><blockquote>“Pedí por WhatsApp en la mañana y a la tarde estaba todo embolsado para retirar. Muy ordenados.”</blockquote><cite>Cliente de ejemplo · La Unión</cite><span class="rot">Opinión de ejemplo</span></div>
+ <div class="op rv"><blockquote>“Me aconsejaron un sellador para la humedad del baño y se nota la diferencia después del invierno.”</blockquote><cite>Cliente de ejemplo · Paillaco</cite><span class="rot">Opinión de ejemplo</span></div>
   </div>
 </div></section>
-
 <section class="alt" aria-labelledby="t-faq"><div class="w faq">
   <div class="cab rv"><p class="eti">Preguntas frecuentes</p><h2 id="t-faq">Antes de venir</h2></div>
+  <details><summary>¿Arriendan taladro?</summary><p>Sí, el percutor por día, con un depósito que se devuelve al traerlo. (Dato de ejemplo.)</p></details>
   <details><summary>¿Tienen todo en stock o hay que encargar?</summary><p>Lo de siempre (tornillos, clavos, pintura, cañerías, cables) lo tenemos en bodega. Maderas especiales, cerámicas y herramientas eléctricas grandes se encargan: llegan en 2 a 4 días hábiles y te avisamos por WhatsApp apenas están. (Dato de ejemplo.)</p></details>
   <details><summary>¿Puedo traer la pieza vieja para comparar?</summary><p>Claro, y es lo mejor que puedes hacer. Trae la llave, el empaque o el tornillo que quieres reponer y lo calzamos en el mesón antes de que te lleves nada.</p></details>
   <details><summary>¿Puedo devolver lo que me sobre?</summary><p>Sí, los materiales sin abrir y con boleta se pueden cambiar o devolver dentro de 15 días. Los cortes a medida no tienen devolución.</p></details>
@@ -408,35 +201,32 @@ footer b{color:#fff}
   <details><summary>¿Emiten factura?</summary><p>Sí. Pídela al armar el pedido y anota razón social y RUT; la enviamos al correo el mismo día. (Dato de ejemplo.)</p></details>
   <details><summary>¿Los precios del catálogo son reales?</summary><p>No. Este es un sitio de ejemplo con precios y productos ficticios, creado para mostrar cómo funcionaría el catálogo de una ferretería.</p></details><details><summary>¿Qué medios de pago aceptan?</summary><p>Efectivo, débito, crédito y transferencia. Para despachos rurales, pedimos transferencia antes de salir. (Dato de ejemplo.)</p></details><details><summary>¿Preparan pintura al color que necesito?</summary><p>Sí. Trae una muestra (un trozo de pared o un tarro viejo) y la igualamos en la máquina. Demora unos 20 minutos y, una vez preparada, la pintura no se cambia.</p></details>
 </div></section>
-
 <section class="os" id="visita" aria-labelledby="t-vis"><div class="w ubi">
   <div class="rv">
-    <p class="eti">Visítanos</p>
-    <h2 id="t-vis" style="font-size:clamp(2rem,4vw,2.8rem);font-weight:800;margin:10px 0 0">Horario y ubicación</h2>
-    <table class="hor" id="hor"><caption class="aviso-ok">Horario de atención</caption>
-      <tbody>
-        <tr data-d="1,2,3,4,5"><td>Lunes a viernes</td><td>08:30–13:30 · 15:00–19:00</td></tr>
-        <tr data-d="6"><td>Sábado</td><td>09:00–14:00</td></tr>
-        <tr data-d="0"><td>Domingo y festivos</td><td>Cerrado</td></tr>
-      </tbody></table>
-    <p class="dir"><b>Dirección de ejemplo:</b> Av. Comercio 1480, Río Bueno (dato ficticio).<br><b>WhatsApp de ejemplo:</b> +56 9 0000 0000<br><b>Correo de ejemplo:</b> contacto@ejemplo.invalid</p>
-    <p style="margin-top:22px"><a class="btn b1" href="https://wa.me/?text=Hola%2C%20quiero%20consultar%20por%20unos%20materiales" target="_blank" rel="noopener">Escribir por WhatsApp</a></p>
+ <p class="eti">Visítanos</p>
+ <h2 id="t-vis" style="font-size:clamp(2rem,4vw,2.8rem);font-weight:800;margin:10px 0 0">Horario y ubicación</h2>
+ <table class="hor" id="hor"><caption class="aviso-ok">Horario de atención</caption>
+ <tbody>
+ <tr data-d="1,2,3,4,5"><td>Lunes a viernes</td><td>08:30–13:30 · 15:00–19:00</td></tr>
+ <tr data-d="6"><td>Sábado</td><td>09:00–14:00</td></tr>
+ <tr data-d="0"><td>Domingo y festivos</td><td>Cerrado</td></tr>
+ </tbody></table>
+ <p class="dir"><b>Dirección de ejemplo:</b> Av. Comercio 1480, Río Bueno (dato ficticio).<br><b>WhatsApp de ejemplo:</b> +56 9 0000 0000<br><b>Correo de ejemplo:</b> contacto@ejemplo.invalid</p>
+ <p style="margin-top:22px"><a class="btn b1" href="https://wa.me/?text=Hola%2C%20quiero%20consultar%20por%20unos%20materiales" target="_blank" rel="noopener">Escribir por WhatsApp</a></p>
   </div>
   <svg class="mapa rv" viewBox="0 0 520 360" role="img" aria-label="Mapa esquemático de ejemplo con el río, la plaza y la ubicación de la ferretería">
-    <rect width="520" height="360" fill="#1b4566"/>
-    <path d="M-10 250C100 220 160 290 280 260s180-60 260-20v140H-10z" fill="#2c6a8f"/>
-    <g stroke="#f5f0e4" stroke-opacity=".45" stroke-width="10" fill="none"><path d="M0 120h520M0 200h330M140 0v230M330 0v260"/></g>
-    <rect x="170" y="140" width="130" height="50" fill="#2f6b4f" opacity=".85"/><text x="235" y="170" text-anchor="middle" font-family="DM Mono, monospace" font-size="12" fill="#f5f0e4">plaza</text>
-    <g transform="translate(345 70)"><path d="M0 0c-16 0-26 12-26 26 0 20 26 44 26 44s26-24 26-44c0-14-10-26-26-26z" fill="#c63d22" stroke="#f5f0e4" stroke-width="3"/><circle cy="26" r="9" fill="#f5f0e4"/></g>
-    <text x="345" y="162" text-anchor="middle" font-family="Public Sans, sans-serif" font-weight="700" font-size="14" fill="#f5f0e4">Lleuque</text>
-    <text x="60" y="320" font-family="DM Mono, monospace" font-size="12" fill="#cfe3ef">río</text>
+ <rect width="520" height="360" fill="#1b4566"/>
+ <path d="M-10 250C100 220 160 290 280 260s180-60 260-20v140H-10z" fill="#2c6a8f"/>
+ <g stroke="#f5f0e4" stroke-opacity=".45" stroke-width="10" fill="none"><path d="M0 120h520M0 200h330M140 0v230M330 0v260"/></g>
+ <rect x="170" y="140" width="130" height="50" fill="#2f6b4f" opacity=".85"/><text x="235" y="170" text-anchor="middle" font-family="DM Mono, monospace" font-size="12" fill="#f5f0e4">plaza</text>
+ <g transform="translate(345 70)"><path d="M0 0c-16 0-26 12-26 26 0 20 26 44 26 44s26-24 26-44c0-14-10-26-26-26z" fill="#c63d22" stroke="#f5f0e4" stroke-width="3"/><circle cy="26" r="9" fill="#f5f0e4"/></g>
+ <text x="345" y="162" text-anchor="middle" font-family="Public Sans, sans-serif" font-weight="700" font-size="14" fill="#f5f0e4">Lleuque</text>
+ <text x="60" y="320" font-family="DM Mono, monospace" font-size="12" fill="#cfe3ef">río</text>
   </svg>
 </div></section>
 <section class="foto-band" aria-label="Galería de imágenes"><div class="fb"><figure><img src="https://images.unsplash.com/photo-1631856956771-bd96b2bd71f6?w=900&q=70&auto=format&fit=crop" alt="Estantes de local lleno de productos ordenados por sección" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></figure><figure><img src="https://images.unsplash.com/photo-1670940094923-6f75e4dc5c3a?w=900&q=70&auto=format&fit=crop" alt="Tarro de pintura azul con una brocha" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></figure><figure><img src="https://images.unsplash.com/photo-1702195789139-4897ff9b0083?w=900&q=70&auto=format&fit=crop" alt="Pila de tablas de madera" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></figure></div></section>
 </main>
-
 <footer><div class="w"><div><b>Ferretería Lleuque</b><br>Materiales y herramientas · Río Bueno, Región de Los Ríos</div><div>Sitio de ejemplo creado por Werex Studio.<br>Negocio, precios y contactos ficticios. Ilustraciones propias.</div></div></footer>
-
 <script>(function(){var D={madera:["Madera con madera","Tornillo autoperforante para madera, cabeza plana: 4×50 mm para armar, 5×80 mm para estructura.",["Haz un guía con broca delgada cerca de los bordes para que no se abra la veta.","En exterior, elige galvanizado o inoxidable: el sur es húmedo."]],hormigon:["Hormigón o ladrillo","Tarugo plástico con tornillo, o anclaje de expansión si va a cargar peso.",["Necesitas taladro percutor y broca de widia del diámetro del tarugo.","Para estantes pesados, mejor anclaje metálico que tarugo plástico."]],zinc:["Zinc y planchas de techo","Tornillo punta broca con golilla de neopreno, para que no entre agua por el hoyo.",["Se atornilla en la cresta de la onda, no en el valle.","No aprietes hasta aplastar la golilla: debe quedar firme, no hundida."]],yeso:["Tabique de yeso-cartón","Tornillo punta fina para yeso-cartón si hay perfil metálico; tarugo de mariposa si no hay nada detrás.",["Busca el pie derecho con un imán o golpeando suave: suena más sordo donde hay estructura.","Un cuadro liviano aguanta una mariposa; un televisor, no."]]};var b=document.querySelectorAll('.fij-sel button'),r=document.getElementById('fij-res');function show(k){var d=D[k];r.innerHTML='<h3>'+d[0]+'</h3><p>'+d[1]+'</p><ul>'+d[2].map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul>';b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.m===k)})}b.forEach(function(x){x.addEventListener('click',function(){show(x.dataset.m)})});show('madera')})();</script>
 <script>
 (function(){
@@ -454,6 +244,15 @@ function pinta(){
 cs.forEach(function(c){c.addEventListener('change',pinta);});pinta();
 })();
 </script>
+<script>(function(){
+var T={
+cuadro:{yeso:["Broca de 6 mm","Tarugo plástico de 6 mm y tornillo 4,5 × 40","Un tornillo con tarugo aguanta más que un clavo."],hormigon:["Broca de muro de 6 mm, con taladro percutor","Tarugo plástico de 6 mm y tornillo 4,5 × 40","Marca la altura y usa nivel antes de taladrar."],madera:["Broca de 2,5 mm para pilotear","Tornillo cabeza redonda 3,5 × 30, sin tarugo","Pilotear evita que la madera se raje."]},
+repisa:{yeso:["Broca de 8 mm","Tarugo metálico de expansión (mariposa) con tornillo 4,5 × 50, en tres puntos","Si puedes, atornilla al menos un punto en un pie derecho: el yeso solo no aguanta libros por años."],hormigon:["Broca de muro de 8 mm, con taladro percutor","Tarugo plástico de 8 mm y tornillo 5 × 50, uno cada 40 cm","En ladrillo hueco desactiva el percutor o se rompe. Usa un tarugo largo."],madera:["Broca de 3 mm para pilotear","Tornillo 5 × 50, uno cada 40 cm","Fija al pie derecho, no solo a la tabla de revestimiento."]},
+tv:{yeso:["Broca de 3 mm para pilotear en el montante","Tirafondo 6 × 60 directo al pie derecho","En un tabique sin montante no recomendamos colgar un televisor. Búscalo con detector o golpeando."],hormigon:["Broca de muro de 10 mm, con taladro percutor","Tarugo de anclaje metálico de 10 mm con tornillo 8 × 60, en los cuatro puntos del soporte","Revisa que no pasen cañerías ni cables."],madera:["Broca de 4 mm para pilotear","Tirafondo 6 × 70 en pie derecho o viga, en los cuatro puntos del soporte","No lo fijes solo al revestimiento."]}};
+var o=document.getElementById('cg-o'),p=document.getElementById('cg-p'),r=document.getElementById('cg-r'),av=document.getElementById('cg-av');
+function item(t,v){var d=document.createElement('div'),a=document.createElement('dt'),b=document.createElement('dd');a.textContent=t;b.textContent=v;d.appendChild(a);d.appendChild(b);r.appendChild(d);}
+function pinta(){var x=T[o.value][p.value];r.innerHTML='';item('Broca',x[0]);item('Fijación',x[1]);av.textContent='Ojo: '+x[2];}
+o.addEventListener('change',pinta);p.addEventListener('change',pinta);pinta();})();</script>
 <div class="aviso-demo" role="note" style="position:fixed;left:12px;bottom:12px;z-index:9999;max-width:calc(100% - 96px);background:rgba(17,17,17,.88);color:#fff;font:500 12px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;padding:8px 12px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.25)">Propuesta de diseño de ejemplo; datos ficticios · <a href="../" style="color:#ffd27a;text-decoration:underline">← Portafolio</a></div>
 <script>
 (function(){
@@ -494,7 +293,6 @@ var P=[
 ];
 var byId={};P.forEach(function(x){byId[x.id]=x});
 var cart={};
-/* ---- horario (hora de Chile) ---- */
 function ahoraChile(){
  var f=new Intl.DateTimeFormat('es-CL',{timeZone:'America/Santiago',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
  var o={};f.forEach(function(x){o[x.type]=x.value});
@@ -516,7 +314,6 @@ function estado(){
  document.querySelectorAll('#hor tr').forEach(function(tr){tr.classList.toggle('hoy',tr.dataset.d.split(',').indexOf(String(a.d))>-1)});
 }
 estado();setInterval(estado,60000);
-/* ---- calculadora ---- */
 var PROY={
  cerco:{t:'cerco',lab:'Largo del cerco (metros)',ayuda:'Cerco de 1,2 m de alto con tablas horizontales.',min:2,max:60,def:12,
   f:function(L){var postes=Math.ceil(L/2)+1;return [['poste',postes,'Uno cada 2 m, más el de cierre'],['tabla',Math.ceil(L*2.5),'8 hileras de tabla'],['clavo3',Math.ceil(L*.15),'Para fijar las tablas'],['preserv',Math.ceil(L/12),'Protege de la humedad'],['cemento',Math.ceil(postes/3),'Para afirmar los postes']]}},
@@ -555,7 +352,6 @@ $('#add-todo').addEventListener('click',function(){
  $('#add-msg').textContent='Agregado: '+lastRows.length+' productos a tu pedido.';
  setTimeout(function(){$('#add-msg').textContent=''},4000);
 });
-/* ---- catálogo ---- */
 var filtro='todo';
 function chips(){
  var h='<button type="button" class="chip" data-c="todo" aria-pressed="true">Todo</button>';
@@ -571,7 +367,6 @@ function renderProds(){
 }
 $('#q').addEventListener('input',renderProds);
 $('#prods').addEventListener('click',function(e){var b=e.target.closest('[data-add]');if(!b)return;cart[b.dataset.add]=(cart[b.dataset.add]||0)+1;renderPed()});
-/* ---- pedido ---- */
 function renderPed(){
  var ids=Object.keys(cart).filter(function(k){return cart[k]>0}),sub=0,n=0;
  $('#ped-l').innerHTML=ids.length?ids.map(function(k){var p=byId[k],q=cart[k];sub+=p.p*q;n+=q;
@@ -593,7 +388,6 @@ $('#ped-l').addEventListener('click',function(e){var b=e.target.closest('button'
  if(b.dataset.x)cart[b.dataset.x]=0;
  renderPed()});
 $('#ent').addEventListener('change',renderPed);$('#nom').addEventListener('input',renderPed);
-/* ---- menú y animaciones ---- */
 $('#burger').addEventListener('click',function(){var m=$('#menu'),o=m.classList.toggle('abierto');this.setAttribute('aria-expanded',o)});
 $('#menu').addEventListener('click',function(e){if(e.target.closest('a')){this.classList.remove('abierto');$('#burger').setAttribute('aria-expanded','false')}});
 chips();renderProds();renderPed();cfg();
