@@ -1,5 +1,35 @@
 # Registro de cambios
 
+## 2026-12-25 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #86 (`claude/mejora-2026-12-24`), que contiene #78 a #85. Fusionando esta se incorpora todo lo anterior.
+
+### Referencias de competencia
+- Directorio de clases de yoga en Valdivia (2x3.cl) y precios de referencia: listas de profesores sin horarios ni sala claros. Refuerza que la demo de yoga muestre qué se practica y cuánto dura, y que ofrezca algo útil antes de pedir una reserva.
+- Sitios de contabilidad para pymes en Chile (Lofwork, Contable.app, NSS): promesas de «todo incluido» y cifras de clientes. Idea aplicada con otro enfoque: una calculadora concreta (boleta de honorarios) en vez de eslóganes. La tasa de retención 2026 (15,25 %) se contrastó con prensa y SII. No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy (ya tiene barra de avance, color a elección, menú con sección activa y versión A4). Se mantiene pendiente un rediseño más atrevido.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a navidad, yoga, contable y ferretería, y sus tarjetas mencionan la novedad. Sin rediseño mayor: carrusel, filtros, demo en vivo y cinta siguen igual. 68 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `navidad/` (Estrella Austral): «Y el 26, ¿cómo lo guardo?», guía con pasos marcables y barra de avance para guardar árbol, luces, adornos frágiles y coronas; ofrece agendar el desarme; pregunta nueva.
+- `yoga/` (Aire Sur): «Tres pausas de escritorio» (cuello, espalda baja, muñecas) con duración de cada una y aviso de cuidado; pregunta nueva sobre molestias de espalda.
+- `contable/` (Lenga): calculadora de boleta de honorarios con retención 2026 de 15,25 % (en ambos sentidos: bruto a líquido y líquido a bruto); pregunta nueva.
+- `ferreteria/` (Lleuque): «¿Qué llevar para colgar sin romper la pared?», broca, tarugo y tornillo según objeto y tipo de pared; pregunta nueva sobre arriendo de taladro. Para mantenerla bajo 60 KB se quitaron comentarios y sangrías del HTML.
+- En navidad también se quitaron comentarios CSS y el comentario de Analytics (la guía para WordPress se conserva).
+- No regeneré capturas ni agregué fotos nuevas.
+
+### Validación
+Portafolio, currículum y las cuatro demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin desplazamiento horizontal, anclas válidas, una sola etiqueta `<main>` y aviso en las demos. Probé cada función nueva y vi capturas. Las páginas no tocadas no cambiaron.
+
+### Sugerencias para René
+- Fechas de retiro, precios y datos de las demos son de ejemplo. La tasa de retención sube a 16 % en 2027: hay que actualizar la calculadora de Lenga en enero de 2027.
+- Pendiente: rediseño más atrevido del currículum y del portafolio; teléfono o LinkedIn y logros medibles para el currículum.
+- Hay varias solicitudes abiertas (#78 a #86 y esta). Basta con revisar y fusionar esta, y cerrar las otras.
+
 ## 2026-12-24 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #85 (`claude/mejora-2026-12-23`), que contiene #78 a #84. Fusionando esta se incorpora todo lo anterior.

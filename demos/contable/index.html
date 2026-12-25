@@ -221,6 +221,24 @@ fieldset{border:0}
 @media(max-width:700px){.mesa figure{grid-template-columns:1fr}}
 
 </style>
+<style>
+.hn{background:var(--blanco);padding:84px 0}
+.hn-g{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.hn-f,.hn-r{background:var(--papel);border:1px solid var(--linea);border-radius:14px;padding:26px}
+.hn-f fieldset{border:0;margin:0 0 18px;padding:0}
+.hn-f legend,.hn-f label{font-weight:700;font-size:.92rem;display:block;margin-bottom:8px}
+.hn-o{display:flex;gap:10px;flex-wrap:wrap}
+.hn-o label{display:flex;gap:8px;align-items:center;font-weight:600;border:2px solid var(--linea);border-radius:10px;padding:10px 14px;margin:0;cursor:pointer;background:#fff}
+.hn-o input{accent-color:var(--vino)}
+.hn-o label:has(input:checked){border-color:var(--vino);background:#f7ecef}
+.hn-f input[type=number]{width:100%;min-height:52px;font:600 1.15rem 'Schibsted Grotesk',sans-serif;border:2px solid var(--linea);border-radius:10px;padding:0 14px;background:#fff;color:var(--tinta)}
+.hn-r dl{margin:0;display:grid;gap:0}
+.hn-r dl>div{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--linea)}
+.hn-r dt{color:var(--suave)}.hn-r dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}
+.hn-r dl>div.tot{border-bottom:0;font-size:1.25rem}.hn-r .tot dt{color:var(--vino);font-weight:700}.hn-r .tot dd{color:var(--vino)}
+.hn-r p{margin:16px 0 0;color:var(--suave);font-size:.93rem}
+@media(max-width:820px){.hn-g{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -325,6 +343,21 @@ fieldset{border:0}
   <p class="cal-a"><button type="button" class="btn ics" id="ics">Agregar el aviso mensual a mi calendario</button> <span>Descarga un recordatorio para el día 10, con dos días de margen.</span></p>
 </div></section>
 
+<section class="hn" id="honorarios" aria-labelledby="t-hn"><div class="w">
+  <div class="cab rv"><p class="eti">Para independientes</p><h2 id="t-hn">Boleta de honorarios: ¿cuánto te queda en la mano?</h2><p>Quien te paga con boleta retiene una parte para el SII. Pon el monto y mira cuánto te llega y cuánto se retiene. En 2026 la retención es de 15,25 %.</p></div>
+  <div class="hn-g">
+    <form class="hn-f rv" id="hn-f" onsubmit="return false">
+      <fieldset><legend>¿Qué sabes?</legend><div class="hn-o"><label><input type="radio" name="hn-m" value="bruto" checked> El monto de la boleta</label><label><input type="radio" name="hn-m" value="liquido"> Lo que quiero recibir</label></div></fieldset>
+      <label for="hn-v" id="hn-l">Monto bruto de la boleta (en pesos)</label>
+      <input id="hn-v" type="number" inputmode="numeric" min="0" step="1000" value="500000">
+    </form>
+    <div class="hn-r rv" aria-live="polite">
+      <dl><div><dt>Monto bruto de la boleta</dt><dd id="hn-b">$0</dd></div><div><dt>Retención del 15,25 %</dt><dd id="hn-t">$0</dd></div><div class="tot"><dt>Te llega</dt><dd id="hn-n">$0</dd></div></dl>
+      <p>La retención es un anticipo de tu impuesto anual. En la declaración de renta de abril se ajusta: si retuvieron de más, te devuelven; si fue poco, pagas la diferencia. La tasa sube a 16 % en 2027; confírmala siempre en sii.cl. Cálculo referencial.</p>
+      <p style="margin-top:12px"><a class="btn b1" href="#reunion">Revisar mi caso con una contadora</a></p>
+    </div>
+  </div>
+</div></section>
 <section class="mesa" aria-label="Así trabajamos"><div class="w"><figure><img src="https://images.unsplash.com/photo-1642043175009-5997b3a078d8?w=1400&q=70&auto=format&fit=crop" alt="Calculadora sobre una pila de documentos" loading="lazy" decoding="async" onerror="this.parentNode.remove()"><figcaption>La caja de zapatos con boletas también sirve. La traes, la ordenamos y te devolvemos una carpeta por mes.</figcaption></figure></div></section>
 
 <section class="traer" id="traer" aria-labelledby="t-tr"><div class="w">
@@ -397,6 +430,7 @@ fieldset{border:0}
 
 <section class="faqc hue" id="preguntas" aria-labelledby="t-fq"><div class="w">
   <div class="cab rv"><p class="eti">Preguntas frecuentes</p><h2 id="t-fq">Lo que nos preguntan antes de contratar</h2></div>
+  <details><summary>Trabajo con boletas de honorarios, ¿igual necesito contador?</summary><p>No es obligatorio, pero ayuda en abril: revisamos que las retenciones calcen con tu declaración de renta y vemos si te conviene declarar gastos reales o la opción de gastos presuntos. Una consulta puntual se cotiza aparte.</p></details>
   <details><summary>¿Puedo cambiarme de contador a mitad de año?</summary><p>Sí. Pedimos los libros y declaraciones que tengas hasta la fecha y revisamos que todo esté al día antes de seguir. El cambio se informa en el SII; nosotros te guiamos.</p></details>
   <details><summary>¿Qué pasa si me atraso con una declaración de IVA?</summary><p>El SII cobra reajustes, intereses y multas. Por eso te avisamos con una semana de anticipación y, si ya vencía, regularizamos lo antes posible para que la multa sea la menor.</p></details>
   <details><summary>¿Necesito ir a la oficina?</summary><p>No es obligatorio. Trabajamos con documentos digitales y reuniones por videollamada; si te acomoda venir, nos encuentras en Valdivia con hora agendada.</p></details>
@@ -444,6 +478,14 @@ var t=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Lenga ejemplo//ES','BEGIN:VEVE
 var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/calendar'}));a.download='aviso-mensual.ics';document.body.appendChild(a);a.click();a.remove();};
 })();
 </script>
+<script>(function(){
+var T=0.1525,f=document.getElementById('hn-f'),v=document.getElementById('hn-v'),l=document.getElementById('hn-l'),B=document.getElementById('hn-b'),R=document.getElementById('hn-t'),N=document.getElementById('hn-n');
+function m(x){return '$'+Math.round(x).toLocaleString('es-CL');}
+function calc(){var modo=f.querySelector('input[name=hn-m]:checked').value,x=Math.max(0,parseFloat(v.value)||0),b,r;
+if(modo==='bruto'){b=Math.round(x);r=Math.round(b*T);}else{b=Math.ceil(x/(1-T));while(b>1&&(b-1)-Math.round((b-1)*T)>=x)b--;r=Math.round(b*T);}
+B.textContent=m(b);R.textContent='− '+m(r);N.textContent=m(b-r);}
+f.addEventListener('change',function(e){if(e.target.name==='hn-m'){l.textContent=e.target.value==='bruto'?'Monto bruto de la boleta (en pesos)':'Monto líquido que quieres recibir (en pesos)';}calc();});
+v.addEventListener('input',calc);calc();})();</script>
 <div class="aviso-demo" role="note" style="position:fixed;left:12px;bottom:12px;z-index:9999;max-width:calc(100% - 96px);background:rgba(17,17,17,.88);color:#fff;font:500 12px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;padding:8px 12px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.25)">Propuesta de diseño de ejemplo; datos ficticios · <a href="../" style="color:#ffd27a;text-decoration:underline">← Portafolio</a></div>
 <script>
 (function(){

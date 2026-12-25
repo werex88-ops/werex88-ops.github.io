@@ -346,3 +346,6 @@ Se muestran como imagen de fondo de la portada y en una franja de galería; si u
 ## 23-12-2026 (enlazadas directo; licencia Unsplash gratuita, identificador copiado de la página de la foto; la imagen en sí no se pudo ver desde este entorno)
 - `panaderia` sección «Pan de pascua para el 24» (tajadas de pan crujiente sobre tabla de madera, Viktor Solomonik) — https://images.unsplash.com/photo-1772864463642-42c789ab5dbd · https://unsplash.com/photos/slices-of-crusty-bread-on-a-wooden-board-bN3eRUGnO6k
 - `cafeteria` banda antes de «Origen» (granos girando en un tostador, Zoshua Colah) — https://images.unsplash.com/photo-1741994042855-48baa6a524b6 · https://unsplash.com/photos/coffee-beans-being-roasted-in-a-commercial-roaster-GWPLtRdsaHo
+
+## 2026-12-25
+Sin fotos nuevas hoy: las demos navidad, yoga, contable y ferreteria conservan las ya registradas arriba (`images.unsplash.com` no es accesible desde el entorno).
