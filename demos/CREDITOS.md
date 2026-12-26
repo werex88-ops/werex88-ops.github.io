@@ -349,3 +349,6 @@ Se muestran como imagen de fondo de la portada y en una franja de galería; si u
 
 ## 2026-12-25
 Sin fotos nuevas hoy: las demos navidad, yoga, contable y ferreteria conservan las ya registradas arriba (`images.unsplash.com` no es accesible desde el entorno).
+
+## 26-12-2026
+Sin fotos nuevas hoy; las mejoras fueron de contenido e interacción.

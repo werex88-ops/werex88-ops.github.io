@@ -1,5 +1,34 @@
 # Registro de cambios
 
+## 2026-12-26 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #87 (`claude/mejora-2026-12-25`), que contiene #78 a #86. Fusionando esta se incorpora todo lo anterior.
+
+### Referencias de competencia
+- Nota de Meteored sobre turismo cervecero en Chile (Kunstmann, Kross, D'Olbek, Austral y otras): duración, precio, días y forma de reservar a la vista, tono cercano. Idea aplicada: la calculadora de Hualle ofrece algo útil antes de pedir, con tono de mostrador.
+- Búsqueda de cabañas en Lago Ranco y Futrono (Airbnb, Yapo): fichas con tarifas pero sin dar los costos extra (leña, tinaja). Idea aplicada en Cabañas: decir cuánto cuesta realmente la leña. No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy. Sigue pendiente el rediseño más atrevido.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a cervecería, taller, centro cultural y cabañas, y sus tarjetas mencionan la novedad. Sin rediseño mayor hoy.
+
+### Demos tocadas (4)
+- `cerveceria/` (Hualle): «¿Cuántas latas llevo?», calculadora para juntas: personas que toman y horas dan latas, cajas de 12 y, si son muchas, sugiere barril de 30 litros; botón con el pedido por WhatsApp.
+- `taller/` (Newen): «Revisión de 6 puntos para salir de vacaciones», lista marcable con barra de avance y botón para pedir revisión pre-viaje.
+- `centro-cultural/` (Ribera): «Talleres de enero», tres grupos por edad (6 a 8, 9 a 12 y 13 a 16 años) con horario, valor y cupos de ejemplo; se quitó «2026» del ciclo de música, que ya quedaba viejo.
+- `cabanas/`: «¿Cuánta leña voy a necesitar?», calculadora por época, noches y tinaja, coherente con el saco extra de $6.000 de las preguntas.
+- No regeneré capturas ni agregué fotos nuevas (`images.unsplash.com` no es accesible desde el entorno).
+
+### Validación
+Ver el resumen de la solicitud de cambios: páginas renderizadas a 320, 390 y 1440 px con recursos externos bloqueados.
+
+### Sugerencias para René
+- Horarios, precios, cupos y fechas de los talleres son inventados para la demo.
+- Pendiente: rediseño más atrevido del portafolio y del currículum; teléfono o LinkedIn y logros medibles para el currículum.
+- Hay varias solicitudes abiertas (#78 a #87 y esta). Basta con revisar y fusionar esta, y cerrar las otras.
+
 ## 2026-12-25 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #86 (`claude/mejora-2026-12-24`), que contiene #78 a #85. Fusionando esta se incorpora todo lo anterior.
