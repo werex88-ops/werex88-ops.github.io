@@ -203,6 +203,17 @@
   .come b{display:block;font-weight:500;margin-bottom:3px;color:var(--papel)}
   .come small{color:var(--gris);font-size:15px;line-height:1.55}
   @media(max-width:860px){.come{padding:80px 0 20px}.come-g{grid-template-columns:1fr;gap:30px}}
+  .piz{padding:80px 0;border-top:1px solid var(--linea)}
+  .piz h2{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(34px,4.6vw,56px);line-height:1.05;margin:14px 0 12px}
+  .piz h2 em{color:var(--oro)}
+  .piz .l{max-width:56ch;color:#c9c2b6}
+  .piz-e{display:inline-flex;align-items:center;gap:10px;margin:22px 0;padding:10px 18px;border:1px solid var(--oro);border-radius:999px;font-size:14px;color:var(--papel)}
+  .piz-e i{width:9px;height:9px;border-radius:50%;background:var(--oro)}
+  .piz table{width:100%;border-collapse:collapse;font-size:15px}
+  .piz th{text-align:left;font-weight:500;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--oro);padding:10px 12px;border-bottom:1px solid var(--linea)}
+  .piz td{padding:14px 12px;border-bottom:1px solid var(--linea);color:#e3dccf;vertical-align:top}
+  .piz td:first-child{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--papel)}
+  @media (max-width:640px){.piz thead{display:none}.piz tr{display:block;padding:12px 0;border-bottom:1px solid var(--linea)}.piz td{display:block;border:0;padding:3px 0}}
 </style>
 </head>
 <body>
@@ -317,6 +328,16 @@
   </div>
 </section>
 
+<section class="piz" id="pizarra" aria-labelledby="t-piz">
+  <div class="contenedor">
+    <div class="eyebrow">入荷 · Pizarra</div>
+    <h2 id="t-piz" class="rv">Qué llegó <em>esta semana</em></h2>
+    <p class="l rv">El pescado llega dos veces por semana. Por eso un martes y un viernes no se comen igual: la barra cambia con lo que descargaron en la caleta.</p>
+    <p class="piz-e" role="status"><i aria-hidden="true"></i><span id="piz-e"></span></p>
+    <table><caption class="sr-only" style="position:absolute;left:-9999px">Pescados de la semana</caption><thead><tr><th scope="col">Producto</th><th scope="col">De dónde viene</th><th scope="col">Llega</th><th scope="col">Lo servimos como</th></tr></thead><tbody><tr><td>Salmón del sur</td><td>Centros de cultivo de Chiloé</td><td>Martes y viernes</td><td>Nigiri, sashimi y rolls</td></tr><tr><td>Reineta</td><td>Caleta de Corral</td><td>Viernes</td><td>Sashimi y aburi</td></tr><tr><td>Merluza austral</td><td>Caleta de Niebla</td><td>Martes</td><td>Tempura y nigiri curado</td></tr><tr><td>Atún</td><td>Compra mayorista, congelado a bordo</td><td>Todo el mes</td><td>Spicy tuna y aburi</td></tr><tr><td>Pulpo</td><td>Caleta de Corral</td><td>Viernes</td><td>Nigiri hervido en la casa</td></tr></tbody></table>
+    <p style="margin-top:18px;font-size:13px;color:var(--gris)">Origen y días de ejemplo, ficticios. Si algo no llegó, sale de la carta ese día.</p>
+  </div>
+</section>
 <section id="chef" style="padding:0">
   <div class="chef">
     <figure><img src="img/chef.jpg" alt="Chef emplatando con pinzas bajo lámparas de cobre" loading="lazy"></figure>
@@ -330,6 +351,7 @@
   </div>
 </section>
 
+<section class="bandas" aria-label="Tabla de sushi sobre madera"><div class="contenedor"><figure class="rv"><img src="https://images.unsplash.com/photo-1563612116625-3012372fccce?w=1600&q=70&auto=format&fit=crop" alt="Tabla de madera con piezas de sushi variadas" loading="lazy" onerror="this.parentNode.remove()"><figcaption>La tabla para compartir sale de la barra en el mismo orden en que conviene comerla: primero lo suave, al final lo intenso.</figcaption></figure></div></section>
 <section class="pide" id="pide">
   <div class="contenedor pide-g">
     <div class="rv">
@@ -463,6 +485,10 @@
       c.onclick=function(){on[x]=!on[x];c.setAttribute('aria-pressed',on[x]);c.style.background=on[x]?'var(--oro)':'transparent';c.style.color=on[x]?'#111':'var(--papel)';pinta()};b.appendChild(c)});
     pinta();
   })();
+
+(function(){var e=document.getElementById('piz-e');if(!e)return;var d=new Date().getDay();
+var t=(d===2||d===5)?'Hoy llegó pescado fresco: pregunta por el sashimi del día.':(d===1||d===0||d===6&&0)?'El próximo pescado llega el martes.':(d===3||d===4)?'El próximo pescado llega el viernes.':'El próximo pescado llega el martes.';
+if(d===6)t='El próximo pescado llega el martes; el sábado servimos lo del viernes.';e.textContent=t})();
 </script>
 
 <div class="aviso-demo" role="note" style="position:fixed;left:12px;bottom:12px;z-index:9999;max-width:calc(100% - 96px);background:rgba(17,17,17,.88);color:#fff;font:500 12px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;padding:8px 12px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.25)">Propuesta de diseño de ejemplo; datos ficticios · <a href="../" style="color:#ffd27a;text-decoration:underline">← Portafolio</a></div>

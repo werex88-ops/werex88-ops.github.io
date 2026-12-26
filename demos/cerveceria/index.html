@@ -241,6 +241,8 @@ footer .legal{grid-column:1/-1;font-size:13px;border-top:1px solid var(--linea);
 .mar .res b{display:block;font-size:1.15rem;margin-bottom:4px}
 @media(max-width:800px){.mar{grid-template-columns:1fr}.mar .foto{min-height:220px}}
 </style>
+<style>.banda-d19{padding:40px 20px 8px}.banda-d19 figure{max-width:1100px;margin:0 auto;border-radius:18px;overflow:hidden;position:relative;background:rgba(127,127,127,.15)}.banda-d19 img{width:100%;height:auto;max-height:440px;object-fit:cover;display:block;transition:transform .9s}.banda-d19 figure:hover img{transform:scale(1.03)}.banda-d19 figcaption{padding:12px 4px 0;font-size:.95rem;opacity:.85}@media(prefers-reduced-motion:reduce){.banda-d19 img{transition:none}}</style>
+<style>.fi{padding:72px 0;background:var(--malta2)}.fi .caja{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;max-width:960px;margin:28px auto 0}.fi label{display:block;font-weight:600;margin:14px 0 6px}.fi output{color:var(--cobre);font-weight:700}.fi input[type=range]{width:100%;accent-color:var(--cobre)}.fi .res2{background:var(--malta);border:1px solid var(--linea);border-radius:12px;padding:24px}.fi .res2 b{display:block;font-family:'Big Shoulders Display',Impact,sans-serif;font-size:clamp(2.4rem,6vw,3.6rem);line-height:1;color:var(--cobre);text-transform:uppercase}.fi .res2 p{margin-top:10px;color:var(--suave-o)}.fi .btn{margin-top:16px}@media(max-width:720px){.fi .caja{grid-template-columns:1fr}}</style>
 </head>
 <body>
 <a class="saltar" href="#cervezas">Saltar al contenido</a>
@@ -350,6 +352,7 @@ footer .legal{grid-column:1/-1;font-size:13px;border-top:1px solid var(--linea);
   </div>
 </section>
 
+<section class="banda-d19" aria-label="Dos vasos de cerveza sobre una mesa de madera"><figure><img src="https://images.unsplash.com/photo-1713474898385-26c268d30a23?w=1600&q=70&auto=format&fit=crop" alt="Dos vasos de cerveza sobre una mesa de madera" loading="lazy" decoding="async" onerror="this.closest('section').remove()"><figcaption>Vasos de 300 cc y mesa larga: así se prueba una carta de seis cervezas sin apuro.</figcaption></figure></section>
 <section id="visita">
   <div class="wrap">
     <div class="cab rv"><span class="rot">Visítanos</span><h2 class="disp">La sala de degustación</h2><p>Mesas largas, cerveza fresca desde el tanque y picoteos para compartir. Se aceptan mascotas en la terraza.</p></div>
@@ -433,6 +436,24 @@ footer .legal{grid-column:1/-1;font-size:13px;border-top:1px solid var(--linea);
   </div>
 </section>
 
+<section class="fi" id="fiesta">
+  <div class="wrap">
+    <div class="cab rv"><span class="rot">Para el 31 y otras juntas</span><h2 class="disp">¿Cuántas latas llevo?</h2><p>Contamos 2 latas por persona la primera hora y 1 por hora después, más un 10 % de colchón. A quien maneja no lo contamos: pon solo a quienes van a tomar.</p></div>
+    <div class="caja rv">
+      <div>
+        <label for="fi-p">Personas que toman: <output id="fi-pv">12</output></label>
+        <input type="range" id="fi-p" min="4" max="60" value="12">
+        <label for="fi-h">Horas de junta: <output id="fi-hv">4</output></label>
+        <input type="range" id="fi-h" min="2" max="8" value="4">
+      </div>
+      <div class="res2" role="status" aria-live="polite">
+        <b id="fi-n">0 latas</b>
+        <p id="fi-t"></p>
+        <a class="btn wsp" id="fi-w" href="#fiesta" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="claro" id="preguntas">
   <div class="wrap">
     <div class="cab rv"><span class="rot">Preguntas del mostrador</span><h2 class="disp">Lo que nos preguntan antes de venir</h2></div>
@@ -586,6 +607,7 @@ footer .legal{grid-column:1/-1;font-size:13px;border-top:1px solid var(--linea);
 })();
 </script>
 
+<script>(function(){var p=document.getElementById('fi-p'),h=document.getElementById('fi-h');if(!p)return;function f(){var np=+p.value,nh=+h.value;document.getElementById('fi-pv').textContent=np;document.getElementById('fi-hv').textContent=nh;var l=Math.ceil(np*(2+(nh-1))*1.1),c=Math.ceil(l/12),t;t=l>=90?'Es harto: conviene un barril de 30 litros (unas 63 latas) más una caja. Escríbenos con anticipación.':c+(c===1?' caja':' cajas')+' de 12 latas de 473 ml, con 15 % de descuento. Las dejamos frías si las retiras ese día.';document.getElementById('fi-n').textContent=l+' latas';document.getElementById('fi-t').textContent=t;document.getElementById('fi-w').href='https://wa.me/56955550142?text='+encodeURIComponent('Hola, somos '+np+' personas por '+nh+' horas. Calculé '+l+' latas. ¿Qué tienen disponible?')}p.oninput=f;h.oninput=f;f()})()</script>
 <div class="aviso-demo" role="note" style="position:fixed;left:12px;bottom:12px;z-index:9999;max-width:calc(100% - 96px);background:rgba(17,17,17,.88);color:#fff;font:500 12px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;padding:8px 12px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.25)">Propuesta de diseño de ejemplo; datos ficticios · <a href="../" style="color:#ffd27a;text-decoration:underline">← Portafolio</a></div>
 </body>
 </html>

@@ -282,7 +282,7 @@ footer .logo{margin-bottom:14px}
 .llegada .aviso-t{display:inline-block;margin-top:16px;padding:6px 14px;border-radius:999px;background:var(--laton);color:var(--noche);font-weight:700;font-size:.85rem}
 @media(max-width:860px){.llegada .cols{grid-template-columns:1fr;gap:26px}}
 </style>
-</head>
+<style>.le{background:var(--niebla);padding:80px 0}.le .g{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;margin-top:28px}.le label,.le legend{display:block;font-weight:700;margin:14px 0 8px}.le fieldset{border:0;padding:0;margin:0}.le .seg{display:flex;flex-wrap:wrap;gap:8px}.le .seg button{padding:10px 18px;border-radius:999px;border:1.5px solid var(--lago);background:#fff;font:600 .95rem "Manrope",sans-serif;color:var(--noche);cursor:pointer}.le .seg button[aria-pressed=true]{background:var(--lago);color:#fff}.le input[type=range]{width:100%;accent-color:var(--lago)}.le .r{background:var(--noche);color:#fff;border-radius:20px;padding:28px}.le .r b{display:block;font-size:clamp(2rem,5vw,3rem);line-height:1.1;color:var(--laton)}.le .r p{margin-top:10px;color:#d4e0de}@media(max-width:760px){.le .g{grid-template-columns:1fr}}</style></head>
 <body>
 
 <header class="top" id="top">
@@ -557,6 +557,9 @@ footer .logo{margin-bottom:14px}
   </div>
 </section>
 
+<style>.banda-d19{padding:40px 20px 8px}.banda-d19 figure{max-width:1100px;margin:0 auto;border-radius:18px;overflow:hidden;position:relative;background:rgba(127,127,127,.15)}.banda-d19 img{width:100%;height:auto;max-height:440px;object-fit:cover;display:block;transition:transform .9s}.banda-d19 figure:hover img{transform:scale(1.03)}.banda-d19 figcaption{padding:12px 4px 0;font-size:.95rem;opacity:.85}@media(prefers-reduced-motion:reduce){.banda-d19 img{transition:none}}</style>
+<section class="le" id="lena" aria-labelledby="t-le"><div class="wrap"><span class="eyebrow">Estufa y tinaja</span><h2 id="t-le" style="font-size:clamp(2.2rem,4.2vw,3.2rem)">¿Cuánta leña voy a necesitar?</h2><p style="max-width:58ch;color:var(--gris);margin-top:14px">Dejamos la leña de la primera noche. Para el resto, depende de la época y de si quieres prender la tinaja. Cada saco extra cuesta $6.000 y lo pagas al salir.</p><div class="g"><div><fieldset><legend>Época del año</legend><div class="seg" id="le-t"><button type="button" data-c="1" aria-pressed="false">Dic. a feb.</button><button type="button" data-c="2" aria-pressed="true">Mar. a may. y sep. a nov.</button><button type="button" data-c="3" aria-pressed="false">Jun. a ago.</button></div></fieldset><label for="le-n">Noches: <output id="le-nv">3</output></label><input type="range" id="le-n" min="1" max="7" value="3"><label><input type="checkbox" id="le-ti"> Quiero prender la tinaja una vez</label></div><div class="r" role="status" aria-live="polite"><b id="le-r">0 sacos</b><p id="le-d"></p></div></div></div></section>
+<section class="banda-d19" aria-label="Estufa a leña dentro de una cabaña de madera"><figure><img src="https://images.unsplash.com/photo-1716908520076-4acd8a09f537?w=1600&q=70&auto=format&fit=crop" alt="Estufa a leña dentro de una cabaña de madera" loading="lazy" decoding="async" onerror="this.closest('section').remove()"><figcaption>La estufa a leña se enciende antes de que llegues: dejamos leña seca para la primera noche.</figcaption></figure></section>
 <section class="ubicacion" id="ubicacion">
   <div class="wrap">
     <div class="rv">
@@ -569,7 +572,7 @@ footer .logo{margin-bottom:14px}
         <div><b>Atención</b><span>Todos los días, 9:00 a 21:00 h</span></div>
       </div>
       <details><summary>¿Se puede llegar en auto de ciudad?</summary><p>Sí. El camino es pavimentado hasta la entrada y los últimos 300 metros son de ripio en buen estado.</p></details>
-      <details><summary>¿Cómo funciona la calefacción?</summary><p>Cada cabaña tiene estufa a leña y un calefactor eléctrico de respaldo. Dejamos leña seca para la primera noche; si necesitas más, un saco extra cuesta $6.000.</p></details>
+      <details><summary>¿Cómo funciona la calefacción?</summary><p>Cada cabaña tiene estufa a leña y un calefactor eléctrico de respaldo. Dejamos leña seca para la primera noche; si necesitas más, un saco extra cuesta $6.000 (calcula cuánta en la sección de leña).</p></details>
       <details><summary>¿Qué incluye el desayuno de campo?</summary><p>Pan amasado, mantequilla, mermelada de la zona, huevos de gallinas del vecino, queso y café. Lo llevamos a la cabaña entre las 8:30 y las 10:00 h.</p></details>
       <details><summary>¿Aceptan mascotas?</summary><p>Aceptamos perros en la cabaña Coigüe, con aviso previo y un cargo de aseo de $10.000.</p></details>
       <details><summary>¿Puedo llegar después de las 15:00 h?</summary><p>Sí, hasta las 22:00 h. Si vas a llegar más tarde, avísanos por WhatsApp para dejarte la tinaja caliente y las llaves en la cabaña.</p></details><details><summary>¿A qué hora hay que dejar la cabaña?</summary><p>A las 12:00 h. Si tu bus o vuelo sale en la tarde, avísanos el día anterior: si no hay otra reserva ese día, te dejamos hasta las 15:00 h sin costo.</p></details><details><summary>¿Hay mínimo de noches?</summary><p>En enero y febrero, dos noches (tres en fines de semana largos). El resto del año puedes venir una sola noche, de domingo a jueves.</p></details>
@@ -727,6 +730,7 @@ footer .logo{margin-bottom:14px}
 })();
 </script>
 
+<script>(function(){var seg=document.getElementById("le-t");if(!seg)return;var n=document.getElementById("le-n"),ti=document.getElementById("le-ti"),c=2;function f(){var N=+n.value,tot=N*c+(ti.checked?2:0),ex=Math.max(0,tot-c);document.getElementById("le-nv").textContent=N;document.getElementById("le-r").textContent=ex===0?"Con la de la primera noche alcanza":ex+(ex===1?" saco extra":" sacos extra");document.getElementById("le-d").textContent="Necesitarás unos "+tot+" sacos en total; "+c+" ya están en la cabaña. "+(ex?"Costo estimado: $"+(ex*6000).toLocaleString("es-CL")+".":"No pagas leña adicional.")}[].forEach.call(seg.children,function(b){b.onclick=function(){c=+b.dataset.c;[].forEach.call(seg.children,function(x){x.setAttribute("aria-pressed",x===b)});f()}});n.oninput=f;ti.onchange=f;f()})()</script>
 <div class="aviso-demo" role="note" style="position:fixed;left:12px;bottom:12px;z-index:9999;max-width:calc(100% - 96px);background:rgba(17,17,17,.88);color:#fff;font:500 12px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;padding:8px 12px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.25)">Propuesta de diseño de ejemplo; datos ficticios · <a href="../" style="color:#ffd27a;text-decoration:underline">← Portafolio</a></div>
 </body>
 </html>
