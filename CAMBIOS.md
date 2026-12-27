@@ -1,5 +1,34 @@
 # Registro de cambios
 
+## 2026-12-27 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #88 (`claude/mejora-2026-12-26`), que contiene #78 a #87. Fusionando esta se incorpora todo lo anterior.
+
+### Referencias de competencia
+- Fichas de gimnasios de Valdivia en Wellhub y ClassPass (Podium, Sportlife, FTHaus, Mindfit): horarios y planes sin estado en vivo. Sin cambios en gimnasio hoy; sirve de idea para la ocupación de sala que ya existe.
+- Listados de sushi en Valdivia en Uber Eats y guías de comidas: ninguno dice cuánto demora un pedido para llevar. Idea aplicada en Kaiyō: calculadora de hora de retiro. No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy. Sigue pendiente el rediseño más atrevido.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a heladería, sushi, cafetería y mascotas, y cada tarjeta menciona la novedad. Sin rediseño mayor. 68 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `heladeria/` (Maqui): «Qué queda hoy en la vitrina», pizarra con 14 sabores (hay, quedan pocos, se acabó) y filtros por cremas, sorbetes y solo los que hay; pregunta nueva sobre apartar un sabor.
+- `sushi/` (Kaiyō): «¿A qué hora lo retiro?», calculadora según piezas, hora del pedido y día (con peak de viernes y sábado, y aviso si la cocina está por cerrar); pregunta nueva.
+- `cafeteria/`: «¿Qué café te toca?», dos preguntas (caliente o frío, qué buscas) y recomendación de la carta con su precio; pregunta nueva para quien no toma café.
+- `mascotas/`: «Cómo estrenar un snack nuevo, en cinco días», pasos marcables con barra de avance; pregunta nueva sobre perros que lo rechazan.
+- No regeneré capturas ni agregué fotos nuevas (`images.unsplash.com` no es accesible desde el entorno).
+
+### Validación
+Portafolio, currículum y las cuatro demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin desplazamiento horizontal, una sola etiqueta `<main>` y aviso en cada demo. Probé cada función nueva y vi capturas. Todas las demos tocadas quedan bajo 60 KB.
+
+### Sugerencias para René
+- Estados de la pizarra, tiempos de preparación, precios y recomendaciones son de ejemplo.
+- Pendiente: rediseño más atrevido del portafolio y del currículum; teléfono o LinkedIn y logros medibles para el currículum.
+- Hay varias solicitudes abiertas (#78 a #88 y esta). Basta con revisar y fusionar esta, y cerrar las otras.
+
 ## 2026-12-26 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #87 (`claude/mejora-2026-12-25`), que contiene #78 a #86. Fusionando esta se incorpora todo lo anterior.
