@@ -1,5 +1,34 @@
 # Registro de cambios
 
+## 2026-12-28 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #89 (`claude/mejora-2026-12-27`), que contiene #78 a #88. Fusionando esta se incorpora todo lo anterior.
+
+### Referencias de competencia
+- Guía de Webflow sobre portafolios de diseño: imágenes grandes primero, contacto sobrio arriba e invitación fuerte al final, movimiento solo si refuerza la identidad. El portafolio ya cumple casi todo; sin cambios de estructura hoy.
+- Listados de carpinteros de Valdivia en 2x3.cl: dan rangos de precio pero ningún plazo de entrega ni experiencia. Idea aplicada en Mañío: «¿Para cuándo la necesitas?», que dice hasta cuándo confirmar. No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy. Pendiente: teléfono o LinkedIn y logros medibles.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a madera, kayak, velas y gimnasio, con la novedad en cada tarjeta. 68 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `madera/` (Mañío): «¿Para cuándo la necesitas?», estimador de plazos en días hábiles (pieza del armador 7 a 10; mesa a medida 2 a 3 semanas, sin feriados) con fecha límite para confirmar.
+- `velas/`: la colección pasa de «otoño» a «verano 2026/27» (la página decía otoño en diciembre); pregunta nueva sobre el calor del verano.
+- `kayak/` (Mawün): pregunta nueva sobre vales de regalo.
+- `gimnasio/` (Forja): pregunta nueva sobre congelar el plan en vacaciones (coherente con «congela tu plan cuando lo necesites»).
+- No regeneré capturas ni agregué fotos (`images.unsplash.com` no es accesible desde el entorno).
+
+### Validación
+Portafolio, currículum y las 23 demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin 404 locales, sin desplazamiento horizontal, una sola etiqueta `<main>` y aviso en cada demo. Probé el estimador de plazos y vi captura. Todas las demos tocadas bajo 60 KB.
+
+### Sugerencias para René
+- Plazos, políticas de congelar y vales son de ejemplo.
+- Pendiente: rediseño más atrevido del currículum; datos reales para él.
+- Hay varias solicitudes abiertas (#78 a #89 y esta). Basta con fusionar esta y cerrar las otras.
+
 ## 2026-12-27 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #88 (`claude/mejora-2026-12-26`), que contiene #78 a #87. Fusionando esta se incorpora todo lo anterior.

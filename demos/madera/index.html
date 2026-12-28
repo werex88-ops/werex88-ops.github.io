@@ -306,6 +306,30 @@ footer b{font-family:'Fraunces',serif;color:var(--papel);font-size:20px}
 <div class="vband" style="max-width:1120px;margin:0 auto 8px;padding:0 24px"><img src="https://images.unsplash.com/photo-1583878594798-c31409c8ab4a?w=1600&q=70&auto=format&fit=crop" alt="Casa de madera entre árboles y cerro, en el sur de Chile" loading="lazy" style="width:100%;height:clamp(180px,32vw,340px);object-fit:cover;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"></div>
 <style>.banda-d19{padding:40px 20px 8px}.banda-d19 figure{max-width:1100px;margin:0 auto;border-radius:18px;overflow:hidden;position:relative;background:rgba(127,127,127,.15)}.banda-d19 img{width:100%;height:auto;max-height:440px;object-fit:cover;display:block;transition:transform .9s}.banda-d19 figure:hover img{transform:scale(1.03)}.banda-d19 figcaption{padding:12px 4px 0;font-size:.95rem;opacity:.85}@media(prefers-reduced-motion:reduce){.banda-d19 img{transition:none}}</style>
 <section class="banda-d19" aria-label="Virutas de madera sobre un mesón de trabajo con herramientas"><figure><img src="https://images.unsplash.com/photo-1772207896656-4210003d65ee?w=1600&q=70&auto=format&fit=crop" alt="Virutas de madera sobre un mesón de trabajo con herramientas" loading="lazy" decoding="async" onerror="this.closest('section').remove()"><figcaption>Virutas en el mesón: cada pieza sale del cepillo antes de pasar al aceite.</figcaption></figure></section>
+<section id="plazos" class="plz"><div class="w">
+  <div class="cab rv"><p class="eti">Plazos</p><h2>¿Para cuándo la necesitas?</h2><p>Elige qué tipo de pieza es y la fecha en que la quieres en casa. Te decimos hasta cuándo confirmar el encargo. Cuenta días hábiles, sin feriados.</p></div>
+  <form class="plz-f rv" id="plz" onsubmit="return false">
+    <label>Tipo de pieza<select id="plz-t"><option value="7,10">Pieza del armador (7 a 10 días hábiles)</option><option value="10,15">Mesa o mueble a medida (2 a 3 semanas)</option></select></label>
+    <label>La necesito para el<input type="date" id="plz-d"></label>
+  </form>
+  <p class="plz-r rv" id="plz-r" role="status" aria-live="polite"></p>
+  <p class="plz-n">Fechas de ejemplo para esta demo. La madera necesita reposar entre el corte y el armado, y ese tiempo no se acorta.</p>
+</div></section>
+<style>.plz{padding:56px 20px;background:var(--crema)}.plz-f{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;max-width:720px}.plz-f label{display:grid;gap:6px;font-weight:600;font-size:.92rem;color:var(--noz)}.plz-f select,.plz-f input{font:inherit;padding:12px;border:1.5px solid var(--linea);border-radius:10px;background:#fff;color:var(--tinta);min-height:46px}.plz-f select:focus,.plz-f input:focus{outline:3px solid var(--cobre-c);outline-offset:1px}.plz-r{margin-top:22px;max-width:720px;padding:18px 20px;border-left:5px solid var(--cobre);background:#fff;border-radius:0 12px 12px 0;font-size:1.05rem;color:var(--tinta)}.plz-r b{color:var(--cobre)}.plz-n{margin-top:12px;font-size:.85rem;color:var(--suave);max-width:720px}</style>
+<script>(function(){var F={"2026-12-25":1,"2027-01-01":1,"2027-04-02":1,"2027-04-03":1,"2027-05-01":1},t=document.getElementById("plz-t"),d=document.getElementById("plz-d"),r=document.getElementById("plz-r");
+function k(x){return x.getFullYear()+"-"+("0"+(x.getMonth()+1)).slice(-2)+"-"+("0"+x.getDate()).slice(-2)}
+function hab(x){var w=x.getDay();return w>0&&w<6&&!F[k(x)]}
+function mv(x,n,s){var y=new Date(x.getFullYear(),x.getMonth(),x.getDate());while(n>0){y.setDate(y.getDate()+s);if(hab(y))n--}return y}
+function f(x){return x.toLocaleDateString("es-CL",{weekday:"long",day:"numeric",month:"long"})}
+var h=new Date();h.setHours(0,0,0,0);d.min=k(h);
+function go(){var q=t.value.split(",").map(Number),a=mv(h,q[0],1),b=mv(h,q[1],1);
+if(!d.value){r.innerHTML="Si confirmas hoy, estaría lista entre el <b>"+f(a)+"</b> y el <b>"+f(b)+"</b>.";return}
+var p=d.value.split("-"),w=new Date(+p[0],p[1]-1,+p[2]);
+if(b<=w){var l=mv(w,q[1],-1);r.innerHTML="Alcanzas. Para tenerla el <b>"+f(w)+"</b>, confirma el encargo a más tardar el <b>"+f(l)+"</b>."}
+else if(a<=w){r.innerHTML="Es justo. Con el plazo corto, estaría lista entre el <b>"+f(a)+"</b> y el <b>"+f(b)+"</b>; escríbenos para ver si calza con tu fecha."}
+else{r.innerHTML="Para esa fecha no alcanzamos: lo más pronto sería entre el <b>"+f(a)+"</b> y el <b>"+f(b)+"</b>."}}
+t.addEventListener("change",go);d.addEventListener("change",go);go()})()</script>
+
 <section id="faq" style="background:#efe3cf"><div class="w faq">
   <div class="cab rv"><p class="eti">Preguntas frecuentes</p><h2>Antes de encargar</h2></div>
   <details><summary>¿Cómo cuido una pieza de madera?</summary><p>Límpiala con un paño húmedo, sin sumergirla. Cada seis meses aplica una capa fina de aceite de linaza; te enviamos las instrucciones con tu pedido.</p></details>
