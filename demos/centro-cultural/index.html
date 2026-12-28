@@ -265,7 +265,7 @@ footer a:hover{color:var(--carmin)}
 .arriendo .nota{color:#cfcfcf;font-size:.88rem;margin-top:14px}
 @media(max-width:860px){.arriendo .cols{grid-template-columns:1fr;gap:28px}.arriendo .foto{min-height:220px}}
 </style>
-</head>
+<style>.tv{background:var(--papel)}.tv .g{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:40px;align-items:start}.tv .ed{display:grid;gap:10px}.tv .ed button{text-align:left;background:#fff;border:1.5px solid var(--linea);padding:16px 18px;font:600 1rem/1.3 "Archivo",sans-serif;cursor:pointer;color:var(--texto)}.tv .ed button small{display:block;font-weight:400;color:var(--gris);margin-top:4px}.tv .ed button[aria-pressed=true]{border-color:var(--carmin);box-shadow:inset 6px 0 0 var(--carmin)}.tv .ficha{background:#fff;border:1.5px solid var(--negro);padding:28px}.tv .ficha h3{font-size:1.7rem;margin-bottom:10px}.tv .ficha dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:16px 0 22px}.tv .ficha dt{font-weight:700;color:var(--gris)}.tv .ficha dd{margin:0}@media(max-width:760px){.tv .g{grid-template-columns:1fr}}</style></head>
 <body>
 
 <div class="servicio">
@@ -326,7 +326,7 @@ footer a:hover{color:var(--carmin)}
     <div class="foto" role="img" aria-label="Orquesta y coro en un escenario" style="background-image:url('https://images.unsplash.com/photo-1763627516727-2ca3e324fa59?w=1600&q=72&auto=format&fit=crop')"></div>
     <div class="panel">
       <span class="rotulo">Temporada de música</span>
-      <h2>Ciclo de <em>música de cámara</em> 2026</h2>
+      <h2>Ciclo de <em>música de cámara</em> de verano</h2>
       <p>Un concierto mensual con ensambles regionales en la sala de artes escénicas. Cupos por orden de llegada.</p>
       <dl><dt>Próxima fecha</dt><dd id="fechas-3">—</dd><dt>Lugar</dt><dd>Sala de artes escénicas</dd><dt>Entrada</dt><dd>$3.000 general · liberada estudiantes</dd></dl>
       <a class="btn" href="#agenda">Ver agenda</a>
@@ -513,6 +513,9 @@ footer a:hover{color:var(--carmin)}
 </section>
 
 <div class="vband" style="max-width:1120px;margin:0 auto 8px;padding:0 24px"><img src="https://images.unsplash.com/photo-1774021794758-f3fd2e866620?w=1600&q=70&auto=format&fit=crop" alt="Sala de exposición vacía, de muros blancos y piso de cemento" loading="lazy" style="width:100%;height:clamp(180px,32vw,340px);object-fit:cover;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"></div>
+<style>.banda-d19{padding:40px 20px 8px}.banda-d19 figure{max-width:1100px;margin:0 auto;border-radius:18px;overflow:hidden;position:relative;background:rgba(127,127,127,.15)}.banda-d19 img{width:100%;height:auto;max-height:440px;object-fit:cover;display:block;transition:transform .9s}.banda-d19 figure:hover img{transform:scale(1.03)}.banda-d19 figcaption{padding:12px 4px 0;font-size:.95rem;opacity:.85}@media(prefers-reduced-motion:reduce){.banda-d19 img{transition:none}}</style>
+<section class="tv" id="talleres" aria-labelledby="t-tv"><div class="wrap"><div class="cab"><div><span class="rotulo">Verano 2027</span><h2 id="t-tv">Talleres de enero para niñas, niños y jóvenes</h2></div><p style="margin:0;color:var(--gris);max-width:44ch">Dos semanas, de lunes a viernes, del 11 al 22 de enero. Elige la edad y mira qué toca.</p></div><div class="g"><div class="ed" id="tv-e" role="group" aria-label="Edad"></div><div class="ficha" id="tv-f" aria-live="polite"></div></div></div></section>
+<section class="banda-d19" aria-label="Manos dando forma a una pieza de greda en un torno"><figure><img src="https://images.unsplash.com/photo-1753164725860-ffcd260b7b32?w=1600&q=70&auto=format&fit=crop" alt="Manos dando forma a una pieza de greda en un torno" loading="lazy" decoding="async" onerror="this.closest('section').remove()"><figcaption>Taller de cerámica: se parte con un torno, greda y mucha paciencia.</figcaption></figure></section>
 <section class="faq" id="preguntas">
   <div class="wrap">
     <div class="cab"><div><span class="rotulo">Antes de venir</span><h2>Preguntas frecuentes</h2></div></div>
@@ -687,6 +690,7 @@ footer a:hover{color:var(--carmin)}
 })();
 </script>
 
+<script>(function(){var T=[{e:"6 a 8 años",n:"Greda y juego",h:"10:00 a 12:00",p:"$28.000",c:"12 cupos",d:"Amasar, pellizcar y armar figuras con greda; la última tarde se llevan a casa su pieza ya cocida. Vienen con ropa que pueda ensuciarse."},{e:"9 a 12 años",n:"Cine con recortes",h:"10:00 a 12:30",p:"$35.000",c:"10 cupos",d:"Armamos un cortometraje de animación cuadro a cuadro con papel, hilo y una cámara fija. Se estrena el último viernes en la sala de artes escénicas."},{e:"13 a 16 años",n:"Fotografía de barrio",h:"15:00 a 17:30",p:"$35.000",c:"10 cupos",d:"Salimos a caminar por la costanera y las calles cercanas con el celular. Aprenden a mirar la luz y a elegir qué fotos sí. Deben traer su teléfono."}];var b=document.getElementById("tv-e"),f=document.getElementById("tv-f");if(!b)return;function m(i){var t=T[i];[].forEach.call(b.children,function(x,j){x.setAttribute("aria-pressed",j===i)});f.innerHTML="<span class='rotulo'>"+t.e+"</span><h3></h3><p></p><dl><dt>Horario</dt><dd>"+t.h+"</dd><dt>Valor</dt><dd>"+t.p+" las dos semanas</dd><dt>Grupo</dt><dd>"+t.c+"</dd></dl><a class='btn' href='mailto:talleres@ejemplo.invalid?subject="+encodeURIComponent("Inscripción taller de verano: "+t.n)+"'>Inscribirme</a>";f.querySelector("h3").textContent=t.n;f.querySelector("p").textContent=t.d}T.forEach(function(t,i){var x=document.createElement("button");x.type="button";x.innerHTML="";x.appendChild(document.createTextNode(t.e));var sm=document.createElement("small");sm.textContent=t.n;x.appendChild(sm);x.onclick=function(){m(i)};b.appendChild(x)});m(0)})()</script>
 <div class="aviso-demo" role="note" style="position:fixed;left:12px;bottom:12px;z-index:9999;max-width:calc(100% - 96px);background:rgba(17,17,17,.88);color:#fff;font:500 12px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;padding:8px 12px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.25)">Propuesta de diseño de ejemplo; datos ficticios · <a href="../" style="color:#ffd27a;text-decoration:underline">← Portafolio</a></div>
 </body>
 </html>

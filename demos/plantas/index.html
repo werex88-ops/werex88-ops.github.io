@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Raíz Verde · Plantas a domicilio</title>
-<meta name="description" content="Plantas de interior sanas, en maceta y con guía de cuidados. Despacho en Santiago en 48 horas.">
+<meta name="description" content="Plantas de interior sanas, en maceta y con guía de cuidados. Vivero en Valdivia con reparto en la ciudad y alrededores.">
 <meta name="theme-color" content="#f3f1ea">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d3a2b'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='38' font-weight='700' fill='%23b6e36b'%3ER%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -233,6 +233,15 @@
   .foto-band figure:hover img{transform:scale(1.04)}
   @media(max-width:640px){.foto-band .fb{grid-template-columns:1fr;gap:12px}.foto-band figure{aspect-ratio:16/10}}
   @media(prefers-reduced-motion:reduce){.foto-band img{transition:none}}
+
+.foto-band .fb{grid-template-columns:repeat(3,1fr)}@media(max-width:640px){.foto-band .fb{grid-template-columns:1fr}}
+.reparto{padding:40px 20px}.rep-c{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center;background:var(--salvia);border-radius:28px;padding:36px}
+.reparto h2{font-size:clamp(30px,4vw,46px);line-height:1.1;font-weight:500}.reparto h2 .serif{font-style:italic;color:var(--musgo)}
+.rep-b{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.rep-b button{border:1px solid var(--bosque);background:transparent;color:var(--bosque);border-radius:99px;padding:9px 16px;min-height:42px}
+.rep-b button[aria-pressed=true]{background:var(--bosque);color:var(--fondo)}
+.rep-r{background:var(--bosque);color:var(--fondo);border-radius:20px;padding:26px}.rep-r b{display:block;font-size:30px;line-height:1.15;color:var(--brote);margin:6px 0}
+@media(max-width:720px){.rep-c{grid-template-columns:1fr;padding:22px}}
+
 </style>
 </head>
 <body>
@@ -253,7 +262,7 @@
 <header class="contenedor hero">
   <div class="hero-texto rv">
     <div>
-      <div class="pill"><i></i>Despacho en 48 h en Santiago</div>
+      <div class="pill"><i></i>Vivero en Valdivia · repartimos martes y viernes</div>
       <h1>Llena tu casa de vida, <span class="serif">sin salir de ella.</span></h1>
       <p>Plantas de interior sanas, en maceta lista y con guía de cuidados personalizada. Las llevamos hasta tu puerta.</p>
       <div class="acciones">
@@ -263,7 +272,7 @@
     </div>
     <div class="confianza">
       <div class="avatares"><span style="background:#cfdcc6">MJ</span><span style="background:#b6e36b">AP</span><span style="background:#e9d8b4">CR</span><span style="background:#f3c9b5">+</span></div>
-      <p><b>+3.200 plantas</b> entregadas felices<br>★★★★★ 4,9 de valoración</p>
+      <p><b>Criadas con frío del sur</b><br>Se adaptan antes de salir del vivero</p>
     </div>
   </div>
   <div class="hero-img rv">
@@ -277,7 +286,7 @@
 </header>
 
 <div class="contenedor beneficios rv">
-  <div class="beneficio"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></div><div><h4>Envío en 48 horas</h4><p>Gratis sobre $25.000</p></div></div>
+  <div class="beneficio"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></div><div><h4>Reparto martes y viernes</h4><p>Gratis sobre $25.000</p></div></div>
   <div class="beneficio"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div><div><h4>Garantía de 30 días</h4><p>Si no prospera, la cambiamos</p></div></div>
   <div class="beneficio"><div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6M9 11h6M9 15h3"/></svg></div><div><h4>Guía de cuidados</h4><p>Recordatorios de riego por QR</p></div></div>
   <div class="beneficio"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20c0-8 6-14 16-16-1 10-7 16-16 16z"/><path d="M4 20l8-8"/></svg></div><div><h4>Caja compostable</h4><p>Cero plástico en el envío</p></div></div>
@@ -375,7 +384,13 @@
 </section>
 
 <section aria-label="Planta con luz de ventana" style="padding:0 20px 40px"><figure style="max-width:1100px;margin:0 auto"><img src="https://images.unsplash.com/photo-1751741910904-4226daa332db?w=1600&q=70&auto=format&fit=crop" alt="Planta en maceta iluminada por el sol de una ventana" loading="lazy" onerror="this.parentNode.remove()" style="width:100%;height:auto;max-height:440px;object-fit:cover;border-radius:18px;display:block"><figcaption style="margin-top:10px;font-size:.92rem;opacity:.8">La luz de la ventana decide más que el riego. Mírala antes de elegir.</figcaption></figure></section>
-<section class="foto-band" aria-label="Invernadero"><div class="fb"><figure><img src="https://images.unsplash.com/photo-1772907952251-09e722aafa6a?w=900&q=70&auto=format&fit=crop" alt="Invernadero lleno de plantas verdes y flores" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></figure><figure><img src="https://images.unsplash.com/photo-1772907952266-3a7981f3f234?w=900&q=70&auto=format&fit=crop" alt="Pasillo de un invernadero con plantas frondosas" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></figure></div></section>
+<section class="reparto" id="reparto" aria-labelledby="t-rep"><div class="rep-c">
+  <div><h2 id="t-rep">¿Cuándo <span class="serif">te llega?</span></h2><p>Elige tu comuna. Te decimos qué día pasa la camioneta y cuánto cuesta.</p>
+  <div class="rep-b" id="rep-b" role="group" aria-label="Comuna"></div></div>
+  <div class="rep-r" aria-live="polite"><small id="rep-c"></small><b id="rep-d"></b><p id="rep-p"></p></div>
+</div></section>
+
+<section class="foto-band" aria-label="Invernadero"><div class="fb"><figure><img src="https://images.unsplash.com/photo-1772907952251-09e722aafa6a?w=900&q=70&auto=format&fit=crop" alt="Invernadero lleno de plantas verdes y flores" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></figure><figure><img src="https://images.unsplash.com/photo-1772907952266-3a7981f3f234?w=900&q=70&auto=format&fit=crop" alt="Pasillo de un invernadero con plantas frondosas" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></figure><figure><img src="https://images.unsplash.com/photo-1508857650881-64475119d798?w=900&q=70&auto=format&fit=crop" alt="Interior de un invernadero con luz natural" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></figure></div></section>
 
 <section id="faq" style="padding-top:20px">
   <div class="contenedor faq">
@@ -383,7 +398,7 @@
     <div class="rv">
       <details open><summary>¿Cómo llegan las plantas?</summary><p>En caja compostable con soporte de cartón que fija la maceta. La planta va regada y con la tierra cubierta para que no se derrame.</p></details>
       <details><summary>¿Qué pasa si mi planta no prospera?</summary><p>Tienes 30 días de garantía. Escríbenos con una foto y te ayudamos a recuperarla o te la cambiamos sin costo.</p></details>
-      <details><summary>¿A qué comunas despachan?</summary><p>A todas las comunas de la Región Metropolitana. El despacho es gratis sobre $25.000 y llega en 48 horas hábiles.</p></details>
+      <details><summary>¿A dónde reparten?</summary><p>Valdivia, Niebla, Paillaco, Los Lagos y Corral, según el día de cada ruta. Sobre $25.000 el reparto es gratis. También puedes retirar en el vivero.</p></details>
       <details><summary>¿Con qué frecuencia debo regar?</summary><p>Depende de la planta y de la luz que reciba; en la etiqueta con QR va el calendario de cada una. Como regla general: mete un dedo en la tierra y, si sale seco a dos centímetros, es hora de regar.</p></details>
       <details><summary>¿Puedo cambiar la maceta?</summary><p>Sí. Te recomendamos esperar unas semanas a que se adapte a su nuevo lugar y recién entonces trasplantarla a una maceta un poco más grande, con buen drenaje.</p></details>
       <details><summary>¿Cuáles son seguras para gatos y perros?</summary><p>Usa el filtro “Aptas para mascotas”: el pothos y la sansevieria no lo son, pero la calathea sí es segura.</p></details>
@@ -489,6 +504,18 @@ pinta(0);
 </script>
 
 
+<script>
+(function(){
+var R=[['Valdivia centro',[2,5],2500,'Entregamos entre las 15:00 y las 20:00.'],['Isla Teja',[2,5],2500,'Entregamos entre las 15:00 y las 20:00.'],['Niebla',[5],3500,'Ruta de la costa, en la tarde.'],['Corral',[5],4500,'Va en la barcaza: dejamos la planta bien envuelta.'],['Paillaco',[3],4000,'Salimos en la mañana y llegamos antes de las 14:00.'],['Los Lagos',[3],4500,'Salimos en la mañana y llegamos antes de las 14:00.']];
+var dias=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'],g=document.getElementById('rep-b');
+function ver(k){var r=R[k],h=new Date(),f;for(var n=2;n<10;n++){f=new Date(h.getFullYear(),h.getMonth(),h.getDate()+n);if(r[1].indexOf(f.getDay())>-1&&['1/1','1/5','18/9','19/9','25/12'].indexOf(f.getDate()+'/'+(f.getMonth()+1))<0)break;}
+document.getElementById('rep-c').textContent='Pidiendo hoy a '+r[0];
+document.getElementById('rep-d').textContent='Llega el '+dias[f.getDay()]+' '+f.getDate()+'/'+(f.getMonth()+1);
+document.getElementById('rep-p').textContent='Reparto $'+r[2].toLocaleString('es-CL')+' (gratis sobre $25.000). '+r[3]+' Los feriados lo confirmamos por WhatsApp.';
+[].forEach.call(g.children,function(b,i){b.setAttribute('aria-pressed',i===k)})}
+R.forEach(function(r,k){var b=document.createElement('button');b.type='button';b.textContent=r[0];b.onclick=function(){ver(k)};g.appendChild(b)});ver(0);
+})();
+</script>
 <div class="aviso-demo" role="note" style="position:fixed;left:12px;bottom:12px;z-index:9999;max-width:calc(100% - 96px);background:rgba(17,17,17,.88);color:#fff;font:500 12px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;padding:8px 12px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.25)">Propuesta de diseño de ejemplo; datos ficticios · <a href="../" style="color:#ffd27a;text-decoration:underline">← Portafolio</a></div>
 </body>
 </html>
