@@ -1,5 +1,34 @@
 # Registro de cambios
 
+## 2026-12-29 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #90 (`claude/mejora-2026-12-28`), que contiene #78 a #89. Fusionando esta se incorpora todo lo anterior.
+
+### Referencias de competencia
+- Nota de Meteored sobre Termas Los Pozones (Pucón): precio, horario, último ingreso, qué llevar y cuánto rato estar en el agua, todo junto y en tono directo. Idea aplicada en Vapor Sur: un reloj por poza con tiempos de referencia.
+- Búsquedas de viveros de plantas nativas en Valdivia: casi todo es material técnico, sin guías simples de cuidado para el cliente. Idea aplicada en Raíz Verde: «¿Qué maceta sigue?». No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy. Pendiente: rediseño más atrevido; teléfono o LinkedIn y logros medibles.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a termas, hostal, fotografía y plantas, y cada tarjeta menciona la novedad. 68 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `termas/` (Vapor Sur): «¿Cuánto rato en cada poza?», reloj con cuenta regresiva (36 °C 30 min, 38 °C 25, 40 °C 20, 42 °C 10 y solo mayores de 14 años, coherente con las preguntas frecuentes).
+- `hostal/` (Radal): «¿A qué hora llegas?», según la hora dice si hay desayuno, dónde quedan las mochilas, desde cuándo está la pieza y qué hacer si la recepción ya cerró (22:00).
+- `fotografia/` (Cuarto Claro): «¿Para cuándo las necesitas?», con la fecha límite calcula hasta cuándo hacer la sesión (3 días hábiles las 10 primeras fotos, 7 la entrega completa).
+- `plantas/` (Raíz Verde): «¿Qué maceta sigue?», maceta siguiente y litros aproximados de sustrato según el diámetro actual.
+- No regeneré capturas ni agregué fotos (`images.unsplash.com` no es accesible desde el entorno).
+
+### Validación
+Portafolio, currículum y las 23 demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin 404 locales, sin desplazamiento horizontal, una sola etiqueta `<main>` y aviso en cada demo. Probé cada función nueva y vi captura. Demos tocadas bajo 60 KB.
+
+### Sugerencias para René
+- Tiempos en las pozas, horarios, plazos y litros de sustrato son de ejemplo; en un cliente real hay que validarlos con él.
+- Los plazos de fotografía no consideran feriados.
+- Hay varias solicitudes abiertas (#78 a #90 y esta). Basta con fusionar esta y cerrar las otras.
+
 ## 2026-12-28 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #89 (`claude/mejora-2026-12-27`), que contiene #78 a #88. Fusionando esta se incorpora todo lo anterior.

@@ -242,6 +242,8 @@
 .rep-r{background:var(--bosque);color:var(--fondo);border-radius:20px;padding:26px}.rep-r b{display:block;font-size:30px;line-height:1.15;color:var(--brote);margin:6px 0}
 @media(max-width:720px){.rep-c{grid-template-columns:1fr;padding:22px}}
 
+.maceta{padding:48px 20px}.maceta .contenedor{max-width:760px}.maceta h2{font-size:clamp(28px,4vw,42px)}.maceta p{margin:8px 0 14px}.maceta label{display:block;font-weight:500;margin-bottom:6px}
+.maceta select{min-height:48px;padding:8px 14px;border-radius:12px;border:2px solid var(--bosque);background:var(--blanco);font:inherit;color:var(--bosque)}.maceta .mc-r{padding:16px 18px;background:var(--blanco);border-left:6px solid var(--musgo);border-radius:0 12px 12px 0}
 </style>
 </head>
 <body>
@@ -384,6 +386,8 @@
 </section>
 
 <section aria-label="Planta con luz de ventana" style="padding:0 20px 40px"><figure style="max-width:1100px;margin:0 auto"><img src="https://images.unsplash.com/photo-1751741910904-4226daa332db?w=1600&q=70&auto=format&fit=crop" alt="Planta en maceta iluminada por el sol de una ventana" loading="lazy" onerror="this.parentNode.remove()" style="width:100%;height:auto;max-height:440px;object-fit:cover;border-radius:18px;display:block"><figcaption style="margin-top:10px;font-size:.92rem;opacity:.8">La luz de la ventana decide más que el riego. Mírala antes de elegir.</figcaption></figure></section>
+<section class="maceta" id="maceta" aria-labelledby="t-mc"><div class="contenedor"><h2 id="t-mc" class="serif">¿Qué maceta sigue?</h2><p>Mide el diámetro de la maceta que tiene hoy. Te decimos a cuál pasarla y cuánta tierra comprar.</p>
+<label for="mc-d">Diámetro actual</label><select id="mc-d"><option value="10">10 cm</option><option value="12">12 cm</option><option value="14" selected>14 cm</option><option value="17">17 cm</option><option value="20">20 cm</option><option value="25">25 cm</option></select><p class="mc-r" id="mc-r" role="status" aria-live="polite"></p></div></section>
 <section class="reparto" id="reparto" aria-labelledby="t-rep"><div class="rep-c">
   <div><h2 id="t-rep">¿Cuándo <span class="serif">te llega?</span></h2><p>Elige tu comuna. Te decimos qué día pasa la camioneta y cuánto cuesta.</p>
   <div class="rep-b" id="rep-b" role="group" aria-label="Comuna"></div></div>
@@ -515,6 +519,12 @@ document.getElementById('rep-p').textContent='Reparto $'+r[2].toLocaleString('es
 [].forEach.call(g.children,function(b,i){b.setAttribute('aria-pressed',i===k)})}
 R.forEach(function(r,k){var b=document.createElement('button');b.type='button';b.textContent=r[0];b.onclick=function(){ver(k)};g.appendChild(b)});ver(0);
 })();
+</script>
+<script>
+(function(){var s=document.getElementById('mc-d'),r=document.getElementById('mc-r');
+function go(){var d=+s.value,n={10:12,12:15,14:17,17:20,20:24,25:30}[d],l=Math.round(0.0005*n*n*n*10)/10;
+r.textContent='Pásala a una maceta de '+n+' cm con agujero de drenaje. Compra unos '+String(l).replace('.',',')+' litros de sustrato (cálculo aproximado). Hazlo cuando asome raíz por abajo o recién pasadas 4 a 6 semanas en tu casa; si la planta está floreciendo, espera a que termine.'}
+s.addEventListener('change',go);go()})();
 </script>
 <div class="aviso-demo" role="note" style="position:fixed;left:12px;bottom:12px;z-index:9999;max-width:calc(100% - 96px);background:rgba(17,17,17,.88);color:#fff;font:500 12px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;padding:8px 12px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.25)">Propuesta de diseño de ejemplo; datos ficticios · <a href="../" style="color:#ffd27a;text-decoration:underline">← Portafolio</a></div>
 </body>
