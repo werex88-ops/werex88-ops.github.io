@@ -305,6 +305,10 @@ footer p{font-size:15px}
     <a class="btn" href="#agenda" aria-label="Pedir hora"><span>Pedir hora</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h2v2h6V2h2v2h3v18H4V4h3zm-1 8v10h12V10zm2 2h3v3H8z"/></svg></a>
   </div>
 </header>
+<style>.fiestas{background:#1f3d2e;color:#fff;text-align:center;padding:10px 16px;font-size:14px;font-weight:600}.fiestas[hidden]{display:none}.fiestas a{text-decoration:underline}</style>
+<p class="fiestas" id="fiestas" role="note" hidden>Fiestas: el 24 y el 31 atendemos hasta las 14:00; el 25 de diciembre y el 1 de enero solo hay guardia telefónica. Si es urgente, <a href="#triage">revisa la guía</a>.</p>
+<script>(function(){var d=new Date(),m=d.getMonth(),n=d.getDate();if((m===11&&n>=20)||(m===0&&n<=3))document.getElementById('fiestas').hidden=false})();</script>
+
 
 <main id="contenido">
 <section class="hero" style="padding-top:48px">
@@ -428,6 +432,7 @@ footer p{font-size:15px}
 </section>
 
 
+<section class="bandav" aria-label="Control de un gatito"><div class="wrap"><figure class="rv"><img src="https://images.unsplash.com/photo-1725409796872-8b41e8eca929?w=1600&q=70&auto=format&fit=crop" alt="Veterinaria examinando a un gatito blanco" loading="lazy" onerror="this.closest('.bandav').style.display='none'"><figcaption>Los gatitos se revisan con calma y en brazos. Si llega nervioso, esperamos a que se acomode antes de tocarlo.</figcaption></figure></div></section>
 <section class="vac" id="vacunas">
   <div class="wrap">
     <h2>¿Qué le toca <em>según su edad</em>?</h2>
