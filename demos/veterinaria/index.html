@@ -283,6 +283,7 @@ footer p{font-size:15px}
 .traer li input:checked+span{text-decoration:line-through;opacity:.6}
 .traer .prog{margin-top:14px;font-weight:700;color:var(--pino)}
 </style>
+<style>.vf{padding:84px 0;background:var(--menta)}.vf .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}.vf h2{font-size:clamp(30px,4vw,44px);line-height:1.1;margin:12px 0 14px}.vf p{color:var(--suave)}.vf-l{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px}.vf-l label{display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:14px;padding:14px 16px;cursor:pointer;line-height:1.45;color:var(--pino)}.vf-l input{width:20px;height:20px;margin-top:2px;accent-color:var(--pino2);flex:none}.vf-l input:checked+span{text-decoration:line-through;color:var(--suave)}.vf-bar{height:10px;background:#fff;border-radius:99px;overflow:hidden;margin-top:18px}.vf-bar i{display:block;height:100%;width:0;background:var(--pino2);transition:width .3s}.vf-n{font-weight:700;margin-top:8px;color:var(--pino)}.vf-c{background:var(--pino);color:#fff;border-radius:22px;padding:28px}.vf-c h3{font-size:22px;margin-bottom:10px}.vf-c p{color:#d9ece5;margin-bottom:12px}.vf-c strong{color:var(--lima)}.vf-c .btn{margin-top:6px}@media(max-width:860px){.vf .wrap{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){.vf-bar i{transition:none}}</style>
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -549,6 +550,25 @@ footer p{font-size:15px}
 
 <section class="bandav" aria-label="Revisión dental"><div class="wrap"><figure class="rv"><img src="https://images.unsplash.com/photo-1770836037816-4445dbd449fd?w=1600&q=70&auto=format&fit=crop" alt="Veterinario revisando los dientes de un perro salchicha" loading="lazy" onerror="this.closest('.bandav').style.display='none'"><figcaption>La boca se mira en cada control. Si hay sarro o dolor, te la mostramos y te damos el presupuesto por escrito.</figcaption></figure></div></section>
 
+<section class="vf" id="fin-de-anio" aria-labelledby="t-vf"><div class="wrap">
+<div><p class="sobre">Año Nuevo</p><h2 id="t-vf">Los fuegos artificiales <em>y tu mascota</em></h2>
+<p>Para muchos perros y gatos la noche del 31 es la peor del año. Marca lo que ya dejaste listo; no tomes más de diez minutos.</p>
+<ul class="vf-l" id="vf-l">
+<li><label><input type="checkbox"><span>Sácalo a pasear de día, antes de que partan los cohetes, y que haga sus necesidades.</span></label></li>
+<li><label><input type="checkbox"><span>Que esté adentro, nunca en el patio ni amarrado. Cierra ventanas y cortinas.</span></label></li>
+<li><label><input type="checkbox"><span>Prepara un rincón con su cama, algo que huela a ti y agua fresca. Deja la tele o la radio con volumen moderado.</span></label></li>
+<li><label><input type="checkbox"><span>Revisa que tenga placa o chip con tu teléfono vigente. Si se arranca, es la hora en que más animales se pierden.</span></label></li>
+<li><label><input type="checkbox"><span>Si ya sabes que lo pasa muy mal, no le des remedios de personas. Pide hora hasta el 30 y lo conversamos con calma.</span></label></li>
+<li><label><input type="checkbox"><span>Guarda el teléfono de la guardia en tu celular antes de que haga falta.</span></label></li></ul>
+<div class="vf-bar" aria-hidden="true"><i id="vf-b"></i></div><p class="vf-n" id="vf-n" aria-live="polite">0 de 6 listos</p></div>
+<aside class="vf-c"><h3>Horarios de fin de año</h3>
+<p><strong>Mié 30:</strong> atención normal, con hora o sin ella si hay espacio.</p>
+<p><strong>Jue 31:</strong> consulta hasta las 14:00. Después, solo guardia telefónica.</p>
+<p><strong>Vie 1 de enero:</strong> clínica cerrada; la guardia sigue por teléfono las 24 horas.</p>
+<p><strong>Sáb 2:</strong> abrimos de 10:00 a 14:00.</p>
+<a class="btn" href="https://wa.me/56955550189?text=Hola%2C%20quiero%20una%20hora%20antes%20de%20Año%20Nuevo%20para%20mi%20mascota%20(ejemplo)." target="_blank" rel="noopener">Pedir hora antes del 31</a></aside>
+</div></section>
+<script>(function(){var l=document.querySelectorAll('#vf-l input'),b=document.getElementById('vf-b'),n=document.getElementById('vf-n');if(!b)return;function u(){var c=0;[].forEach.call(l,function(i){if(i.checked)c++});b.style.width=(c/l.length*100)+'%';n.textContent=c===l.length?'Todo listo para el 31':c+' de '+l.length+' listos'}[].forEach.call(l,function(i){i.addEventListener('change',u)});u()})();</script>
 <section class="faq" id="preguntas">
   <div class="wrap">
     <div class="cab rv" style="margin-bottom:30px">

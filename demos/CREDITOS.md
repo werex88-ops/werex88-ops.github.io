@@ -355,3 +355,6 @@ Sin fotos nuevas hoy; las mejoras fueron de contenido e interacción.
 
 ## 29-12-2026
 - Sin fotos nuevas hoy; las mejoras fueron de contenido e interacción.
+
+## 30-12-2026
+- Sin fotos nuevas hoy; las encontradas para barbería y veterinaria eran de Unsplash+ (licencia de pago) y no se usaron.

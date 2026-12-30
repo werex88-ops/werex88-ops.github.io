@@ -1,5 +1,34 @@
 # Registro de cambios
 
+## 2026-12-30 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #91 (`claude/mejora-2026-12-29`), que contiene #78 a #90. Fusionando esta se incorpora todo lo anterior.
+
+### Referencias de competencia
+- Crónica de La Tercera sobre una panadería de masa madre en Santiago: da precios por pieza y deja claro qué pedir; los listados de Valdivia y Río Bueno que vi en AgendaPro (una barbería y una veterinaria) muestran servicios y horario, pero ni precios ni duraciones, y nada sobre fechas especiales. Idea aplicada: con la cercanía de Año Nuevo, cada demo dice con claridad qué horario tiene el 31 y el 1 de enero. No se copió texto, imágenes ni código.
+- Búsquedas de fotos en Unsplash: las que salieron para barbería y veterinaria son de Unsplash+ (licencia de pago), así que no las usé.
+
+### Currículum
+Sin cambios hoy. Pendiente: rediseño más atrevido; teléfono o LinkedIn y logros medibles.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a panadería, barbería, veterinaria y centro cultural, con la novedad en cada tarjeta. 69 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `panaderia/` (Horno Pellín): «Pan para el 31, horno cerrado el 1», calendario del 30 al 3 de enero que marca el día de hoy, con botón que abre el armador de encargos.
+- `barberia/` (Tricahue): «Listo para la noche del 31», horas cada 45 minutos entre 09:00 y 15:00 (algunas ocupadas); al elegir una arma el mensaje de WhatsApp.
+- `veterinaria/` (Weñi): «Los fuegos artificiales y tu mascota», lista de seis preparativos con barra de avance, más horarios de fin de año y guardia telefónica.
+- `centro-cultural/` (Ribera): «Horario del 31 y el primero», tabla del 30 al 4 de enero con el día actual marcado y enlace a los talleres de enero.
+- No regeneré capturas ni agregué fotos (las encontradas eran de pago o `images.unsplash.com` no es accesible).
+
+### Validación
+Portafolio, currículum y las 23 demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin 404 locales, sin desplazamiento horizontal, una sola etiqueta `<main>`, anclas válidas y aviso en cada demo. Probé las funciones nuevas y vi capturas. `veterinaria/` pesa 59,2 KB (60.585 bytes), justo bajo el límite; el resto, menos.
+
+### Sugerencias para René
+- Los horarios de fin de año son inventados; en un cliente real hay que confirmarlos con él. Estas secciones sirven de plantilla para feriados (Fiestas Patrias, Semana Santa).
+- Después del 3 de enero conviene sacar esas secciones o cambiarlas por el próximo feriado.
+- Hay varias solicitudes abiertas (#78 a #91 y esta). Basta con fusionar esta y cerrar las otras.
+
 ## 2026-12-29 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #90 (`claude/mejora-2026-12-28`), que contiene #78 a #89. Fusionando esta se incorpora todo lo anterior.

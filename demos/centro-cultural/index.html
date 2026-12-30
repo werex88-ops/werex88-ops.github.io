@@ -265,7 +265,8 @@ footer a:hover{color:var(--carmin)}
 .arriendo .nota{color:#cfcfcf;font-size:.88rem;margin-top:14px}
 @media(max-width:860px){.arriendo .cols{grid-template-columns:1fr;gap:28px}.arriendo .foto{min-height:220px}}
 </style>
-<style>.tv{background:var(--papel)}.tv .g{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:40px;align-items:start}.tv .ed{display:grid;gap:10px}.tv .ed button{text-align:left;background:#fff;border:1.5px solid var(--linea);padding:16px 18px;font:600 1rem/1.3 "Archivo",sans-serif;cursor:pointer;color:var(--texto)}.tv .ed button small{display:block;font-weight:400;color:var(--gris);margin-top:4px}.tv .ed button[aria-pressed=true]{border-color:var(--carmin);box-shadow:inset 6px 0 0 var(--carmin)}.tv .ficha{background:#fff;border:1.5px solid var(--negro);padding:28px}.tv .ficha h3{font-size:1.7rem;margin-bottom:10px}.tv .ficha dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:16px 0 22px}.tv .ficha dt{font-weight:700;color:var(--gris)}.tv .ficha dd{margin:0}@media(max-width:760px){.tv .g{grid-template-columns:1fr}}</style></head>
+<style>.tv{background:var(--papel)}.tv .g{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:40px;align-items:start}.tv .ed{display:grid;gap:10px}.tv .ed button{text-align:left;background:#fff;border:1.5px solid var(--linea);padding:16px 18px;font:600 1rem/1.3 "Archivo",sans-serif;cursor:pointer;color:var(--texto)}.tv .ed button small{display:block;font-weight:400;color:var(--gris);margin-top:4px}.tv .ed button[aria-pressed=true]{border-color:var(--carmin);box-shadow:inset 6px 0 0 var(--carmin)}.tv .ficha{background:#fff;border:1.5px solid var(--negro);padding:28px}.tv .ficha h3{font-size:1.7rem;margin-bottom:10px}.tv .ficha dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:16px 0 22px}.tv .ficha dt{font-weight:700;color:var(--gris)}.tv .ficha dd{margin:0}@media(max-width:760px){.tv .g{grid-template-columns:1fr}}</style><style>.fy{padding:72px 0;background:#f4f4f4;border-top:1px solid var(--linea)}.fy-t{width:100%;border-collapse:collapse;max-width:860px;margin-bottom:22px}.fy-t th,.fy-t td{text-align:left;padding:14px 12px 14px 0;border-bottom:1px solid var(--linea)}.fy-t th{font-weight:700}.fy-t tr.hoy th::after{content:'Hoy';margin-left:10px;background:var(--negro);color:#fff;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px}.fy-t tr.pasa{color:var(--gris)}.fy-t .c{font-weight:700;color:var(--carmin)}.fy-p{max-width:62ch;color:var(--gris);margin-bottom:22px}</style>
+</head>
 <body>
 
 <div class="servicio">
@@ -516,6 +517,18 @@ footer a:hover{color:var(--carmin)}
 <style>.banda-d19{padding:40px 20px 8px}.banda-d19 figure{max-width:1100px;margin:0 auto;border-radius:18px;overflow:hidden;position:relative;background:rgba(127,127,127,.15)}.banda-d19 img{width:100%;height:auto;max-height:440px;object-fit:cover;display:block;transition:transform .9s}.banda-d19 figure:hover img{transform:scale(1.03)}.banda-d19 figcaption{padding:12px 4px 0;font-size:.95rem;opacity:.85}@media(prefers-reduced-motion:reduce){.banda-d19 img{transition:none}}</style>
 <section class="tv" id="talleres" aria-labelledby="t-tv"><div class="wrap"><div class="cab"><div><span class="rotulo">Verano 2027</span><h2 id="t-tv">Talleres de enero para niñas, niños y jóvenes</h2></div><p style="margin:0;color:var(--gris);max-width:44ch">Dos semanas, de lunes a viernes, del 11 al 22 de enero. Elige la edad y mira qué toca.</p></div><div class="g"><div class="ed" id="tv-e" role="group" aria-label="Edad"></div><div class="ficha" id="tv-f" aria-live="polite"></div></div></div></section>
 <section class="banda-d19" aria-label="Manos dando forma a una pieza de greda en un torno"><figure><img src="https://images.unsplash.com/photo-1753164725860-ffcd260b7b32?w=1600&q=70&auto=format&fit=crop" alt="Manos dando forma a una pieza de greda en un torno" loading="lazy" decoding="async" onerror="this.closest('section').remove()"><figcaption>Taller de cerámica: se parte con un torno, greda y mucha paciencia.</figcaption></figure></section>
+<section class="fy" id="fin-de-anio" aria-labelledby="t-fy"><div class="wrap">
+<div class="cab"><div><span class="rotulo">Fin de año</span><h2 id="t-fy">Horario del 31 y el primero</h2></div></div>
+<p class="fy-p">Cerramos temprano el 31 y el primero de enero el edificio no abre. La programación de verano parte el martes 5; los talleres de enero, el lunes 11.</p>
+<table class="fy-t" id="fy-t"><caption class="visually-hidden" style="position:absolute;left:-9999px">Horarios de apertura entre el 30 de diciembre y el 5 de enero</caption><tbody>
+<tr data-f="2026-12-30"><th scope="row">Miércoles 30</th><td>10:00 – 19:00</td></tr>
+<tr data-f="2026-12-31"><th scope="row">Jueves 31</th><td>10:00 – 14:00</td></tr>
+<tr data-f="2027-01-01"><th scope="row">Viernes 1 de enero</th><td class="c">Cerrado</td></tr>
+<tr data-f="2027-01-02"><th scope="row">Sábado 2</th><td>10:00 – 19:00</td></tr>
+<tr data-f="2027-01-03"><th scope="row">Domingo 3</th><td>11:00 – 17:00</td></tr>
+<tr data-f="2027-01-04"><th scope="row">Lunes 4</th><td class="c">Cerrado</td></tr>
+</tbody></table><a class="btn" href="#talleres">Ver talleres de enero</a></div></section>
+<script>(function(){var t=new Date(),k=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');var r=document.querySelectorAll('#fy-t tr');for(var i=0;i<r.length;i++){var f=r[i].dataset.f;if(f===k)r[i].classList.add('hoy');else if(f<k)r[i].classList.add('pasa')}})();</script>
 <section class="faq" id="preguntas">
   <div class="wrap">
     <div class="cab"><div><span class="rotulo">Antes de venir</span><h2>Preguntas frecuentes</h2></div></div>
