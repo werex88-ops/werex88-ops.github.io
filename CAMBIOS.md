@@ -1,5 +1,35 @@
 # Registro de cambios
 
+## 2026-12-31 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #92 (`claude/mejora-2026-12-30`), que contiene #78 a #91. Fusionando esta se incorpora todo lo anterior.
+
+### Referencias de competencia
+- Lofwork (estudio contable chileno): su guía de documentos para la Operación Renta separa el listado por tipo de contribuyente y habla directo («nadie puede declarar bien lo que no existe en la carpeta»), con botones de WhatsApp en cada bloque. Idea aplicada en Lenga: una lista corta de cierre de año que arma el mensaje por WhatsApp con lo que el cliente ya hizo.
+- Búsqueda de cabañas en Valdivia (listados de Airbnb y Booking): muestran precio, pero no dicen qué semanas quedan libres sin ingresar fechas. Idea aplicada en Alerce Dormido: semanas de enero a la vista por cabaña. No se copió texto, imágenes ni código.
+
+### Currículum
+Sin cambios hoy. Pendiente: rediseño más atrevido; teléfono o LinkedIn y logros medibles.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a contable, taller, navidad y cabañas, con la novedad en cada tarjeta. 68,6 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `contable/` (Lenga): «Cinco cosas para dejar listas entre hoy y el 3 de enero», lista marcable con barra de avance, horario de cierre de año y botón que arma el mensaje de WhatsApp con lo marcado.
+- `cabanas/` (Alerce Dormido): «¿Qué semana de enero te queda libre?», cinco semanas por cabaña (libre, quedan N noches o completa); al elegir una se arma la consulta por WhatsApp.
+- `taller/` (Newen): el horario ahora respeta el 31 de diciembre (hasta las 13:00) y el 1 de enero (cerrado), con aviso de fin de año; la agenda ya no ofrece el 1 de enero.
+- `navidad/` (Estrella Austral): «Si lo quieres encendido para el 8 de diciembre, agenda ahora», cuatro semanas de 2027 con cupos de ejemplo y reserva por WhatsApp. Se quitaron comentarios y líneas en blanco del HTML para mantenerla bajo 60 KB.
+- No regeneré capturas ni agregué fotos: no encontré fotos nuevas verificables y `images.unsplash.com` no es accesible desde el entorno.
+
+### Validación
+Portafolio, currículum y las 23 demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin 404 locales, sin desplazamiento horizontal, una sola etiqueta `<main>`, anclas válidas y aviso en cada demo. Probé cada función nueva y vi capturas. `contable/` pesa 59,7 KB y `navidad/` 59,2 KB, ambas bajo el límite de 60 KB.
+
+### Sugerencias para René
+- Horarios, cupos y plazos son de ejemplo; en un cliente real hay que confirmarlos con él. Los cupos de enero de cabañas deberían salir de un calendario real (o una planilla compartida).
+- Pasado el 3 de enero conviene quitar de contable la sección de cierre de año.
+- Currículum sigue pendiente: sería la prioridad de las próximas jornadas.
+- Hay varias solicitudes abiertas (#78 a #92 y esta). Basta con fusionar esta y cerrar las otras.
+
 ## 2026-12-30 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #91 (`claude/mejora-2026-12-29`), que contiene #78 a #90. Fusionando esta se incorpora todo lo anterior.

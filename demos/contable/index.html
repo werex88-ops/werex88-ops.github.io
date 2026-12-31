@@ -333,6 +333,26 @@ fieldset{border:0}
   </div>
 </div></section>
 
+<section class="pri" id="cierre" aria-labelledby="t-ci" style="background:var(--blanco)"><div class="w">
+  <div class="cab rv"><p class="eti">Cierre de año</p><h2 id="t-ci">Cinco cosas para dejar listas entre hoy y el 3 de enero</h2><p>No hace falta saber de contabilidad. Son tareas de media hora que nos ahorran semanas en abril, cuando llega la Operación Renta.</p></div>
+  <div class="pri-g">
+   <ul class="pri-l" id="ci-l">
+    <li><label><input type="checkbox" value="cuadrar la cartola de diciembre con mis ventas"><div><b>Cuadrar la cartola de diciembre</b><span>Revisa que cada depósito tenga su venta anotada. Lo que no calce, pregúntanos.</span></div></label></li>
+    <li><label><input type="checkbox" value="juntar las boletas y facturas de compra del año"><div><b>Juntar las compras del año</b><span>Facturas y boletas en una sola carpeta, física o en el celular.</span></div></label></li>
+    <li><label><input type="checkbox" value="revisar las facturas pendientes en el SII"><div><b>Mirar facturas pendientes en el SII</b><span>Entra al registro de compras y ve si hay alguna que no reconoces.</span></div></label></li>
+    <li><label><input type="checkbox" value="contar el inventario del local"><div><b>Contar el inventario</b><span>Solo si vendes productos: anota cuánto queda de cada cosa el 31 o el 1.</span></div></label></li>
+    <li><label><input type="checkbox" value="dejar a mano mis cotizaciones y liquidaciones de diciembre"><div><b>Cotizaciones y liquidaciones</b><span>Si tienes personal, deja a mano las de diciembre; se pagan en enero.</span></div></label></li>
+   </ul>
+   <aside class="pri-r" aria-live="polite">
+    <h3 id="ci-t">Aún no marcas nada</h3>
+    <div class="pri-bar" aria-hidden="true"><i id="ci-b"></i></div>
+    <p id="ci-d">Marca lo que ya hiciste y te decimos cómo seguir.</p>
+    <p style="font-size:14px;margin-bottom:16px">Hoy 31 atendemos hasta las 13:00. El 1 cerramos y el lunes 4 de enero volvemos con horario normal.</p>
+    <a class="btn b1" id="ci-wa" href="#reunion" style="background:var(--latón);color:var(--vino)">Avisarnos por WhatsApp</a>
+   </aside>
+  </div>
+</div></section>
+
 <section class="hue" aria-labelledby="t-cal"><div class="w">
   <div class="cab rv"><p class="eti">Calendario tributario</p><h2 id="t-cal">Fechas que no se pasan</h2><p>Las fechas pueden variar cada año; las confirmamos contigo en cada aviso.</p></div>
   <div class="cal">
@@ -486,6 +506,13 @@ if(modo==='bruto'){b=Math.round(x);r=Math.round(b*T);}else{b=Math.ceil(x/(1-T));
 B.textContent=m(b);R.textContent='− '+m(r);N.textContent=m(b-r);}
 f.addEventListener('change',function(e){if(e.target.name==='hn-m'){l.textContent=e.target.value==='bruto'?'Monto bruto de la boleta (en pesos)':'Monto líquido que quieres recibir (en pesos)';}calc();});
 v.addEventListener('input',calc);calc();})();</script>
+<script>(function(){var l=document.getElementById('ci-l');if(!l)return;var c=l.querySelectorAll('input'),t=document.getElementById('ci-t'),d=document.getElementById('ci-d'),b=document.getElementById('ci-b'),w=document.getElementById('ci-wa');
+function u(){var m=[].filter.call(c,function(x){return x.checked}),n=m.length;b.style.width=Math.round(n/c.length*100)+'%';
+t.textContent=n?n+' de '+c.length+' listas':'Aún no marcas nada';
+d.textContent=n==c.length?'Listo. Con eso abril parte ordenado.':n?'Vas bien. Lo que falte lo vemos juntos en enero.':'Marca lo que ya hiciste y te decimos cómo seguir.';
+var x=n?'Hola, soy cliente de Lenga. Ya dejé listo: '+m.map(function(i){return i.value}).join('; ')+'. Quiero revisar lo que falta del cierre de año.':'Hola, quiero ayuda con el cierre de año de mi negocio.';
+w.href='https://wa.me/56955550199?text='+encodeURIComponent(x)}
+c.forEach(function(i){i.addEventListener('change',u)});u()})();</script>
 <div class="aviso-demo" role="note" style="position:fixed;left:12px;bottom:12px;z-index:9999;max-width:calc(100% - 96px);background:rgba(17,17,17,.88);color:#fff;font:500 12px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;padding:8px 12px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.25)">Propuesta de diseño de ejemplo; datos ficticios · <a href="../" style="color:#ffd27a;text-decoration:underline">← Portafolio</a></div>
 <script>
 (function(){

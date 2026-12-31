@@ -378,6 +378,7 @@ html{scroll-behavior:auto}
 <div class="ub osc" style="background:none">
 <div class="panel rv"><h3>Horario de atención</h3>
 <table class="hor"><caption class="sr" style="position:absolute;left:-9999px">Horario semanal</caption><tbody id="hor"></tbody></table>
+<p id="fin" hidden style="margin-top:12px;font-size:.95rem"><b>Fin de año:</b> el 31 de diciembre atendemos de 8:30 a 13:00 h; el 1 de enero cerramos. El sábado 2 abrimos con horario normal y el lunes 4 sigue la semana. Para revisión pre-viaje, avísanos con un día de anticipación.</p>
 <p style="margin-top:14px;font-size:14px;color:#c5ccd3">Urgencias de partida o remolque: escribe por WhatsApp y te respondemos apenas abramos.</p></div>
 <div class="mapa rv"><svg viewBox="0 0 400 240" role="img" aria-label="Mapa ilustrativo con la ubicación del taller en La Unión"><rect width="400" height="240" fill="#16191d"/><g stroke="#4a5560" stroke-width="12" fill="none"><path d="M0 150H400"/><path d="M130 0V240"/><path d="M290 0V240"/></g><g stroke="#2f363d" stroke-width="4" fill="none"><path d="M0 60H400M0 200H400M210 0V240"/></g><path d="M0 150H400" stroke="#f3f1ea" stroke-width="2" stroke-dasharray="14 12" fill="none"/><g transform="translate(210 112)"><path d="M0 0c-18-26-24-34-24-46a24 24 0 1 1 48 0c0 12-6 20-24 46z" fill="#f5c400"/><circle cy="-46" r="8" fill="#16191d"/></g><text x="222" y="170" fill="#c5ccd3" font-family="IBM Plex Sans,sans-serif" font-size="13">Calle de ejemplo 123</text></svg>
 <p><strong>Calle de ejemplo 123, La Unión.</strong> Dirección ficticia. Estacionamiento para tres vehículos dentro del taller.</p></div>
@@ -452,12 +453,17 @@ var NOM=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
 function fmt(h){var m=Math.round((h%1)*60);return Math.floor(h)+':'+(m<10?'0':'')+m}
 function ahora(){var p=new Intl.DateTimeFormat('es-CL',{timeZone:'America/Santiago',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value});var d={dom:0,lun:1,mar:2,mié:3,jue:4,vie:5,sáb:6};var k=o.weekday.replace('.','').toLowerCase().slice(0,3);return{d:d[k]!==undefined?d[k]:new Date().getDay(),h:(+o.hour%24)+(+o.minute)/60}}
 var n=ahora();
+var md=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Santiago',month:'2-digit',day:'2-digit'}).format(new Date()).slice(-5);
+function fer(dt){var x=pad2(dt.getMonth()+1)+'-'+pad2(dt.getDate());return x==='01-01'||x==='12-25'}
+function pad2(x){return x<10?'0'+x:''+x}
+if(md==='12-31')HOR[n.d]=[8.5,13];if(md==='12-25'||md==='01-01')HOR[n.d]=null;
 /* horario */
 var tb=$('#hor'),ord=[1,2,3,4,5,6,0];
 tb.innerHTML=ord.map(function(d){var h=HOR[d];return '<tr'+(d===n.d?' class="hoy"':'')+'><th scope="row">'+NOM[d]+(d===n.d?' (hoy)':'')+'</th><td>'+(h?fmt(h[0])+' a '+fmt(h[1])+' h':'Cerrado')+'</td></tr>'}).join('');
 var h=HOR[n.d],ab=h&&n.h>=h[0]&&n.h<h[1],e=$('#estado');
 if(ab){e.querySelector('span').textContent='Abierto ahora · hasta las '+fmt(h[1])+' h'}
 else{e.classList.add('cerrado');var s=1,nx;for(var i=0;i<=7;i++){var d=(n.d+i)%7,hh=HOR[d];if(hh&&(i>0||n.h<hh[0])){nx=i===0?'hoy a las '+fmt(hh[0]):(i===1?'mañana':NOM[d].toLowerCase())+' a las '+fmt(hh[0]);break}}e.querySelector('span').textContent='Cerrado · abrimos '+nx+' h'}
+var fn=$('#fin');if(fn&&(md>='12-20'||md<='01-03'))fn.hidden=false;
 /* servicios */
 var SV=[['Cambio de aceite y filtro',38000],['Pastillas de freno (eje delantero)',42000],['Diagnóstico con scanner',25000],['Alineación y balanceo',30000],['Prueba y cambio de batería',12000],['Revisión pre-viaje (22 puntos)',29000]];
 var L=$('#lista');
@@ -465,7 +471,7 @@ L.innerHTML=SV.map(function(s,i){return '<label class="chk"><span><input type="c
 /* agenda */
 var dsel=null,hsel=null,dias=[],cur=new Date();
 function pad(x){return x<10?'0'+x:x}
-var cnt=0,off=0;while(cnt<6&&off<14){var dt=new Date(cur.getTime()+off*864e5);var wd=dt.getDay();if(HOR[wd]&&!(off===0&&n.h>=HOR[wd][1]-1)){dias.push({dt:dt,wd:wd});cnt++}off++}
+var cnt=0,off=0;while(cnt<6&&off<14){var dt=new Date(cur.getTime()+off*864e5);var wd=dt.getDay();if(HOR[wd]&&!fer(dt)&&!(off===0&&n.h>=HOR[wd][1]-1)){dias.push({dt:dt,wd:wd});cnt++}off++}
 var D=$('#dias');
 D.innerHTML=dias.map(function(x,i){return '<button type="button" aria-pressed="false" data-i="'+i+'">'+NOM[x.wd].slice(0,3)+' '+x.dt.getDate()+'</button>'}).join('');
 var H=$('#horas');
