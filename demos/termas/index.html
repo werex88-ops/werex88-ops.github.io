@@ -500,9 +500,9 @@ rs.addEventListener('click',function(){sel(document.querySelector('.rl-b [aria-p
 
   /* Estado y horario */
   var ah=ahoraCL(),est=$('#estado'),et=$('#estado-t');
-  var tdh=turnosDia(ah.dia),abierto=tdh.some(function(k){return ah.min>=TURNOS[k].i&&ah.min<TURNOS[k].f});
+  var tdh=turnosDia(ah.dia),fer=/-(12-25|01-01)$/.test(ah.fecha);if(fer)tdh=tdh.filter(function(k){return k!=='man'});var abierto=tdh.some(function(k){return ah.min>=TURNOS[k].i&&ah.min<TURNOS[k].f});
   est.classList.toggle('abierto',abierto);
-  et.textContent=abierto?'Abierto ahora':(tdh.length?'Cerrado ahora':'Hoy cerrado por mantención');
+  et.textContent=abierto?'Abierto ahora':(fer&&ah.min<900?'Hoy feriado: abrimos a las 15:00':(tdh.length?'Cerrado ahora':'Hoy cerrado por mantención'));
   var fila=$('#horario tr[data-d="'+ah.dia+'"]');if(fila)fila.classList.add('hoy');
 
   /* Pozas */

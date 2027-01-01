@@ -590,7 +590,8 @@ footer.pie .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:w
   var ab=dw===0?[540,1140]:dw===6?[480,1290]:[480,1200];
   var abierto=m>=ab[0]&&m<ab[1],es=$('#estado');
   es.classList.toggle('cerrado',!abierto);
-  $('#estado-t').textContent=abierto?'Atendiendo ahora':'Cerrado ahora · abrimos '+(m<ab[0]?'hoy a las '+String(Math.floor(ab[0]/60)).padStart(2,'0')+':00':'mañana');
+  var fer=(hoy.getMonth()===11&&hoy.getDate()===25)||(hoy.getMonth()===0&&hoy.getDate()===1);if(fer){abierto=false;es.classList.add('cerrado')}
+  $('#estado-t').textContent=fer?'Hoy no salimos · atendemos reservas desde mañana':abierto?'Atendiendo ahora':'Cerrado ahora · abrimos '+(m<ab[0]?'hoy a las '+String(Math.floor(ab[0]/60)).padStart(2,'0')+':00':'mañana');
 
   // Aparición
   var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('v');io.unobserve(x.target)}})},{threshold:.1});

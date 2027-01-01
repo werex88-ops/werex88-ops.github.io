@@ -341,6 +341,25 @@ html{scroll-padding-top:120px}
 @media (prefers-reduced-motion:reduce){.exp.actual::before{animation:none}.chips span:hover,.chip:hover,.estudio:hover{transform:none}}
 }
 </style>
+<style>
+/* 01-01-2027: franja de páginas recientes en Freelance (pantalla) */
+.recientes{margin-top:34px}
+.recientes h3{font-size:1rem;margin-bottom:14px}.recientes h3 small{font-weight:500;color:var(--gris);font-size:.82rem}
+.rec-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.rec-card{display:block;text-decoration:none;color:var(--texto);border:1px solid var(--linea);border-radius:14px;overflow:hidden;background:#fff;transition:transform .3s,box-shadow .3s,border-color .3s}
+.rec-card img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--papel);transition:transform .6s}
+.rec-card span{display:block;padding:10px 12px 12px;font-size:.82rem;color:var(--gris);line-height:1.35}
+.rec-card b{display:block;color:var(--tinta);font-size:.88rem}
+.rec-card:hover{transform:translateY(-5px);border-color:var(--acento);box-shadow:0 16px 34px rgba(44,91,211,.14)}
+.rec-card:hover img{transform:scale(1.05)}
+.rec-card{overflow:hidden}.rec-card img{transform-origin:center}
+.rec-mas{display:inline-block;margin-top:14px;font-weight:600;text-decoration:none;padding:10px 0}
+.rec-mas:hover{text-decoration:underline}
+@media (max-width:920px){.rec-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:420px){.rec-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.rec-card,.rec-card img{transition:none}.rec-card:hover,.rec-card:hover img{transform:none}}
+@media print{.recientes{display:none!important}}
+</style>
 </head>
 <body>
 
@@ -537,6 +556,17 @@ html{scroll-padding-top:120px}
           <h3>Asesorías tecnológicas</h3>
           <p>Acompañamiento y capacitación en herramientas digitales para equipos y organizaciones.</p>
         </div>
+      </div>
+
+      <div class="recientes" aria-labelledby="rec-t">
+        <h3 id="rec-t">Páginas que he armado para negocios del sur <small>(propuestas de ejemplo, con datos ficticios)</small></h3>
+        <div class="rec-grid">
+          <a class="rec-card rv" href="demos/contable/"><img src="demos/img/contable.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Captura de la página de ejemplo Lenga"><span><b>Lenga · contabilidad para pymes</b>Paillaco</span></a>
+          <a class="rec-card rv" href="demos/cabanas/"><img src="demos/img/cabanas.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Captura de la página de ejemplo Alerce Dormido"><span><b>Alerce Dormido · cabañas</b>Entre bosque y río</span></a>
+          <a class="rec-card rv" href="demos/termas/"><img src="demos/img/termas.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Captura de la página de ejemplo Termas Vapor Sur"><span><b>Termas Vapor Sur · pozas termales</b>Futrono</span></a>
+          <a class="rec-card rv" href="demos/kayak/"><img src="demos/img/kayak.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Captura de la página de ejemplo Mawün Kayak"><span><b>Mawün Kayak · remo y pesca</b>Lago Ranco</span></a>
+        </div>
+        <a class="rec-mas" href="demos/">Ver las 23 propuestas del portafolio →</a>
       </div>
     </div>
   </div>

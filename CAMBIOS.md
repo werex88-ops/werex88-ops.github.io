@@ -1,5 +1,35 @@
 # Registro de cambios
 
+## 2027-01-01 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #93 (`claude/mejora-2026-12-31`), que contiene #78 a #92. Fusionando esta se incorpora todo lo anterior.
+
+### Referencias de competencia
+- Listados de tours de kayak en Valdivia (Civitatis, Tur.com): destacan duración, qué incluye y la salida al atardecer, pero ninguno avisa qué pasa el 25 de diciembre o el 1 de enero. Idea aplicada: el estado en vivo de las demos de turismo y oficio ahora respeta los feriados.
+- Notas de prensa sobre cervecerías de Valdivia y el «Pasaporte Cervecero» local: reafirman el sello como gancho; la cervecería ya lo tenía. No se copió texto, imágenes ni código.
+
+### Currículum
+- Nueva franja «Páginas que he armado para negocios del sur» en Servicios freelance: cuatro tarjetas con capturas reales del portafolio (Lenga, Alerce Dormido, Termas Vapor Sur, Mawün Kayak) que llevan a cada demo, con aviso de datos ficticios. Oculta al imprimir (A4 intacto). 63 KB (límite 90 KB).
+- Sin cambios de contenido. Pendiente: teléfono o LinkedIn y logros medibles, que solo René puede dar.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a cerveceria, kayak, madera y termas, con la novedad en cada tarjeta. 68,7 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `cerveceria/`: el estado en vivo dice «abre hoy 16:00» el 25 de diciembre y el 1 de enero.
+- `kayak/`: el 25 de diciembre y el 1 de enero el estado dice «Hoy no salimos · atendemos reservas desde mañana» (antes decía «Atendiendo ahora» pese al aviso de fiestas).
+- `madera/`: estado y horario respetan esos feriados (taller cerrado) y se agrega una nota; suma una foto real (virutas sobre el banco de trabajo) a la galería.
+- `termas/`: el 1 de enero y el 25 de diciembre abren desde las 15:00; antes mostraba «Abierto ahora» a media mañana.
+- Probé cada estado simulando el 1 de enero de 2027. No regeneré capturas.
+
+### Validación
+Portafolio, currículum y las 23 demos a 320, 390 y 1440 px con recursos externos bloqueados y fecha simulada al 1 de enero: sin errores de JavaScript, sin 404 locales, sin desplazamiento horizontal, una sola etiqueta `<main>`, anclas válidas y aviso en cada demo. Vi la captura de la nueva franja del currículum.
+
+### Sugerencias para René
+- Los horarios de feriado son de ejemplo: en un cliente real hay que confirmarlos. La lógica de feriados (solo 25/12 y 1/1) sirve de base para sumar Fiestas Patrias y Semana Santa.
+- Currículum: falta un rediseño más atrevido; si lo quieres, dime la dirección (tipografía, color, composición) y lo hago en una jornada completa.
+- Hay varias solicitudes abiertas (#78 a #93 y esta). Basta con fusionar esta y cerrar las otras.
+
 ## 2026-12-31 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #92 (`claude/mejora-2026-12-30`), que contiene #78 a #91. Fusionando esta se incorpora todo lo anterior.

@@ -568,15 +568,15 @@ footer .legal{grid-column:1/-1;font-size:13px;border-top:1px solid var(--linea);
   /* Horario en vivo (hora de Chile) */
   var H={0:[13,20],3:[17,23],4:[17,23],5:[13,24],6:[13,24]};
   function ahora(){
-    var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Santiago',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+    var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Santiago',weekday:'short',month:'2-digit',day:'2-digit',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
     var d={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[p.weekday];
-    return {d:d,h:(+p.hour)+(+p.minute)/60};
+    return {d:d,h:(+p.hour)+(+p.minute)/60,f:p.month+'-'+p.day};
   }
   function estado(){
-    var a=ahora(),r=H[a.d],ab=!!r&&a.h>=r[0]&&a.h<r[1],el=$('#estado');
+    var a=ahora(),r=H[a.d],fer=a.f==='12-25'||a.f==='01-01';if(r&&fer)r=[Math.max(r[0],16),r[1]];var ab=!!r&&a.h>=r[0]&&a.h<r[1],el=$('#estado');
     el.className='estado'+(ab?' abierto':'');
     var txt;
-    if(ab)txt='Abierto · cierra '+(r[1]===24?'00:00':r[1]+':00');
+    if(ab&&fer)txt='Año Nuevo · abierto desde las 16:00, cierra '+(r[1]===24?'00:00':r[1]+':00');else if(ab)txt='Abierto · cierra '+(r[1]===24?'00:00':r[1]+':00');
     else if(r&&a.h<r[0])txt='Cerrado · abre hoy '+r[0]+':00';
     else{var k=1;while(k<8&&!H[(a.d+k)%7])k++;var nx=(a.d+k)%7;txt='Cerrado · abre '+['domingo','lunes','martes','miércoles','jueves','viernes','sábado'][nx]+' '+H[nx][0]+':00'}
     $('span',el).textContent=txt;

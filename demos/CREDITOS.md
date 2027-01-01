@@ -358,3 +358,6 @@ Sin fotos nuevas hoy; las mejoras fueron de contenido e interacción.
 
 ## 30-12-2026
 - Sin fotos nuevas hoy; las encontradas para barbería y veterinaria eran de Unsplash+ (licencia de pago) y no se usaron.
+
+## 2027-01-01
+- `madera` galería "Virutas de madera sobre un banco de trabajo" (Val Vesa) — https://images.unsplash.com/photo-1772207896656-4210003d65ee — https://unsplash.com/photos/wood-shavings-on-a-workbench-with-tools-MHvk6A2uzAY
