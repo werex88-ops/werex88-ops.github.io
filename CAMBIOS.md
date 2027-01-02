@@ -1,5 +1,36 @@
 # Registro de cambios
 
+## 2027-01-02 (mejora diaria, jornada breve)
+
+Parte desde la rama de la solicitud abierta #94 (`claude/mejora-2027-01-01`), que contiene #78 a #93. Fusionando esta se incorpora todo lo anterior.
+
+### Referencias de competencia
+- Listado de clases de yoga en Valdivia (2x3.cl): muestra rango de precio, duración y modalidad, pero casi nada de horarios ni de qué pasa si el clima falla. Idea aplicada en Aire Sur: decir cuándo y cómo se avisa si el sábado al aire libre pasa a la sala.
+- Búsquedas de sushi en Valdivia (Uber Eats, Wanderlog): las fichas muestran fotos y precio, pero casi no responden dudas prácticas (sin gluten, niños, abono). Idea aplicada en Kaiyō: tres preguntas concretas. No se copió texto, imágenes ni código. La página de 2x3 no cargó por completo (pide JavaScript), así que la lectura fue parcial.
+
+### Currículum
+Sin cambios hoy. Pendiente: rediseño más atrevido, y teléfono o LinkedIn y logros medibles, que solo René puede dar.
+
+### Portafolio
+- La insignia «Mejorada hoy» pasa a yoga, sushi, heladería y ferretería, con la novedad en cada tarjeta. 67,3 KB (límite 90 KB).
+
+### Demos tocadas (4)
+- `ferreteria/` (Lleuque): la lista «de mayo» para el invierno estaba fuera de temporada; ahora es «La lista de enero: deja la casa lista para el verano» (riego, protector de madera, cerco, parrilla, sombra, mosquiteros, extintor), con total y pedido por WhatsApp. Enlace del menú y ancla pasan a `#temporada`. 58,7 KB.
+- `heladeria/` (Maqui): horario de verano. En enero y febrero abre también los lunes (14:00 a 20:00) y de martes a jueves hasta las 21:00; el estado «Abierto/Cerrado» y una nota bajo el horario lo reflejan.
+- `sushi/` (Kaiyō): tres preguntas nuevas: sin gluten, menú para niños y formas de pago (con abono de la barra omakase).
+- `yoga/` (Aire Sur): texto de «Sábados a la orilla del lago» más concreto (bloqueador, ropa de abrigo, aviso por WhatsApp a las 8:00 si se traslada a la sala). 58,2 KB.
+- No regeneré capturas ni agregué fotos: `images.unsplash.com` no es accesible desde el entorno y no verifiqué identificadores nuevos.
+
+### Validación
+Portafolio, currículum y las 23 demos a 320, 390 y 1440 px con recursos externos bloqueados: sin errores de JavaScript, sin desplazamiento horizontal, una sola etiqueta `<main>`, anclas válidas y aviso en cada demo. Probé el horario de heladería simulando un lunes de enero y la lista de ferretería.
+
+### Sugerencias para René
+- Horarios, precios y abonos son de ejemplo; en un cliente real hay que confirmarlos.
+- La lista de ferretería es fija para el verano; en un cliente real convendría cambiarla por temporada.
+- Pasado hoy (3 de enero), conviene quitar de `contable/` la sección de cierre de año.
+- Currículum: dime la dirección (tipografía, color, composición) y lo rehago en una jornada completa.
+- Hay varias solicitudes abiertas (#78 a #94 y esta). Basta con fusionar esta y cerrar las otras.
+
 ## 2027-01-01 (mejora diaria, jornada breve)
 
 Parte desde la rama de la solicitud abierta #93 (`claude/mejora-2026-12-31`), que contiene #78 a #92. Fusionando esta se incorpora todo lo anterior.

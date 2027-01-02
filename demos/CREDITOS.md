@@ -361,3 +361,6 @@ Sin fotos nuevas hoy; las mejoras fueron de contenido e interacción.
 
 ## 2027-01-01
 - `madera` galería "Virutas de madera sobre un banco de trabajo" (Val Vesa) — https://images.unsplash.com/photo-1772207896656-4210003d65ee — https://unsplash.com/photos/wood-shavings-on-a-workbench-with-tools-MHvk6A2uzAY
+
+## 2027-01-02
+- Sin fotos nuevas hoy; las mejoras fueron de contenido.

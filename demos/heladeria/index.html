@@ -273,7 +273,7 @@ tr.hoy td{color:var(--maqui);font-weight:800}
 <section id="ubicacion" aria-labelledby="t-ub"><div class="w">
 <div class="cab rv"><p class="eti">Ubicación y horario</p><h2 id="t-ub">Visítanos en Panguipulli</h2></div>
 <div class="inf rv">
-<div><h3>Horario</h3><table id="horario"><tr data-d="1"><td>Lunes</td><td>Cerrado</td></tr><tr data-d="2"><td>Martes</td><td>13:00 a 20:00</td></tr><tr data-d="3"><td>Miércoles</td><td>13:00 a 20:00</td></tr><tr data-d="4"><td>Jueves</td><td>13:00 a 20:00</td></tr><tr data-d="5"><td>Viernes</td><td>13:00 a 21:00</td></tr><tr data-d="6"><td>Sábado</td><td>12:00 a 22:00</td></tr><tr data-d="0"><td>Domingo</td><td>12:00 a 21:00</td></tr></table></div>
+<div><h3>Horario</h3><table id="horario"><tr data-d="1"><td>Lunes</td><td>Cerrado</td></tr><tr data-d="2"><td>Martes</td><td>13:00 a 20:00</td></tr><tr data-d="3"><td>Miércoles</td><td>13:00 a 20:00</td></tr><tr data-d="4"><td>Jueves</td><td>13:00 a 20:00</td></tr><tr data-d="5"><td>Viernes</td><td>13:00 a 21:00</td></tr><tr data-d="6"><td>Sábado</td><td>12:00 a 22:00</td></tr><tr data-d="0"><td>Domingo</td><td>12:00 a 21:00</td></tr></table><p id="h-ver" hidden style="margin-top:10px;font-size:.92rem">En enero y febrero abrimos también los lunes (14:00 a 20:00) y de martes a jueves hasta las 21:00.</p></div>
 <div><h3>Dónde estamos</h3><p style="margin-top:8px">Calle Los Notros 456<br>Panguipulli, Región de Los Ríos<br><small style="color:var(--suave)">Dirección ficticia</small></p><h3 style="margin-top:20px">Contacto</h3><p style="margin-top:8px">WhatsApp +56 9 5555 0188<br>hola@maqui.example</p></div>
 </div>
 <div class="mapa rv" role="img" aria-label="Mapa esquemático: un lago, una calle costanera y la heladería marcada"><svg viewBox="0 0 800 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="800" height="260" fill="#f3e6cf"/><path d="M0 0h800v90c-120 30-220 20-330 40S210 120 0 100Z" fill="#9fc8e8"/><path d="M0 140h800v18H0zM380 140v120h18V140z" fill="#fff"/><circle cx="389" cy="190" r="16" fill="#ff5c8a" stroke="#2a0f3a" stroke-width="4"/><text x="415" y="196" font-family="sans-serif" font-size="18" font-weight="800" fill="#2a0f3a">Maqui</text><text x="40" y="70" font-family="sans-serif" font-size="16" fill="#2a0f3a" opacity=".6">Lago (esquema)</text></svg></div>
@@ -387,14 +387,15 @@ $('#carta').innerHTML=FOR.map(function(x){return '<div class="fo rv"><h3>'+x[1]+
 /* horario */
 var H={0:[12,21],1:null,2:[13,20],3:[13,20],4:[13,20],5:[13,21],6:[12,22]};
 function chile(){
-  try{var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Santiago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value});
-    var d={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[o.weekday];return {d:d,h:(parseInt(o.hour,10)%24)+parseInt(o.minute,10)/60};
-  }catch(e){var n=new Date();return {d:n.getDay(),h:n.getHours()+n.getMinutes()/60}}
+  try{var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Santiago',weekday:'short',month:'numeric',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value});
+    var d={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[o.weekday];return {d:d,m:+o.month,h:(parseInt(o.hour,10)%24)+parseInt(o.minute,10)/60};
+  }catch(e){var n=new Date();return {d:n.getDay(),m:n.getMonth()+1,h:n.getHours()+n.getMinutes()/60}}
 }
 function estado(){
-  var c=chile(),h=H[c.d],on=h&&c.h>=h[0]&&c.h<h[1],e=$('#est');
+  var c=chile(),ver=c.m===1||c.m===2,h=ver?({1:[14,20],2:[13,21],3:[13,21],4:[13,21]}[c.d]||H[c.d]):H[c.d],on=h&&c.h>=h[0]&&c.h<h[1],e=$('#est');
   e.className='est '+(on?'on':'off');e.lastChild.textContent=on?'Abierto hasta las '+h[1]+':00':'Cerrado ahora';
   $$('#horario tr').forEach(function(r){r.className=(+r.dataset.d===c.d)?'hoy':''});
+  var hv=$('#h-ver');if(hv)hv.hidden=!ver;
 }
 estado();setInterval(estado,60000);
 $('#cwa').href=WA+enc('Hola, vi la página de Maqui y quiero consultar por un helado.');
