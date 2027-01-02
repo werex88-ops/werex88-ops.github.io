@@ -203,6 +203,30 @@
   .come b{display:block;font-weight:500;margin-bottom:3px;color:var(--papel)}
   .come small{color:var(--gris);font-size:15px;line-height:1.55}
   @media(max-width:860px){.come{padding:80px 0 20px}.come-g{grid-template-columns:1fr;gap:30px}}
+  .piz{padding:80px 0;border-top:1px solid var(--linea)}
+  .piz h2{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(34px,4.6vw,56px);line-height:1.05;margin:14px 0 12px}
+  .piz h2 em{color:var(--oro)}
+  .piz .l{max-width:56ch;color:#c9c2b6}
+  .piz-e{display:inline-flex;align-items:center;gap:10px;margin:22px 0;padding:10px 18px;border:1px solid var(--oro);border-radius:999px;font-size:14px;color:var(--papel)}
+  .piz-e i{width:9px;height:9px;border-radius:50%;background:var(--oro)}
+  .piz table{width:100%;border-collapse:collapse;font-size:15px}
+  .piz th{text-align:left;font-weight:500;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--oro);padding:10px 12px;border-bottom:1px solid var(--linea)}
+  .piz td{padding:14px 12px;border-bottom:1px solid var(--linea);color:#e3dccf;vertical-align:top}
+  .piz td:first-child{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--papel)}
+  @media (max-width:640px){.piz thead{display:none}.piz tr{display:block;padding:12px 0;border-bottom:1px solid var(--linea)}.piz td{display:block;border:0;padding:3px 0}}
+.ret{padding:90px 0;border-top:1px solid var(--linea)}
+.ret-g{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;margin-top:36px}
+.ret label{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--oro);margin:0 0 8px}
+.ret .campo{margin-bottom:26px}
+.ret input[type=range]{width:100%;accent-color:var(--bermellon);min-height:32px}
+.ret select{width:100%;background:var(--carbon);color:var(--papel);border:1px solid var(--linea);padding:14px;font:inherit;min-height:48px}
+.ret output{font-family:'Cormorant Garamond',serif;font-size:30px;color:var(--papel)}
+.ret .res{border:1px solid var(--oro);padding:36px;background:var(--carbon)}
+.ret .hora{font-family:'Cormorant Garamond',serif;font-size:clamp(56px,8vw,88px);line-height:1;color:var(--oro)}
+.ret .res p{color:#cfc8bb;margin-top:14px}
+.ret .res a{display:inline-block;margin-top:22px;border:1px solid var(--bermellon);padding:14px 24px;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.ret .res a:hover{background:var(--bermellon)}
+@media(max-width:820px){.ret-g{grid-template-columns:1fr;gap:32px}.ret{padding:64px 0}}
 </style>
 </head>
 <body>
@@ -317,6 +341,16 @@
   </div>
 </section>
 
+<section class="piz" id="pizarra" aria-labelledby="t-piz">
+  <div class="contenedor">
+    <div class="eyebrow">入荷 · Pizarra</div>
+    <h2 id="t-piz" class="rv">Qué llegó <em>esta semana</em></h2>
+    <p class="l rv">El pescado llega dos veces por semana. Por eso un martes y un viernes no se comen igual: la barra cambia con lo que descargaron en la caleta.</p>
+    <p class="piz-e" role="status"><i aria-hidden="true"></i><span id="piz-e"></span></p>
+    <table><caption class="sr-only" style="position:absolute;left:-9999px">Pescados de la semana</caption><thead><tr><th scope="col">Producto</th><th scope="col">De dónde viene</th><th scope="col">Llega</th><th scope="col">Lo servimos como</th></tr></thead><tbody><tr><td>Salmón del sur</td><td>Centros de cultivo de Chiloé</td><td>Martes y viernes</td><td>Nigiri, sashimi y rolls</td></tr><tr><td>Reineta</td><td>Caleta de Corral</td><td>Viernes</td><td>Sashimi y aburi</td></tr><tr><td>Merluza austral</td><td>Caleta de Niebla</td><td>Martes</td><td>Tempura y nigiri curado</td></tr><tr><td>Atún</td><td>Compra mayorista, congelado a bordo</td><td>Todo el mes</td><td>Spicy tuna y aburi</td></tr><tr><td>Pulpo</td><td>Caleta de Corral</td><td>Viernes</td><td>Nigiri hervido en la casa</td></tr></tbody></table>
+    <p style="margin-top:18px;font-size:13px;color:var(--gris)">Origen y días de ejemplo, ficticios. Si algo no llegó, sale de la carta ese día.</p>
+  </div>
+</section>
 <section id="chef" style="padding:0">
   <div class="chef">
     <figure><img src="img/chef.jpg" alt="Chef emplatando con pinzas bajo lámparas de cobre" loading="lazy"></figure>
@@ -330,6 +364,7 @@
   </div>
 </section>
 
+<section class="bandas" aria-label="Tabla de sushi sobre madera"><div class="contenedor"><figure class="rv"><img src="https://images.unsplash.com/photo-1563612116625-3012372fccce?w=1600&q=70&auto=format&fit=crop" alt="Tabla de madera con piezas de sushi variadas" loading="lazy" onerror="this.parentNode.remove()"><figcaption>La tabla para compartir sale de la barra en el mismo orden en que conviene comerla: primero lo suave, al final lo intenso.</figcaption></figure></div></section>
 <section class="pide" id="pide">
   <div class="contenedor pide-g">
     <div class="rv">
@@ -371,10 +406,19 @@
 
 <section class="bandas" aria-label="Una pieza sobre plato negro"><div class="contenedor"><figure class="rv"><img src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?w=1600&q=70&auto=format&fit=crop" alt="Piezas de sushi sobre un plato de cerámica negra" loading="lazy" onerror="this.parentNode.remove()"><figcaption>Plato negro, poca salsa y el pescado del día. Así llega a la barra.</figcaption></figure></div></section>
 
+<section class="ret" id="retiro" aria-labelledby="t-ret"><div class="contenedor">
+<div class="rv"><div class="eyebrow">Para llevar</div><div class="titulo"><h2 id="t-ret">¿A qué hora lo <em>retiro?</em></h2></div>
+<p style="max-width:56ch;margin-top:18px;color:#cfc8bb">Cada roll se arma al momento, así que el tiempo depende de cuántas piezas pidas y de qué tan lleno esté el local. Dinos cuántas y cuándo llamas, y te damos una hora razonable.</p></div>
+<div class="ret-g rv"><div>
+<div class="campo"><label for="rt-p">Piezas en total</label><input type="range" id="rt-p" min="8" max="80" step="4" value="24"><output id="rt-po" for="rt-p">24 piezas</output></div>
+<div class="campo"><label for="rt-h">Hora a la que haces el pedido</label><select id="rt-h"></select></div>
+<div class="campo"><label for="rt-d">Día</label><select id="rt-d"><option value="n">Martes a jueves</option><option value="p">Viernes o sábado</option><option value="d">Domingo</option></select></div>
+</div><div class="res" aria-live="polite"><div class="eyebrow">Pasa a buscarlo a las</div><div class="hora" id="rt-r">--:--</div><p id="rt-t"></p><a id="rt-a" href="tel:+566325550142">Llamar para pedir · +56 63 2555 0142</a></div></div>
+</div></section>
 <section class="faq-sec" id="preguntas">
   <div class="contenedor faq-g">
     <div class="rv"><div class="eyebrow">Antes de venir</div><div class="titulo"><h2>Lo que más <em>nos preguntan.</em></h2></div></div>
-    <div class="faq rv"><details><summary>¿Hay que reservar?</summary><p>Para la barra omakase sí, con 48 horas de anticipación porque son solo 12 asientos. Las mesas se pueden reservar o llegar directo, pero viernes y sábado conviene escribir con un par de días.</p></details><details><summary>No como pescado crudo, ¿tengo qué comer?</summary><p>Sí. La carta caliente tiene ramen tonkotsu, gyozas de cerdo y tempura mixta. Si avisas al reservar, el itamae arma un roll de verduras.</p></details><details><summary>Tengo alergia a la soya, al sésamo o a los mariscos</summary><p>Avísanos al reservar y lo dejamos anotado. En la barra podemos cambiar la salsa y separar la tabla, pero la cocina maneja soya, gluten, sésamo y mariscos, así que no podemos garantizar cero trazas.</p></details><details><summary>¿Tienen delivery?</summary><p>No. El arroz y el pescado pierden mucho en el camino. Sí puedes hacer un pedido por teléfono y retirarlo en el local en unos 20 minutos.</p></details><details><summary>¿Se puede ir con niños?</summary><p>Sí, en las mesas. No tenemos menú infantil, pero las gyozas y la tempura suelen gustarles. El omakase en barra es mejor desde los 12 años.</p></details><details><summary>¿Cómo se paga y cómo es la propina?</summary><p>Con tarjeta, transferencia o efectivo. Se sugiere un 10 % de propina, que aparece en la cuenta y puedes pedir que la quiten.</p></details><details><summary>¿Cuánto dura el omakase?</summary><p>Unas dos horas y media. Empieza puntual: si llegas 20 minutos tarde, el itamae retoma desde el tiempo en que va el resto de la barra.</p></details><details><summary>¿Hay estacionamiento?</summary><p>No tenemos propio, pero la costanera tiene estacionamiento en la calle y se llena después de las 20:00. Entre semana es fácil.</p></details><details><summary>¿Puedo llevar mi propio vino o sake?</summary><p>Sí, cobramos $8.000 de descorche por botella. Si quieres sake, tenemos tres en carta y el itamae te dice cuál va mejor con lo que pediste.</p></details><details><summary>¿Tienen opciones sin alcohol?</summary><p>Sí: tés japoneses fríos, ramune y un maridaje sin alcohol de cuatro vasos ($14.000).</p></details><details><summary>¿Hacen celebraciones o cumpleaños?</summary><p>Sí, en la mesa larga del fondo, para 8 a 12 personas, con reserva de una semana. Puedes traer tu torta sin costo; nosotros ponemos platos y velas.</p></details><details><summary>¿Qué pasa si no puedo ir a mi omakase reservado?</summary><p>Avísanos por WhatsApp hasta 24 horas antes y movemos la fecha sin costo. Con menos aviso cobramos $15.000 por asiento, porque el pescado de la barra se compra para el número exacto de personas.</p></details><details><summary>¿Hay opciones veganas?</summary><p>Sí: rolls de palta, pepino y zapallo italiano, y un ramen de verduras con caldo de hongos. Avísanos al reservar para que la cocina prepare todo sin pescado ni huevo.</p></details><details><summary>¿A qué hora conviene ir para no esperar?</summary><p>Entre semana, justo a las 13:00 o después de las 21:30 suele haber mesa. Viernes y sábado en la noche se llena: mejor reservar.</p></details></div>
+    <div class="faq rv"><details><summary>¿Hay que reservar?</summary><p>Para la barra omakase sí, con 48 horas de anticipación porque son solo 12 asientos. Las mesas se pueden reservar o llegar directo, pero viernes y sábado conviene escribir con un par de días.</p></details><details><summary>No como pescado crudo, ¿tengo qué comer?</summary><p>Sí. La carta caliente tiene ramen tonkotsu, gyozas de cerdo y tempura mixta. Si avisas al reservar, el itamae arma un roll de verduras.</p></details><details><summary>Tengo alergia a la soya, al sésamo o a los mariscos</summary><p>Avísanos al reservar y lo dejamos anotado. En la barra podemos cambiar la salsa y separar la tabla, pero la cocina maneja soya, gluten, sésamo y mariscos, así que no podemos garantizar cero trazas.</p></details><details><summary>¿Tienen delivery?</summary><p>No. El arroz y el pescado pierden mucho en el camino. Sí puedes hacer un pedido por teléfono y retirarlo en el local en unos 20 minutos.</p></details><details><summary>¿Se puede ir con niños?</summary><p>Sí, en las mesas. No tenemos menú infantil, pero las gyozas y la tempura suelen gustarles. El omakase en barra es mejor desde los 12 años.</p></details><details><summary>¿Cómo se paga y cómo es la propina?</summary><p>Con tarjeta, transferencia o efectivo. Se sugiere un 10 % de propina, que aparece en la cuenta y puedes pedir que la quiten.</p></details><details><summary>¿Cuánto dura el omakase?</summary><p>Unas dos horas y media. Empieza puntual: si llegas 20 minutos tarde, el itamae retoma desde el tiempo en que va el resto de la barra.</p></details><details><summary>¿Hay estacionamiento?</summary><p>No tenemos propio, pero la costanera tiene estacionamiento en la calle y se llena después de las 20:00. Entre semana es fácil.</p></details><details><summary>¿Puedo llevar mi propio vino o sake?</summary><p>Sí, cobramos $8.000 de descorche por botella. Si quieres sake, tenemos tres en carta y el itamae te dice cuál va mejor con lo que pediste.</p></details><details><summary>¿Tienen opciones sin alcohol?</summary><p>Sí: tés japoneses fríos, ramune y un maridaje sin alcohol de cuatro vasos ($14.000).</p></details><details><summary>¿Hacen celebraciones o cumpleaños?</summary><p>Sí, en la mesa larga del fondo, para 8 a 12 personas, con reserva de una semana. Puedes traer tu torta sin costo; nosotros ponemos platos y velas.</p></details><details><summary>¿Qué pasa si no puedo ir a mi omakase reservado?</summary><p>Avísanos por WhatsApp hasta 24 horas antes y movemos la fecha sin costo. Con menos aviso cobramos $15.000 por asiento, porque el pescado de la barra se compra para el número exacto de personas.</p></details><details><summary>¿Hay opciones veganas?</summary><p>Sí: rolls de palta, pepino y zapallo italiano, y un ramen de verduras con caldo de hongos. Avísanos al reservar para que la cocina prepare todo sin pescado ni huevo.</p></details><details><summary>¿A qué hora conviene ir para no esperar?</summary><p>Entre semana, justo a las 13:00 o después de las 21:30 suele haber mesa. Viernes y sábado en la noche se llena: mejor reservar.</p></details><details><summary>¿Cuánto se demora un pedido para llevar?</summary><p>Entre 20 y 25 minutos si son hasta 24 piezas, y cerca de 50 los viernes y sábados de noche con 60 piezas. Usa la calculadora de «Para llevar» y llámanos: la hora que sale es la que anotamos. (Datos de ejemplo.)</p></details><details><summary>¿Sirven sin gluten?</summary><p>Los nigiri y el sashimi sí, con tamari en lugar de salsa de soya común. Los rolls llevan tempura o panko en varias versiones, así que avísanos al pedir y te decimos cuáles quedan fuera. No podemos asegurar cero trazas: la cocina es una sola.</p></details><details><summary>¿Hay algo para niños?</summary><p>Sí: gyozas de cerdo, un roll de palta con queso crema y arroz con pollo teriyaki, en porciones chicas. El pescado crudo lo dejamos para los más grandes.</p></details><details><summary>¿Cómo se paga?</summary><p>Efectivo, débito, crédito y transferencia. En la barra omakase pedimos un abono de $10.000 por persona al reservar, que se descuenta de la cuenta.</p></details></div>
   </div>
 </section>
 
@@ -463,8 +507,24 @@
       c.onclick=function(){on[x]=!on[x];c.setAttribute('aria-pressed',on[x]);c.style.background=on[x]?'var(--oro)':'transparent';c.style.color=on[x]?'#111':'var(--papel)';pinta()};b.appendChild(c)});
     pinta();
   })();
+
+(function(){var e=document.getElementById('piz-e');if(!e)return;var d=new Date().getDay();
+var t=(d===2||d===5)?'Hoy llegó pescado fresco: pregunta por el sashimi del día.':(d===1||d===0||d===6&&0)?'El próximo pescado llega el martes.':(d===3||d===4)?'El próximo pescado llega el viernes.':'El próximo pescado llega el martes.';
+if(d===6)t='El próximo pescado llega el martes; el sábado servimos lo del viernes.';e.textContent=t})();
 </script>
 
+<script>
+(function(){
+var p=document.getElementById('rt-p'),po=document.getElementById('rt-po'),h=document.getElementById('rt-h'),d=document.getElementById('rt-d'),r=document.getElementById('rt-r'),t=document.getElementById('rt-t');
+var cierre={n:23*60,p:24*60,d:17*60},ini=13*60;
+function hm(m){var x=Math.floor(m/60)%24,y=m%60;return (x<10?'0':'')+x+':'+(y<10?'0':'')+y}
+function horas(){var c=cierre[d.value]-30,o='',v=h.value;for(var m=ini;m<=c;m+=15)o+='<option value="'+m+'">'+hm(m)+'</option>';h.innerHTML=o;if(v&&+v>=ini&&+v<=c)h.value=v;else h.selectedIndex=Math.min(4,h.options.length-1)}
+function calc(){var n=+p.value,m=+h.value,peak=d.value==='p'&&m>=19*60&&m<=22*60,base=15+Math.round(n*0.35/5)*5;if(peak)base+=15;if(d.value==='d')base=Math.max(15,base-5);
+po.textContent=n+' piezas';var lista=m+base;if(lista>cierre[d.value]-10){r.textContent='Mejor antes';t.textContent='A esa hora la cocina ya está cerrando. Prueba pidiendo un poco antes o con menos piezas.';return}
+r.textContent=hm(lista);t.textContent='Son unos '+base+' minutos de preparación'+(peak?', contando el peak de viernes y sábado por la noche':'')+'. Cálculo de ejemplo.'}
+p.addEventListener('input',calc);h.addEventListener('change',calc);d.addEventListener('change',function(){horas();calc()});horas();calc();
+})();
+</script>
 <div class="aviso-demo" role="note" style="position:fixed;left:12px;bottom:12px;z-index:9999;max-width:calc(100% - 96px);background:rgba(17,17,17,.88);color:#fff;font:500 12px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;padding:8px 12px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.25)">Propuesta de diseño de ejemplo; datos ficticios · <a href="../" style="color:#ffd27a;text-decoration:underline">← Portafolio</a></div>
 </body>
 </html>
